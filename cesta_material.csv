@@ -1,0 +1,1295 @@
+tipo;codigo;material;criterio;descricao
+NCM;15050010;outros;descrição sem fibra;Lanolina
+NCM;15050090;outros;descrição sem fibra;Outras substâncias gordas derivadas da lanolina, incluindo a suarda
+NCM;39262000;outros;capítulo 39 (não têxtil);Vestuário e seus acessórios, de plásticos, inclusive luvas
+NCM;42031000;outros;capítulo 42 (não têxtil);Vestuário, de couro natural ou reconstituído
+NCM;42032900;outros;capítulo 42 (não têxtil);Outras luvas, mitenes e semelhantes, de couro natural ou reconstituído
+NCM;42033000;outros;capítulo 42 (não têxtil);Cintos, cinturões e bandoleiras ou talabartes, de couro natural ou reconstituído
+NCM;42034000;outros;capítulo 42 (não têxtil);Outros acessórios de vestuário, de couro natural ou reconstituído
+NCM;43021100;outros;capítulo 43 (não têxtil);Peles com pelo inteiras, com ou sem cabeça, cauda ou patas, não reunidas (não montadas), de visons
+NCM;43021910;outros;capítulo 43 (não têxtil);Peles com pelo inteiras, com ou sem cabeça, cauda ou patas, não reunidas (não montadas), de ovinos
+NCM;43021990;outros;capítulo 43 (não têxtil);Outras peles com pelo inteiras, com ou sem cabeça, cauda ou patas, não reunidas (não montadas)
+NCM;43022000;outros;capítulo 43 (não têxtil);Cabeças, caudas, patas e outras partes, desperdícios e aparas, não reunidos (não montados)
+NCM;43023000;outros;capítulo 43 (não têxtil);Peles com pelo inteiras e respectivos pedaços e aparas, reunidos (montados)
+NCM;43031000;outros;capítulo 43 (não têxtil);Vestuário e seus acessórios, de peles com pelo
+NCM;43039000;outros;capítulo 43 (não têxtil);Outros artefatos de peles com pelo
+NCM;43040000;outros;capítulo 43 (não têxtil);Peles com pelo artificiais, e suas obras
+NCM;50010000;naturais;capítulo 50 do SH;Casulos de bicho-da-seda próprios para dobar
+NCM;50020000;naturais;capítulo 50 do SH;Seda crua (não fiada)
+NCM;50030010;naturais;capítulo 50 do SH;Desperdícios de seda, não cardados, não penteados
+NCM;50030090;naturais;capítulo 50 do SH;Outros desperdícios de seda
+NCM;50040000;naturais;capítulo 50 do SH;Fios de seda (exceto fios de desperdícios de seda) não acondicionados para venda a retalho
+NCM;50050000;naturais;capítulo 50 do SH;Fios de desperdícios de seda, não acondicionados para venda a retalho
+NCM;50060000;naturais;capítulo 50 do SH;"Fios de seda ou de desperdícios de seda, acondicionados para venda a retalho; pelo de Messina (crina de Florença)"
+NCM;50071010;naturais;capítulo 50 do SH;Tecidos de bourrette de seda, estampados, tintos ou de fios de diversas cores
+NCM;50071090;naturais;capítulo 50 do SH;Outros tecidos de bourrette de seda
+NCM;50072010;naturais;capítulo 50 do SH;Outros tecidos que contenham pelo menos 85 %, em peso, de seda ou de desperdícios de seda, exceto bourrette, estampados, tintos ou de fios de diversas cores
+NCM;50072090;naturais;capítulo 50 do SH;Outros tecidos que contenham pelo menos 85 %, em peso, de seda ou de desperdícios de seda, exceto bourrette
+NCM;50079000;naturais;capítulo 50 do SH;Outros tecidos de seda ou de desperdícios de seda
+NCM;51011110;naturais;capítulo 51 do SH;Lã suja, incluindo a lã lavada a dorso, não cardada nem penteada, de tosquia, de finura superior ou igual 22,05 micrômetros (mícrons) mas inferior ou igual a 32,6 micrômetros (mícrons)
+NCM;51011190;naturais;capítulo 51 do SH;Outras lãs de tosquia, suja, incluindo a lã lavada a dorso, não cardada nem penteada
+NCM;51012100;naturais;capítulo 51 do SH;Lã de tosquia, desengordurada, não carbonizada, não cardada, não penteada
+NCM;51012900;naturais;capítulo 51 do SH;Outras lãs desengorduradas não carbonizadas, não cardadas,  não penteadas
+NCM;51021100;naturais;capítulo 51 do SH;Pelos finos, não cardados nem penteados, de cabra de Caxemira
+NCM;51021900;naturais;capítulo 51 do SH;Pelos finos, não cardados nem penteados
+NCM;51022000;naturais;capítulo 51 do SH;Pelos grosseiros, não cardados nem penteados
+NCM;51031000;naturais;capítulo 51 do SH;Desperdícios da penteação de lã ou de pelos finos
+NCM;51032000;naturais;capítulo 51 do SH;Outros desperdícios de lã ou de pelos finos
+NCM;51033000;naturais;capítulo 51 do SH;Desperdícios de pelos grosseiros
+NCM;51040000;naturais;capítulo 51 do SH;Fiapos de lã ou de pelos finos ou grosseiros
+NCM;51051000;naturais;capítulo 51 do SH;Lã cardada
+NCM;51052100;naturais;capítulo 51 do SH;Lã penteada a granel
+NCM;51052910;naturais;capítulo 51 do SH;Tops de lã penteada
+NCM;51052991;naturais;capítulo 51 do SH;Outras lãs penteadas, de finura inferior a 22,5 micrômetros (mícrons)
+NCM;51052999;naturais;capítulo 51 do SH;Outras lãs penteadas
+NCM;51053100;naturais;capítulo 51 do SH;Pelos finos, cardados ou penteados, de cabra de Caxemira
+NCM;51053900;naturais;capítulo 51 do SH;Outros pelos finos, cardados ou penteados
+NCM;51054000;naturais;capítulo 51 do SH;Pelos grosseiros, cardados ou penteados
+NCM;51061000;naturais;capítulo 51 do SH;Fios de lã cardada, não acondicionados para venda a retalho, que contenham pelo menos 85 %, em peso, de lã
+NCM;51062000;naturais;capítulo 51 do SH;Fios de lã cardada, não acondicionados para venda a retalho, que contenham menos de 85 %, em peso, de lã
+NCM;51071011;naturais;capítulo 51 do SH;Fios de lã penteada, não acondicionados para venda a retalho, que contenham pelo menos 85 %, em peso, de lã, retorcidos ou retorcidos múltiplos, de dois cabos, de título inferior ou igual a 184,58 decitex por cabo
+NCM;51071019;naturais;capítulo 51 do SH;Outros fios de lã penteada, retorcidos ou retorcidos múltiplos, que contenham pelo menos 85 %, em peso, de lã
+NCM;51071090;naturais;capítulo 51 do SH;Outros fios de lã penteada que contenham pelo menos 85 %, em peso, de lã
+NCM;51072000;naturais;capítulo 51 do SH;Fios de lã penteada que contenham menos de 85 %, em peso, de lã
+NCM;51081000;naturais;capítulo 51 do SH;Fios de pelos finos, cardados, não acondicionados para venda a retalho.
+NCM;51082000;naturais;capítulo 51 do SH;Fios de pelos finos, penteados, não acondicionados para venda a retalho.
+NCM;51091000;naturais;capítulo 51 do SH;Fios de lã ou de pelos finos, acondicionados para venda a retalho, que contenham pelo menos 85 %, em peso, de lã ou de pelos finos
+NCM;51099000;naturais;capítulo 51 do SH;Outros fios de lã ou de pelos finos, acondicionados para venda a retalho
+NCM;51100000;naturais;capítulo 51 do SH;Fios de pelos grosseiros ou de crina (incluindo os fios de crina revestidos por enrolamento), mesmo acondicionados para venda a retalho
+NCM;51111110;naturais;capítulo 51 do SH;Tecidos de lã cardada, que contenham pelo menos 85 %, em peso, de lã, de peso não superior a 300 g/m2
+NCM;51111120;naturais;capítulo 51 do SH;Tecidos de pelos finos, que contenham pelo menos 85 %, em peso, de pelos finos, de peso não superior a 300 g/m2
+NCM;51111900;naturais;capítulo 51 do SH;Outros tecidos de lã/pelos finos, cardados que contenham pelo menos 85 %, em peso, de lã ou de pelos finos
+NCM;51112000;naturais;capítulo 51 do SH;Tecido de lã/pelos finos, cardados, combinados, principal ou unicamente, com filamentos sintéticos ou artificiais
+NCM;51113010;naturais;capítulo 51 do SH;Tecido de lã, cardada, feltrados, com trama combinada exclusivamente com fibras sintéticas e urdidura exclusivamente de algodão, de peso superior ou igual a 600 g/m2, próprios para fabricação de bolas de tênis
+NCM;51113090;naturais;capítulo 51 do SH;Outros tecidos de lã/pelos finos, cardados, com fibra sintética/artificial
+NCM;51119000;naturais;capítulo 51 do SH;Outros tecidos de lã ou de pelos finos, cardados
+NCM;51121100;naturais;capítulo 51 do SH;Tecidos de lã penteada ou de pelos finos penteados, que contenham pelo menos 85 %, em peso, de lã ou de pelos finos, de peso não superior a 200 g/m2
+NCM;51121910;naturais;capítulo 51 do SH;Outros tecidos de lã penteada, que contenham pelo menos 85 %, em peso, de lã
+NCM;51121920;naturais;capítulo 51 do SH;Outros tecidos de pelos finos, que contenham pelo menos 85 %, em peso, de pelos finos
+NCM;51122010;naturais;capítulo 51 do SH;Outros, combinados, principal ou unicamente, com filamentos sintéticos ou artificiais, de lã
+NCM;51122020;naturais;capítulo 51 do SH;Outros, combinados, principal ou unicamente, com filamentos sintéticos ou artificiais, de pelos finos
+NCM;51123010;naturais;capítulo 51 do SH;Outros, combinados, principal ou unicamente, com fibras sintéticas ou artificiais descontínuas, de lã
+NCM;51123020;naturais;capítulo 51 do SH;Outros, combinados, principal ou unicamente, com fibras sintéticas ou artificiais descontínuas, de pelos finos
+NCM;51129000;naturais;capítulo 51 do SH;Outros tecido de lã ou de pelos finos, penteados
+NCM;51130012;naturais;capítulo 51 do SH;Tecidos de pelos grosseiros, que contenham menos de 85 %, em peso, de pelos grosseiros e que contenham algodão
+NCM;52021000;algodao;capítulo 52 do SH;Desperdícios de fios de algodão
+NCM;52029100;algodao;capítulo 52 do SH;Fiapos de algodão
+NCM;52029900;algodao;capítulo 52 do SH;Outros desperdícios de algodão
+NCM;52030000;algodao;capítulo 52 do SH;Algodão cardado ou penteado
+NCM;52041111;algodao;capítulo 52 do SH;Linhas para costurar, não acondicionadas para venda a retalho, que contenham pelo menos 85 %, em peso, de algodão, de algodão cru, de título inferior ou igual a 5.000 decitex por fio simples, de dois cabos
+NCM;52041112;algodao;capítulo 52 do SH;Linhas para costurar, não acondicionadas para venda a retalho, que contenham pelo menos 85 %, em peso, de algodão, de algodão cru, de título inferior ou igual a 5.000 decitex por fio simples, de três ou mais cabos
+NCM;52041120;algodao;capítulo 52 do SH;Linhas para costurar, não acondicionadas para venda a retalho, que contenham pelo menos 85 %, em peso, de algodão, de algodão cru, de título superior a 5.000 decitex por fio simples
+NCM;52041131;algodao;capítulo 52 do SH;Linhas para costurar, não acondicionadas para venda a retalho, que contenham pelo menos 85 %, em peso, de algodão, de algodão branqueado ou colorido, de título inferior ou igual a 5.000 decitex por fio simples, de dois cabos
+NCM;52041132;algodao;capítulo 52 do SH;Linhas para costurar, não acondicionadas para venda a retalho, que contenham pelo menos 85 %, em peso, de algodão, de algodão branqueado ou colorido, de título inferior ou igual a 5.000 decitex por fio simples, de três ou mais cabos
+NCM;52041140;algodao;capítulo 52 do SH;Linhas para costurar, não acondicionadas para venda a retalho, que contenham pelo menos 85 %, em peso, de algodão, de algodão branqueado ou colorido, de título superior a 5.000 decitex por fio simples
+NCM;52041911;algodao;capítulo 52 do SH;Outras linhas para costurar, de algodão cru, de título inferior ou igual a 5.000 decitex por fio simples, de dois cabos
+NCM;52041912;algodao;capítulo 52 do SH;Outras linhas para costurar, de algodão cru, de título superior a 5.000 decitex por fio simples, de três ou mais cabos
+NCM;52041920;algodao;capítulo 52 do SH;Outras linhas para costurar, de algodão cru, de título inferior ou igual a 5.000 decitex por fio simples
+NCM;52041931;algodao;capítulo 52 do SH;Linhas para costurar, de algodão, não acondicionadas para venda a retalho, de algodão branqueado ou colorido, de título inferior ou igual a 5.000 decitex por fio simples, de dois cabos
+NCM;52041932;algodao;capítulo 52 do SH;Linhas para costurar, de algodão, não acondicionadas para venda a retalho, de algodão branqueado ou colorido, de título inferior ou igual a 5.000 decitex por fio simples, de três ou mais cabos
+NCM;52041940;algodao;capítulo 52 do SH;Linhas para costurar, de algodão, não acondicionadas para venda a retalho, de algodão branqueado ou colorido, de título superior a 5.000 decitex por fio simples
+NCM;52042000;algodao;capítulo 52 do SH;Outras linhas para costura, de algodão, acondicionadas para venda a retalho
+NCM;52051100;algodao;capítulo 52 do SH;Fios simples de algodão, de fibras não penteadas, de título igual ou superior a 714,29 decitex (número métrico não superior a 14), não acondicionados para venda a retalho
+NCM;52051200;algodao;capítulo 52 do SH;Fios simples de algodão, de fibras não penteadas, de título inferior a 714,29 decitex mas não inferior a 232,56 decitex (número métrico superior a 14 mas não superior a 43), não acondicionados para venda a retalho
+NCM;52051310;algodao;capítulo 52 do SH;Fios simples de algodão, de fibras não penteadas, de título inferior a 232,56 decitex mas não inferior a 192,31 decitex (número métrico superior a 43 mas não superior a 52), crus, não acondicionados para venda a retalho
+NCM;52051390;algodao;capítulo 52 do SH;Outros fios simples de algodão, de fibras não penteadas, de título inferior a 232,56 decitex mas não inferior a 192,31 decitex (número métrico superior a 43 mas não superior a 52), não acondicionados para venda a retalho
+NCM;52051400;algodao;capítulo 52 do SH;Fios de algodão simples, de fibras não penteadas, de título inferior a 192,31 decitex mas não inferior a 125 decitex (número métrico superior a 52 mas não superior a 80), não acondicionados para venda a retalho
+NCM;52051500;algodao;capítulo 52 do SH;Fios de algodão simples, de fibras não penteadas, de título inferior a 125 decitex (número métrico superior a 80), não acondicionados para venda a retalho
+NCM;52052100;algodao;capítulo 52 do SH;Fios de algodão simples, de fibras penteadas, de título igual ou superior a 714,29 decitex (número métrico não superior a 14)
+NCM;52052200;algodao;capítulo 52 do SH;Fios de algodão simples, de fibras penteadas, de título inferior a 714,29 decitex mas não inferior a 232,56 decitex (número métrico superior a 14 mas não superior a 43)
+NCM;52052310;algodao;capítulo 52 do SH;Fios de algodão simples, de fibras penteadas, de título inferior a 232,56 decitex mas não inferior a 192,31 decitex (número métrico superior a 43 mas não superior a 52), crus
+NCM;52052390;algodao;capítulo 52 do SH;Outros fios de algodão simples, de fibras penteadas, de título inferior a 232,56 decitex mas não inferior a 192,31 decitex (número métrico superior a 43 mas não superior a 52)
+NCM;52052400;algodao;capítulo 52 do SH;Fios simples de algodão, de fibras penteadas, que contenham pelo menos 85 %,em peso,de algodão,não acondicionados para venda a retalho, de título inferior a 192,31 decitex mas não inferior a 125 decitex (número métrico superior a 52 mas não superior a 80)
+NCM;52052600;algodao;capítulo 52 do SH;Fios simples de algodão,de fibras penteadas,que contenham pelo menos 85 %, em peso, de algodão,não acondicionados para venda a retalho, de título inferior a 125 decitex mas não inferior a 106,38 decitex (número métrico superior a 80 mas não superior a 94)
+NCM;52052700;algodao;capítulo 52 do SH;Fios simples de algodão,de fibras penteadas,que contenham pelo menos 85 %,em peso,de algodão,não acondicionados para venda a retalho,de título inferior a 106,38 decitex mas não inferior a 83,33 decitex (número métrico superior a 94 mas não superior a 120)
+NCM;52052800;algodao;capítulo 52 do SH;Fios simples de algodão, de fibras penteadas, que contenham pelo menos 85 %, em peso, de algodão, não acondicionados para venda a retalho, de título inferior a 83,33 decitex (número métrico superior a 120)
+NCM;52053100;algodao;capítulo 52 do SH;Fios de algodão retorcidos ou retorcidos múltiplos, de fibras não penteadas, que contenham pelo menos 85 %, em peso, de algodão, não acondicionados para venda a retalho, de título >= 714,29 decitex por fio simples (número métrico < 14, por fio simples)
+NCM;52053200;algodao;capítulo 52 do SH;Fios de algodão retorcidos ou retorcidos múltiplos, de fibras não penteadas, que contenham pelo menos 85 %, em peso, de algodão, de título < 714,29 decitex mas > 232,56 decitex, por fio simples (número métrico > 14 e < 43, por fio simples)
+NCM;52053300;algodao;capítulo 52 do SH;Fios de algodão retorcidos ou retorcidos múltiplos, de fibras não penteadas, que contenham pelo menos 85 %, em peso, de algodão, de título < 232,56 decitex mas > 192,31 decitex, por fio simples (número métrico > 43 mas < 52, por fio simples)
+NCM;52053400;algodao;capítulo 52 do SH;Fios de algodão retorcidos ou retorcidos múltiplos, de fibras não penteadas, que contenham pelo menos 85 %, em peso, de algodão, de título < 192,31 decitex mas > 125 decitex, por fio simples (número métrico > 52 mas < 80, por fio simples)
+NCM;52053500;algodao;capítulo 52 do SH;Fios de algodão retorcidos ou retorcidos múltiplos, de fibras não penteadas, que contenham pelo menos 85 %, em peso, de algodão, não acondicionados para venda a retalho, de título < 125 decitex por fio simples (número métrico > 80, por fio simples)
+NCM;52054100;algodao;capítulo 52 do SH;Fios de algodão que contenham pelo menos 85 %, em peso, de algodão, não acondicionados para venda a retalho, retorcidos ou retorcidos múltiplos, de fibras penteadas, de título >= 714,29 decitex por fio simples (número métrico < 14, por fio simples)
+NCM;52054200;algodao;capítulo 52 do SH;Fios de algodão que contenham pelo menos 85 %,em peso,de algodão,não acondicionados para venda a retalho,retorcidos ou retorcidos múltiplos,fibras penteadas,título < 714,29 decitex mas > 232,56 decitex,por fio simples (num.met >14 e < 43, por fio simples)
+NCM;52054300;algodao;capítulo 52 do SH;Fios de algodão contendo ao menos 85 %,em peso,de algodão,não acondicionados para venda retalho,retorcidos ou retorcidos múltiplos,fibras penteadas,título < 232,56 decitex mas > 192,31 decitex,por fio simples (núm.met.> 43 mas < 52, por fio simples)
+NCM;52054400;algodao;capítulo 52 do SH;Fios de algodão contendo ao menos 85 %,em peso,de algodão,não acondicionados para venda a retalho, retorcidos ou retorcidos múltiplos, fibras penteadas, título < 192,31 decitex mas > 125 decitex,por fio simples (número métrico > 52 mas <  80, fio simples)
+NCM;52054600;algodao;capítulo 52 do SH;Fios de algodão contendo ao menos 85 %, peso,de algodão,não acondicionados para venda a retalho, retorcidos ou retorcidos múltiplos,fibras penteadas, título < 125 decitex mas > 106,38 decitex, por fio simples (número métrico > 80 mas < 94,por fio simples)
+NCM;52054700;algodao;capítulo 52 do SH;Fios de algodão contendo ao menos 85 %, em peso,de algodão, não acondicionados para venda a retalho, retorcidos ou retorcidos múltiplos, fibras penteadas, título < 106,38 decitex mas > 83,33 decitex,por fio simples (núm.mét. > 94 e < 120, por fio simples)
+NCM;52054800;algodao;capítulo 52 do SH;Fios de algodão contendo ao menos 85 %, em peso,de algodão, não acondicionados para venda a retalho,retorcidos ou retorcidos múltiplos,de fibras penteadas, de título inferior a 83,33 decitex por fio simples (número métrico superior a 120, por fio simples)
+NCM;52061100;algodao;capítulo 52 do SH;Fios simples de algodão, de fibras não penteadas, que contenham menos de 85 %, em peso, de algodão, não acondicionados para venda a retalho, de título igual ou superior a 714,29 decitex (número métrico não superior a 14)
+NCM;52061200;algodao;capítulo 52 do SH;Fios simples de algodão, de fibras não penteadas, que contenham menos de 85 %, em peso, de algodão, não acondicionados para venda a retalho, de título < 714,29 decitex mas não inferior a 232,56 decitex (número métrico superior a 14 mas não superior a 43)
+NCM;52061300;algodao;capítulo 52 do SH;Fios simples de algodão, de fibras não penteadas, que contenham menos de 85 %, em peso, de algodão, não acondicionados para venda a retalho, de título < 232,56 decitex mas não inferior a 192,31 decitex (número métrico superior a 43 mas não superior a 52)
+NCM;52061400;algodao;capítulo 52 do SH;Fios simples de algodão, de fibras não penteadas, que contenham menos de 85 %, em peso, de algodão, não acondicionados para venda a retalho, de título < 192,31 decitex mas não inferior a 125 decitex (número métrico superior a 52 mas não superior a 80)
+NCM;52061500;algodao;capítulo 52 do SH;Fios simples de algodão, de fibras não penteadas, que contenham menos de 85 %, em peso, de algodão, não acondicionados para venda a retalho, de título inferior a 125 decitex (número métrico superior a 80)
+NCM;52062100;algodao;capítulo 52 do SH;Fios simples de algodão, de fibras penteadas, que contenham menos de 85 %, em peso, de algodão, não acondicionados para venda a retalho, de título igual ou superior a 714,29 decitex (número métrico não superior a 14)
+NCM;52062200;algodao;capítulo 52 do SH;Fios simples de algodão, de fibras penteadas, que contenham menos de 85 %, em peso, de algodão, não acondicionados para venda a retalho, de título < 714,29 decitex mas não inferior a 232,56 decitex (número métrico superior a 14 mas não superior a 43)
+NCM;52062300;algodao;capítulo 52 do SH;Fios simples de algodão, de fibras penteadas, que contenham menos de 85 %, em peso, de algodão, não acondicionados para venda a retalho, de título < 232,56 decitex mas não inferior a 192,31 decitex (número métrico superior a 43 mas não superior a 52)
+NCM;52062400;algodao;capítulo 52 do SH;Fios simples de algodão, de fibras penteadas, que contenham menos de 85 %, em peso, de algodão, não acondicionados para venda a retalho, de título < 192,31 decitex mas não inferior a 125 decitex (número métrico superior a 52 mas não superior a 80)
+NCM;52062500;algodao;capítulo 52 do SH;Fios simples de algodão, de fibras penteadas, que contenham menos de 85 %, em peso, de algodão, não acondicionados para venda a retalho, de título inferior a 125 decitex (número métrico superior a 80)
+NCM;52063100;algodao;capítulo 52 do SH;Fios retorcidos ou retorcidos múltiplos de algodão, de fibras não penteadas, que contenham menos de 85 %, em peso, de algodão, não acondicionados para venda a retalho, de título igual ou superior a 714,29 decitex (número métrico não superior a 14)
+NCM;52063200;algodao;capítulo 52 do SH;Fios retorcidos ou retorcidos múltiplos de algodão, de fibras não penteadas, que contenham menos de 85 %, em peso, de algodão, não acondicionados para venda a retalho, de título < 714,29 decitex mas > 232,56 decitex (número métrico >14 mas < 43)
+NCM;52063300;algodao;capítulo 52 do SH;Fios retorcidos ou retorcidos múltiplos de algodão, de fibras não penteadas, que contenham menos de 85 %, em peso, de algodão, não acondicionados para venda a retalho, de título < 232,56 decitex mas > 192,31 decitex (número métrico > 43 mas < 52)
+NCM;52063500;algodao;capítulo 52 do SH;Fios retorcidos ou retorcidos múltiplos de algodão, de fibras não penteadas, que contenham menos de 85 %, em peso, de algodão, não acondicionados para venda a retalho, de título inferior a 125 decitex (número métrico superior a 80)
+NCM;52064100;algodao;capítulo 52 do SH;Fios retorcidos ou retorcidos múltiplos de algodão, de fibras penteadas, que contenham menos de 85 %, em peso, de algodão, não acondicionados para venda a retalho, de título igual ou superior a 714,29 decitex (número métrico não superior a 14)
+NCM;52064200;algodao;capítulo 52 do SH;Fios retorcidos ou retorcidos múltiplos de algodão, de fibras penteadas, que contenham menos de 85 %, em peso, de algodão, não acondicionados para venda a retalho, de título < 714,29 decitex mas não inferior a 232,56 decitex (número métrico superior a 14
+NCM;52064300;algodao;capítulo 52 do SH;Fios retorcidos ou retorcidos múltiplos de algodão, de fibras penteadas, que contenham menos de 85 %, em peso, de algodão, não acondicionados para venda a retalho, de título < 232,56 decitex mas não inferior a 192,31 decitex (número métrico superior a 43
+NCM;52064400;algodao;capítulo 52 do SH;Fios retorcidos ou retorcidos múltiplos de algodão, de fibras penteadas, que contenham menos de 85 %, em peso, de algodão, não acondicionados para venda a retalho, de título < 192,31 decitex mas não inferior a 125 decitex (número métrico superior a 52 mas
+NCM;52064500;algodao;capítulo 52 do SH;Fios retorcidos ou retorcidos múltiplos de algodão, de fibras penteadas, que contenham menos de 85 %, em peso, de algodão, não acondicionados para venda a retalho, de título inferior a 125 decitex (número métrico superior a 80)
+NCM;52071000;algodao;capítulo 52 do SH;Fios de algodão (exceto linhas para costurar) acondicionados para venda a retalho, que contenham pelo menos 85 %, em peso, de algodão
+NCM;52079000;algodao;capítulo 52 do SH;Outros fios de algodão (exceto linhas para costurar) acondicionados para venda a retalho
+NCM;52081100;algodao;capítulo 52 do SH;Tecidos de algodão que contenham pelo menos 85 %, em peso, de algodão, crus, em ponto de tafetá, com peso não superior a 100 g/m2
+NCM;52081200;algodao;capítulo 52 do SH;Tecidos de algodão que contenham pelo menos 85 %, em peso, de algodão, crus, em ponto de tafetá, com peso superior a 100 g/m2
+NCM;52081300;algodao;capítulo 52 do SH;Tecidos de algodão que contenham pelo menos 85 %, em peso, de algodão, com peso não superior a 200 g/m2, crus, em ponto sarjado, incluindo o diagonal, cuja relação de textura não seja superior a 4
+NCM;52081900;algodao;capítulo 52 do SH;Outros tecidos de algodão que contenham pelo menos 85 %, em peso, de algodão, com peso não superior a 200 g/m2, crus
+NCM;52082100;algodao;capítulo 52 do SH;Tecidos de algodão que contenham pelo menos 85 %, em peso, de algodão, branqueados, em ponto de tafetá, com peso não superior a 100 g/m2
+NCM;52082200;algodao;capítulo 52 do SH;Tecidos de algodão que contenham pelo menos 85 %, em peso, de algodão, branqueados, em ponto de tafetá, com peso superior a 100 g/m2
+NCM;52082300;algodao;capítulo 52 do SH;Tecidos de algodão que contenham pelo menos 85 %, em peso, de algodão, com peso não superior a 200 g/m2, branqueados, em ponto sarjado, incluindo o diagonal, cuja relação de textura não seja superior a 4
+NCM;52082900;algodao;capítulo 52 do SH;Outros tecidos de algodão que contenham pelo menos 85 %, em peso, de algodão, com peso não superior a 200 g/m2, branqueados
+NCM;52083100;algodao;capítulo 52 do SH;Tecidos de algodão que contenham pelo menos 85 %, em peso, de algodão, tintos, em ponto de tafetá, com peso não superior a 100 g/m2
+NCM;52083200;algodao;capítulo 52 do SH;Tecidos de algodão que contenham pelo menos 85 %, em peso, de algodão, tintos, em ponto de tafetá, com peso superior a 100 g/m2
+NCM;52083300;algodao;capítulo 52 do SH;Tecidos de algodão que contenham pelo menos 85 %, em peso, de algodão, tintos, em ponto sarjado, incluindo o diagonal, cuja relação de textura não seja superior a 4
+NCM;52083900;algodao;capítulo 52 do SH;Outros tecidos de algodão que contenham pelo menos 85 %, em peso, de algodão, com peso não superior a 200 g/m2, tintos
+NCM;52084100;algodao;capítulo 52 do SH;Tecidos de algodão que contenham pelo menos 85 %, em peso, de algodão, de fios de diversas cores, em ponto de tafetá, com peso não superior a 100 g/m2
+NCM;52084200;algodao;capítulo 52 do SH;Tecidos de algodão que contenham pelo menos 85 %, em peso, de algodão, de fios de diversas cores, em ponto de tafetá, com peso superior a 100 g/m2
+NCM;52084300;algodao;capítulo 52 do SH;Tecidos de algodão que contenham pelo menos 85 %, em peso, de algodão, de fios de diversas cores, em ponto sarjado, incluindo o diagonal, cuja relação de textura não seja superior a 4
+NCM;52084900;algodao;capítulo 52 do SH;Outros tecidos de algodão que contenham pelo menos 85 %, em peso, de algodão, com peso não superior a 200 g/m2, de fios de diversas cores
+NCM;52085100;algodao;capítulo 52 do SH;Tecidos de algodão que contenham pelo menos 85 %, em peso, de algodão, estampados, em ponto de tafetá, com peso não superior a 100 g/m2
+NCM;52085200;algodao;capítulo 52 do SH;Tecidos de algodão que contenham pelo menos 85 %, em peso, de algodão, estampados, em ponto de tafetá, com peso superior a 100 g/m2
+NCM;52085910;algodao;capítulo 52 do SH;Tecidos de algodão que contenham pelo menos 85 %, em peso, de algodão, estampados, em ponto sarjado, incluindo o diagonal, cuja relação de textura não seja superior a 4
+NCM;52085990;algodao;capítulo 52 do SH;Outros tecidos de algodão que contenham pelo menos 85 %, em peso, de algodão, com peso não superior a 200 g/m2, estampados
+NCM;52091100;algodao;capítulo 52 do SH;Tecidos de algodão que contenham pelo menos 85 %, em peso, de algodão, com peso superior a 200 g/m2, crus, em ponto de tafetá
+NCM;52091200;algodao;capítulo 52 do SH;Tecidos de algodão que contenham pelo menos 85 %, em peso, de algodão, com peso superior a 200 g/m2, crus, em ponto sarjado, incluindo o diagonal, cuja relação de textura não seja superior a 4
+NCM;52091900;algodao;capítulo 52 do SH;Outros tecidos de algodão que contenham pelo menos 85 %, em peso, de algodão, com peso superior a 200 g/m2, crus
+NCM;52092100;algodao;capítulo 52 do SH;Tecidos de algodão que contenham pelo menos 85 %, em peso, de algodão, com peso superior a 200 g/m2, branqueados, em ponto de tafetá
+NCM;52092200;algodao;capítulo 52 do SH;Tecidos de algodão que contenham pelo menos 85 %, em peso, de algodão, com peso superior a 200 g/m2, branqueados, em ponto sarjado, incluindo o diagonal, cuja relação de textura não seja superior a 4
+NCM;52092900;algodao;capítulo 52 do SH;Outros tecidos de algodão que contenham pelo menos 85 %, em peso, de algodão, com peso superior a 200 g/m2, branqueados
+NCM;52093100;algodao;capítulo 52 do SH;Tecidos de algodão que contenham pelo menos 85 %, em peso, de algodão, com peso superior a 200 g/m2, tintos, em ponto de tafetá
+NCM;52093200;algodao;capítulo 52 do SH;Tecidos de algodão que contenham pelo menos 85 %, em peso, de algodão, com peso superior a 200 g/m2, branqueados, em ponto sarjado, incluindo o diagonal, cuja relação de textura não seja superior a 4
+NCM;52093900;algodao;capítulo 52 do SH;Outros tecidos de algodão que contenham pelo menos 85 %, em peso, de algodão, com peso superior a 200 g/m2, tintos
+NCM;52094100;algodao;capítulo 52 do SH;Tecidos de algodão que contenham pelo menos 85 %, em peso, de algodão, com peso superior a 200 g/m2, de fios de diversas cores, em ponto de tafetá
+NCM;52094210;algodao;capítulo 52 do SH;Tecidos de algodão que contenham pelo menos 85 %, em peso, de algodão, com peso superior a 200 g/m2, denominados Denim, com fios tintos em indigo blue segundo Color Index 73.000
+NCM;52094290;algodao;capítulo 52 do SH;Outros tecidos de algodão que contenham pelo menos 85 %, em peso, de algodão, com peso superior a 200 g/m2, denominados Denim
+NCM;52094300;algodao;capítulo 52 do SH;Tecidos de algodão que contenham pelo menos 85 %, em peso, de algodão, com peso superior a 200 g/m2, de fios de diversas cores, em ponto sarjado, incluindo o diagonal, cuja relação de textura não seja superior a 4
+NCM;52094900;algodao;capítulo 52 do SH;Outros tecidos de algodão que contenham pelo menos 85 %, em peso, de algodão, com peso superior a 200 g/m2, de fios de diversas cores
+NCM;52095100;algodao;capítulo 52 do SH;Tecidos de algodão que contenham pelo menos 85 %, em peso, de algodão, com peso superior a 200 g/m2, estampados, em ponto de tafetá
+NCM;52095200;algodao;capítulo 52 do SH;Tecidos de algodão que contenham pelo menos 85 %, em peso, de algodão, com peso superior a 200 g/m2, estampados, em ponto sarjado, incluindo o diagonal, cuja relação de textura não seja superior a 4
+NCM;52095900;algodao;capítulo 52 do SH;Outros tecidos de algodão que contenham pelo menos 85 %, em peso, de algodão, com peso superior a 200 g/m2, estampados
+NCM;52101100;algodao;capítulo 52 do SH;Tecidos de algodão que contenham menos de 85 %, em peso, de algodão, combinados, principal ou unicamente, com fibras sintéticas ou artificiais, com peso não superior a 200 g/m2, crus, em ponto de tafetá
+NCM;52101910;algodao;capítulo 52 do SH;Tecidos de algodão que contenham menos de 85 %, em peso, de algodão, combinados, principal ou unicamente, com fibras sintéticas ou artificiais, peso < 200 g/m2, crus, em ponto sarjado, incluindo o diagonal, cuja relação de textura não seja superior a 4
+NCM;52101990;algodao;capítulo 52 do SH;Outros tecidos de algodão que contenham menos de 85 %, em peso, de algodão, combinados, principal ou unicamente, com fibras sintéticas ou artificiais, com peso não superior a 200 g/m2, crus
+NCM;52102100;algodao;capítulo 52 do SH;Tecidos de algodão que contenham menos de 85 %, em peso, de algodão, combinados, principal ou unicamente, com fibras sintéticas ou artificiais, com peso não superior a 200 g/m2, branqueados, em ponto de tafetá
+NCM;52102910;algodao;capítulo 52 do SH;Tecidos de algodão que contenham menos de 85 %,em peso,de algodão,combinados, principal ou unicamente, com fibras sintéticas ou artificiais, peso < 200 g/m2, branqueados,em ponto sarjado, incluindo o diagonal, cuja relação de textura não seja superior a 4
+NCM;52102990;algodao;capítulo 52 do SH;Outros tecidos de algodão que contenham menos de 85 %, em peso, de algodão, combinados, principal ou unicamente, com fibras sintéticas ou artificiais, com peso não superior a 200 g/m2, branqueados
+NCM;52103100;algodao;capítulo 52 do SH;Tecidos de algodão que contenham menos de 85 %, em peso, de algodão, combinados, principal ou unicamente, com fibras sintéticas ou artificiais, com peso não superior a 200 g/m2, tintos, em ponto de tafetá
+NCM;52103200;algodao;capítulo 52 do SH;Tecidos de algodão que contenham menos de 85 %, em peso, de algodão, combinados, principal ou unicamente, com fibras sintéticas ou artificiais, peso < 200 g/m2, tintos, em ponto sarjado, incluindo o diagonal, cuja relação de textura não seja superior a 4
+NCM;52103900;algodao;capítulo 52 do SH;Outros tecidos de algodão que contenham menos de 85 %, em peso, de algodão, combinados, principal ou unicamente, com fibras sintéticas ou artificiais, com peso não superior a 200 g/m2, tintos
+NCM;52104100;algodao;capítulo 52 do SH;Tecidos de algodão que contenham menos de 85 %, em peso, de algodão, combinados, principal ou unicamente, com fibras sintéticas ou artificiais, com peso não superior a 200 g/m2, de fios de diversas cores, em ponto de tafetá
+NCM;52104910;algodao;capítulo 52 do SH;Tecidos de algodão que contenham menos de 85 %, em peso, de algodão, combinados, principal ou unicamente, com fibras sintéticas/artificiais, p < 200 g/m2, de fios de diversas cores, em ponto sarjado, incluindo o diagonal, cuja relação de textura < 4
+NCM;52104990;algodao;capítulo 52 do SH;Outros tecidos de algodão que contenham menos de 85 %, em peso, de algodão, combinados, principal ou unicamente, com fibras sintéticas ou artificiais, com peso não superior a 200 g/m2, de fios de diversas cores
+NCM;52105100;algodao;capítulo 52 do SH;Tecidos de algodão que contenham menos de 85 %, em peso, de algodão, combinados, principal ou unicamente, com fibras sintéticas ou artificiais, com peso não superior a 200 g/m2, estampados, em ponto de tafetá
+NCM;52105910;algodao;capítulo 52 do SH;Tecidos de algodão que contenham menos de 85 %, em peso, de algodão, combinados,principal ou unicamente, com fibras sintéticas ou artificiais, peso < 200 g/m2, estampados,em ponto sarjado,incluindo o diagonal, cuja relação de textura não seja superior a 4
+NCM;52105990;algodao;capítulo 52 do SH;Outros tecidos de algodão que contenham menos de 85 %, em peso, de algodão, combinados, principal ou unicamente, com fibras sintéticas ou artificiais, com peso não superior a 200 g/m2, estampados
+NCM;52111100;algodao;capítulo 52 do SH;Tecidos de algodão que contenham menos de 85 %, em peso, de algodão, combinados, principal ou unicamente, com fibras sintéticas ou artificiais, com peso superior a 200 g/m2, crus, em ponto de tafetá
+NCM;52111200;algodao;capítulo 52 do SH;Tecidos de algodão que contenham menos de 85 %, em peso, de algodão, combinados, principal ou unicamente, com fibras sintéticas ou artificiais, peso > 200 g/m2, crus, em ponto sarjado, incluindo o diagonal, cuja relação de textura não seja superior a 4
+NCM;52111900;algodao;capítulo 52 do SH;Outros tecidos de algodão que contenham menos de 85 %, em peso, de algodão, combinados, principal ou unicamente, com fibras sintéticas ou artificiais, com peso superior a 200 g/m2, crus
+NCM;52112010;algodao;capítulo 52 do SH;Tecidos de algodão que contenham menos de 85 %, em peso, de algodão, combinados, principal ou unicamente, com fibras sintéticas ou artificiais, com peso superior a 200 g/m2, branqueados, em ponto de tafetá
+NCM;52112020;algodao;capítulo 52 do SH;Tecidos de algodão que contenham menos de 85 %, em peso, de algodão, combinados, principal ou unicamente, com fibras sintéticas ou artificiais, com peso superior a 200 g/m2, branqueados, em ponto sarjado, incluindo o diagonal, cuja relação de textura não
+NCM;52112090;algodao;capítulo 52 do SH;Outros tecidos de algodão que contenham menos de 85 %, em peso, de algodão, combinados, principal ou unicamente, com fibras sintéticas ou artificiais, com peso superior a 200 g/m2, branqueados
+NCM;52113100;algodao;capítulo 52 do SH;Tecidos de algodão que contenham menos de 85 %, em peso, de algodão, combinados, principal ou unicamente, com fibras sintéticas ou artificiais, com peso superior a 200 g/m2, tintos, em ponto de tafetá
+NCM;52113200;algodao;capítulo 52 do SH;Tecidos de algodão que contenham menos de 85 %, em peso, de algodão, combinados, principal ou unicamente, com fibras sintéticas ou artificiais, peso > 200 g/m2, tintos, em ponto sarjado, incluindo o diagonal, cuja relação de textura não seja superior a 4
+NCM;52113900;algodao;capítulo 52 do SH;Outros tecidos de algodão que contenham menos de 85 %, em peso, de algodão, combinados, principal ou unicamente, com fibras sintéticas ou artificiais, com peso superior a 200 g/m2, tintos
+NCM;52114100;algodao;capítulo 52 do SH;Tecidos de algodão que contenham menos de 85 %, em peso, de algodão, combinados, principal ou unicamente, com fibras sintéticas ou artificiais, com peso superior a 200 g/m2, de fios de diversas cores, em ponto de tafetá
+NCM;52114210;algodao;capítulo 52 do SH;Tecidos de algodão que contenham menos de 85 %, em peso, de algodão, combinados, principal ou unicamente, com fibras sintéticas ou artificiais, com peso superior a 200 g/m2, com fios tintos em indigo blue segundo Color Index 73.000
+NCM;52114290;algodao;capítulo 52 do SH;"Outros tecidos de algodão denominados ""Denim"", que contenham menos de 85 %, em peso, de algodão, combinados, principal ou unicamente, com fibras sintéticas ou artificiais, com peso superior a 200 g/m2, de fios de diversas cores"
+NCM;52114300;algodao;capítulo 52 do SH;Outros tecidos de algodão em ponto sarjado, incluindo o diagonal, cuja relação de textura não seja superior a 4, combinados, principal ou unicamente, com fibras sintéticas ou artificiais, com peso superior a 200 g/m2
+NCM;52114900;algodao;capítulo 52 do SH;Outros tecidos de algodão, que contenham menos de 85 %, em peso, de algodão, combinados, principal ou unicamente, com fibras sintéticas ou artificiais, com peso superior a 200 g/m2
+NCM;52115100;algodao;capítulo 52 do SH;Tecidos de algodão que contenham menos de 85 %, em peso, de algodão, combinados, principal ou unicamente, com fibras sintéticas ou artificiais, com peso superior a 200 g/m2, estampados, em ponto de tafetá
+NCM;52115200;algodao;capítulo 52 do SH;Tecidos de algodão que contenham menos de 85 %,em peso, de algodão,combinados, principal ou unicamente, com fibras sintéticas ou artificiais, peso > 200 g/m2, estampados,em ponto sarjado, incluindo o diagonal, cuja relação de textura não seja superior a 4
+NCM;52115900;algodao;capítulo 52 do SH;Outros tecidos de algodão que contenham menos de 85 %, em peso, de algodão, combinados, principal ou unicamente, com fibras sintéticas ou artificiais, com peso superior a 200 g/m2, estampados
+NCM;52121100;algodao;capítulo 52 do SH;Outros tecidos de algodão, com peso não superior a 200 g/m2, crus
+NCM;52121200;algodao;capítulo 52 do SH;Outros tecidos de algodão, com peso não superior a 200 g/m2, branqueados
+NCM;52121300;algodao;capítulo 52 do SH;Outros tecidos de algodão, com peso não superior a 200 g/m2, tintos
+NCM;52121400;algodao;capítulo 52 do SH;Outros tecidos de algodão, com peso não superior a 200 g/m2, de fios de diversas cores
+NCM;52121500;algodao;capítulo 52 do SH;Outros tecidos de algodão, com peso não superior a 200 g/m2, estampados
+NCM;52122100;algodao;capítulo 52 do SH;Outros tecidos de algodão, com peso superior a 200 g/m2, crus
+NCM;52122200;algodao;capítulo 52 do SH;Outros tecidos de algodão, com peso superior a 200 g/m2, branqueados
+NCM;52122300;algodao;capítulo 52 do SH;Outros tecidos de algodão, com peso superior a 200 g/m2, tintos
+NCM;52122400;algodao;capítulo 52 do SH;Outros tecidos de algodão, com peso superior a 200 g/m2, de fios de diversas cores
+NCM;52122500;algodao;capítulo 52 do SH;Outros tecidos de algodão, com peso superior a 200 g/m2, estampados
+NCM;53011000;naturais;capítulo 53 do SH;Linho em bruto ou macerado
+NCM;53012110;naturais;capítulo 53 do SH;Linho quebrado
+NCM;53012120;naturais;capítulo 53 do SH;Linho espadelado, mas não fiado
+NCM;53012910;naturais;capítulo 53 do SH;Linho penteado, mas não fiado
+NCM;53012990;naturais;capítulo 53 do SH;Linho trabalhado de outra forma, mas não fiado
+NCM;53013000;naturais;capítulo 53 do SH;Estopas e desperdícios de linho
+NCM;53021000;naturais;capítulo 53 do SH;Cânhamo em bruto ou macerado
+NCM;53029000;naturais;capítulo 53 do SH;Cânhamo trabalhado de outra forma, mas não fiado, estopas, desperdícios
+NCM;53031010;naturais;capítulo 53 do SH;Juta
+NCM;53031090;naturais;capítulo 53 do SH;Outras fibras têxteis liberianas, em bruto ou maceradas
+NCM;53039010;naturais;capítulo 53 do SH;Juta trabalhada de outro modo, mas não fiada, estopas, desperdícios
+NCM;53039090;naturais;capítulo 53 do SH;Outras fibras têxteis liberianas trabalhadas de outro modo, estopas, etc.
+NCM;53050010;naturais;capítulo 53 do SH;Abacá (cânhamo de manilha) em bruto
+NCM;53050090;naturais;capítulo 53 do SH;Outras fibras têxteis vegetais, estopas, desperdícios trabalhados
+NCM;53061000;naturais;capítulo 53 do SH;Fios de linho, simples
+NCM;53062000;naturais;capítulo 53 do SH;Fios de linho, retorcidos ou retorcidos múltiplos
+NCM;53071010;naturais;capítulo 53 do SH;Fios de juta, simples
+NCM;53071090;naturais;capítulo 53 do SH;Fios de outras fibras têxteis liberianas, simples
+NCM;53072010;naturais;capítulo 53 do SH;Fios de juta, retorcidos ou retorcidos múltiplos
+NCM;53072090;naturais;capítulo 53 do SH;Fios de outras fibras têxteis liberianas, retorcidos ou retorcidos múltiplos
+NCM;53081000;naturais;capítulo 53 do SH;Fios de cairo (fios de fibras de coco)
+NCM;53082000;naturais;capítulo 53 do SH;Fios de cânhamo
+NCM;53089000;naturais;capítulo 53 do SH;Fios de outras fibras têxteis vegetais
+NCM;53091100;naturais;capítulo 53 do SH;Tecidos de linho, que contenham pelo menos 85 %, em peso, de linho, crus ou branqueados
+NCM;53091900;naturais;capítulo 53 do SH;Outros tecidos de linho, que contenham pelo menos 85 %, em peso, de linho
+NCM;53092100;naturais;capítulo 53 do SH;Tecidos de linho, que contenham menos de 85 %, em peso, de linho, crus ou branqueados
+NCM;53092900;naturais;capítulo 53 do SH;Outros tecidos de linho, que contenham menos de 85 %, em peso, de linho
+NCM;53101010;naturais;capítulo 53 do SH;Tecidos de aniagem de juta, crus
+NCM;53101090;naturais;capítulo 53 do SH;Tecidos de outras fibras têxteis liberianas, crus
+NCM;53109000;naturais;capítulo 53 do SH;Outros tecidos de juta ou outras fibras têxteis liberianas
+NCM;53110000;naturais;capítulo 53 do SH;"Tecidos de outras fibras têxteis vegetais; tecidos de fios de papel"
+NCM;54011011;sinteticas;capítulo 54 do SH;Linhas para costurar, de poliéster, não acondicionadas para venda a retalho
+NCM;54011012;sinteticas;capítulo 54 do SH;Linhas para costurar, de poliéster, acondicionadas para venda a retalho
+NCM;54011090;sinteticas;capítulo 54 do SH;Linhas para costurar, de outros filamentos sintéticos
+NCM;54012011;sinteticas;capítulo 54 do SH;Linhas para costurar, de raiom viscose, de alta tenacidade, não acondicionadas para venda a retalho
+NCM;54012012;sinteticas;capítulo 54 do SH;Linhas para costurar, de raiom viscose, de alta tenacidade, acondicionadas para venda a retalho
+NCM;54012090;sinteticas;capítulo 54 do SH;Linhas para costurar, de outros filamentos artificiais
+NCM;54026110;sinteticas;capítulo 54 do SH;Fio de aramida, retorcido ou retorcido múltiplo
+NCM;54026190;sinteticas;capítulo 54 do SH;Fio de náilon/outras poliamidas, retorcido/retorcido múltiplo
+NCM;54026200;sinteticas;capítulo 54 do SH;Fios de poliésteres, retorcido ou retorcido múltiplo
+NCM;54026300;sinteticas;capítulo 54 do SH;Outros fios, retorcidos ou retorcidos múltiplos, de polipropileno
+NCM;54026900;sinteticas;capítulo 54 do SH;Fios de outros filamentos sintéticos, retorcido/retorcido múltiplo
+NCM;54033110;sinteticas;capítulo 54 do SH;Fio de raiom crus ou branqueados viscose, sem torção ou com torção não superior a 120 voltas por metro
+NCM;54033190;sinteticas;capítulo 54 do SH;Outros Fios de raiom viscose, sem torção ou com torção não superior a 120 voltas por metro
+NCM;54034100;sinteticas;capítulo 54 do SH;Fio de raiom viscose, retorcido ou retorcido múltiplo
+NCM;54034200;sinteticas;capítulo 54 do SH;Fio de acetato de celulose, retorcido ou retorcido múltiplo
+NCM;54034900;sinteticas;capítulo 54 do SH;Fio de outros filamentos artificiais, retorcidos/retorcido múltiplo
+NCM;54060010;sinteticas;capítulo 54 do SH;Fios de filamentos sintéticos (exceto linhas para costurar), acondicionados para venda a retalho
+NCM;54060020;sinteticas;capítulo 54 do SH;Fios de filamentos artificiais (exceto linhas para costurar), acondicionados para venda a retalho
+NCM;54071011;sinteticas;capítulo 54 do SH;Tecidos obtidos a partir de fios de alta tenacidade, de aramida, sem fios de borracha
+NCM;54071019;sinteticas;capítulo 54 do SH;Outros tecidos obtidos a partir de fios de alta tenacidade, de náilon ou de outras poliamidas ou de poliésteres, sem fios de borracha
+NCM;54071021;sinteticas;capítulo 54 do SH;Tecidos obtidos a partir de fios de alta tenacidade, de aramidas, com fios de borracha
+NCM;54071029;sinteticas;capítulo 54 do SH;Outros tecidos obtidos a partir de fios de alta tenacidade, de náilon ou de outras poliamidas ou de poliésteres, com fios de borracha
+NCM;54072000;sinteticas;capítulo 54 do SH;Tecidos obtidos a partir de lâminas ou de formas semelhantes
+NCM;54073000;sinteticas;capítulo 54 do SH;"Tecidos mantas de fios de filamento sintético (""Tecidos"" mencionados na Nota 9 da Seção XI)"
+NCM;54074100;sinteticas;capítulo 54 do SH;Outros tecidos, que contenham pelo menos 85 %, em peso, de filamentos de náilon ou de outras poliamidas, crus ou branqueados
+NCM;54074200;sinteticas;capítulo 54 do SH;Outros tecidos, que contenham pelo menos 85 %, em peso, de filamentos de náilon ou de outras poliamidas, tintos
+NCM;54074300;sinteticas;capítulo 54 do SH;Outros tecidos, que contenham pelo menos 85 %, em peso, de filamentos de náilon ou de outras poliamidas, de fios de diversas cores
+NCM;54074400;sinteticas;capítulo 54 do SH;Outros tecidos, que contenham pelo menos 85 %, em peso, de filamentos de náilon ou de outras poliamidas, estampados
+NCM;54075100;sinteticas;capítulo 54 do SH;Outros tecidos, que contenham pelo menos 85 %, em peso, de filamentos de poliéster texturizados, crus ou branqueados
+NCM;54075210;sinteticas;capítulo 54 do SH;Outros tecidos, que contenham pelo menos 85 %, em peso, de filamentos de poliéster texturizados, tintos, sem fios de borracha
+NCM;54075220;sinteticas;capítulo 54 do SH;Outros tecidos, que contenham pelo menos 85 %, em peso, de filamentos de poliéster texturizados, tintos, com fios de borracha
+NCM;54075300;sinteticas;capítulo 54 do SH;Outros tecidos, que contenham pelo menos 85 %, em peso, de filamentos de poliéster texturizados, de fios de diversas cores
+NCM;54075400;sinteticas;capítulo 54 do SH;Outros tecidos, que contenham pelo menos 85 %, em peso, de filamentos de poliéster texturizados, estampados
+NCM;54076100;sinteticas;capítulo 54 do SH;Outros tecidos, que contenham pelo menos 85 %, em peso, de filamentos de poliéster não texturizados
+NCM;54076900;sinteticas;capítulo 54 do SH;Tecido de outros filamentos de poliéster que contenham pelo menos 85 %, em peso, de filamentos sintéticos
+NCM;54077100;sinteticas;capítulo 54 do SH;Outros tecidos, que contenham pelo menos 85 %, em peso, de filamentos sintéticos, crus ou branqueados
+NCM;54077200;sinteticas;capítulo 54 do SH;Outros tecidos, que contenham pelo menos 85 %, em peso, de filamentos sintéticos, tintos
+NCM;54077300;sinteticas;capítulo 54 do SH;Outros tecidos, que contenham pelo menos 85 %, em peso, de filamentos sintéticos, de fios de diversas cores
+NCM;54077400;sinteticas;capítulo 54 do SH;Outros tecidos, que contenham pelo menos 85 %, em peso, de filamentos sintéticos, estampados
+NCM;54078100;sinteticas;capítulo 54 do SH;Outros tecidos, que contenham menos de 85 %, em peso, de filamentos sintéticos, combinados, principal ou unicamente, com algodão, crus ou branqueados
+NCM;54078200;sinteticas;capítulo 54 do SH;Outros tecidos, que contenham menos de 85 %, em peso, de filamentos sintéticos, combinados, principal ou unicamente, com algodão, tintos
+NCM;54078300;sinteticas;capítulo 54 do SH;Outros tecidos, que contenham menos de 85 %, em peso, de filamentos sintéticos, combinados, principal ou unicamente, com algodão, de fios de diversas cores
+NCM;54078400;sinteticas;capítulo 54 do SH;Outros tecidos, que contenham menos de 85 %, em peso, de filamentos sintéticos, combinados, principal ou unicamente, com algodão, estampados
+NCM;54079100;sinteticas;capítulo 54 do SH;Outros tecidos de filamentos sintéticos, crus ou branqueados
+NCM;54079200;sinteticas;capítulo 54 do SH;Outros tecidos de filamentos sintéticos, tintos
+NCM;54079300;sinteticas;capítulo 54 do SH;Outros tecidos de filamentos sintéticos, de fios de diversas cores
+NCM;54079400;sinteticas;capítulo 54 do SH;Outros tecidos de filamentos sintéticos, estampados
+NCM;54081000;sinteticas;capítulo 54 do SH;Tecidos obtidos a partir de fios de alta tenacidade, de raiom viscose
+NCM;54082100;sinteticas;capítulo 54 do SH;Outros tecidos, que contenham pelo menos 85 %, em peso, de filamentos ou de lâminas ou formas semelhantes, artificiais, crus ou branqueados
+NCM;54082200;sinteticas;capítulo 54 do SH;Outros tecidos, que contenham pelo menos 85 %, em peso, de filamentos ou de lâminas ou formas semelhantes, artificiais, tintos
+NCM;54082300;sinteticas;capítulo 54 do SH;Outros tecidos, que contenham pelo menos 85 %, em peso, de filamentos ou de lâminas ou formas semelhantes, artificiais, de fios de diversas cores
+NCM;54082400;sinteticas;capítulo 54 do SH;Outros tecidos, que contenham pelo menos 85 %, em peso, de filamentos ou de lâminas ou formas semelhantes, artificiais, estampados
+NCM;54083100;sinteticas;capítulo 54 do SH;Outros tecidos de filamentos artificiais, crus ou branqueados
+NCM;54083200;sinteticas;capítulo 54 do SH;Outros tecidos de filamentos artificiais, tintos
+NCM;54083300;sinteticas;capítulo 54 do SH;Outros tecidos de filamentos artificiais, de fios de diversas cores
+NCM;54083400;sinteticas;capítulo 54 do SH;Outros tecidos de filamentos artificiais, estampados
+NCM;55051000;sinteticas;capítulo 55 do SH;Desperdícios de fibras sintéticas (incluindo os desperdícios da penteação, os de fios e os fiapos)
+NCM;55052000;sinteticas;capítulo 55 do SH;Desperdícios de fibras artificiais (incluindo os desperdícios da penteação, os de fios e os fiapos)
+NCM;55061000;sinteticas;capítulo 55 do SH;Fibras sintéticas descontínuas, cardadas, penteadas ou transformadas de outro modo para fiação, de náilon ou de outras poliamidas
+NCM;55062000;sinteticas;capítulo 55 do SH;Fibras sintéticas descontínuas, cardadas, penteadas ou transformadas de outro modo para fiação, de poliésteres
+NCM;55063000;sinteticas;capítulo 55 do SH;Fibras acrílicas ou modacrílicas, cardadas, penteadas ou transformadas de outro modo para fiação
+NCM;55069000;sinteticas;capítulo 55 do SH;Outras fibras sintéticas descontínuas, cardadas, penteadas ou transformadas de outro modo para fiação
+NCM;55070000;sinteticas;capítulo 55 do SH;Fibras artificiais descontínuas, cardadas, penteadas ou transformadas de outro modo para fiação
+NCM;55081000;sinteticas;capítulo 55 do SH;Linhas para costurar, de fibras sintéticas descontínuas, mesmo acondicionadas para venda a retalho
+NCM;55082000;sinteticas;capítulo 55 do SH;Linhas para costurar, de fibras artificiais descontínuas, mesmo acondicionadas para venda a retalho
+NCM;55091100;sinteticas;capítulo 55 do SH;Fio que contenham pelo menos 85 %, em peso, de fibras descontínuas de náilon ou de outras poliamidas, simples
+NCM;55091210;sinteticas;capítulo 55 do SH;Fio de retorcidos ou retorcidos múltiploes, que contenham pelo menos 85 %, em peso, de aramidas
+NCM;55091290;sinteticas;capítulo 55 do SH;Fio de fibras de náilon/outras poliamidas >= 85%, retorcido, etc
+NCM;55092100;sinteticas;capítulo 55 do SH;Fio de fibras de poliésteres >= 85%, simples
+NCM;55092200;sinteticas;capítulo 55 do SH;Fio de fibras de poliésteres >= 85%, retorcido/retorcido múltiplo
+NCM;55093100;sinteticas;capítulo 55 do SH;Fio de fibras acrílicas/modacrílicas >= 85%, simples
+NCM;55093200;sinteticas;capítulo 55 do SH;Fio de fibras acrílicas/modacrílicas >= 85%, retorcido,  etc
+NCM;55094100;sinteticas;capítulo 55 do SH;Fio de outras fibras sintéticas >= 85%, simples
+NCM;55094200;sinteticas;capítulo 55 do SH;Fio de outras fibras sintéticas >=85%, retorcido/retorcido múltiplo
+NCM;55095100;sinteticas;capítulo 55 do SH;Fio de fibras de poliésteres, combinadas, principal ou unicamente, com fibras artificiais descontínuas
+NCM;55095200;sinteticas;capítulo 55 do SH;Fio de fibras de poliésteres, combinadas, principal ou unicamente, com lã ou pelos finos
+NCM;55095300;sinteticas;capítulo 55 do SH;Fio de fibras de poliésteres, combinadas, principal ou unicamente, com algodão
+NCM;55095900;sinteticas;capítulo 55 do SH;Outros fios de fibras de poliésteres
+NCM;55096100;sinteticas;capítulo 55 do SH;Fio de fibras acrílicas ou modacrílicas, combinadas, principal ou unicamente, com lã ou pelos finos
+NCM;55096200;sinteticas;capítulo 55 do SH;Fio de fibras acrílicas ou modacrílicas, combinadas, principal ou unicamente, com algodão
+NCM;55096900;sinteticas;capítulo 55 do SH;Outros fios de fibras acrílicas ou modacrílicas
+NCM;55099100;sinteticas;capítulo 55 do SH;Fio de outras fibras sintéticas, combinados, principal ou unicamente, com lã ou pelos finos
+NCM;55099200;sinteticas;capítulo 55 do SH;Fio de outras fibras sintéticas, combinados, principal ou unicamente, com algodão
+NCM;55099900;sinteticas;capítulo 55 do SH;Outros fios de fibras sintéticas
+NCM;55101100;sinteticas;capítulo 55 do SH;Fios que contenham pelo menos 85 %, em peso, de fibras artificiais descontínuas, simples
+NCM;55101111;sinteticas;capítulo 55 do SH;Fios que contenham pelo menos 85 %, em peso, de fibras artificiais descontínuas, simples, obtidos a partir de fibras de celulose, de raiom viscose, exceto modal
+NCM;55101112;sinteticas;capítulo 55 do SH;Fios que contenham pelo menos 85 %, em peso, de fibras artificiais descontínuas, simples, obtidos a partir de fibras de celulose, de modal
+NCM;55101113;sinteticas;capítulo 55 do SH;Fios que contenham pelo menos 85 %, em peso, de fibras artificiais descontínuas, obtidos a partir de fibras de celulose, simples, de liocel
+NCM;55101119;sinteticas;capítulo 55 do SH;Fios que contenham pelo menos 85 %, em peso, de fibras artificiais descontínuas, simples, obtidos a partir de fibras de celulose, de outros materiais
+NCM;55101190;sinteticas;capítulo 55 do SH;Outros fios que contenham pelo menos 85 %, em peso, de fibras artificiais descontínuas, simples
+NCM;55101200;sinteticas;capítulo 55 do SH;Fios que contenham pelo menos 85 %, em peso, de fibras artificiais descontínuas, retorcidos ou retorcidos múltiplos
+NCM;55101211;sinteticas;capítulo 55 do SH;Fios que contenham pelo menos 85 %, em peso, de fibras artificiais descontínuas, retorcidos ou retorcidos múltiplos, obtidos a partir de fibras de celulose, de raiom viscose, exceto modal
+NCM;55101290;sinteticas;capítulo 55 do SH;Outros fios que contenham pelo menos 85 %, em peso, de fibras artificiais descontínuas, retorcidos ou retorcidos múltiplos
+NCM;55102000;sinteticas;capítulo 55 do SH;Outros fios de fibras artificiais descontínuas, combinados, principal ou unicamente, com lã ou pelos finos
+NCM;55102011;sinteticas;capítulo 55 do SH;Outros fios de fibras artificiais descontínuas, combinados, principal ou unicamente, com lã ou pelos finos, obtidos a partir de fibras de celulose, de raiom viscose, exceto modal
+NCM;55102012;sinteticas;capítulo 55 do SH;Outros fios de fibras artificiais descontínuas, combinados, principal ou unicamente, com lã ou pelos finos, obtidos a partir de fibras de celulose, de modal
+NCM;55102013;sinteticas;capítulo 55 do SH;Outros fios de fibras artificiais descontínuas, combinados, principal ou unicamente, com lã ou pelos finos, obtidos a partir de fibras de celulose, de liocel
+NCM;55102090;sinteticas;capítulo 55 do SH;Outros fios de fibras artificiais descontínuas, combinados, principal ou unicamente, com lã ou pelos finos, obtidos a partir de fibras que não sejam de celulose
+NCM;55103000;sinteticas;capítulo 55 do SH;Outros fios de fibras artificiais descontínuas, combinados, principal ou unicamente, com algodão
+NCM;55103011;sinteticas;capítulo 55 do SH;Outros fios de fibras artificiais descontínuas, combinados, principal ou unicamente, com algodão, obtidos a partir de fibras de celulose, de raiom viscose, exceto modal
+NCM;55103012;sinteticas;capítulo 55 do SH;Outros fios de fibras artificiais descontínuas, combinados, principal ou unicamente, com algodão, obtidos a partir de fibras de celulose, de modal
+NCM;55103013;sinteticas;capítulo 55 do SH;Outros fios de fibras artificiais descontínuas, combinados, principal ou unicamente, com algodão, obtidos a partir de fibras de celulose, de liocel
+NCM;55103019;sinteticas;capítulo 55 do SH;Outros fios de fibras artificiais descontínuas, combinados, principal ou unicamente, com algodão, obtidos a partir de fibras de celulose, de outros materiais
+NCM;55103090;sinteticas;capítulo 55 do SH;Outros fios de fibras artificiais descontínuas, combinados, principal ou unicamente, com algodão, obtidos a partir de fibras que não sejam de celulose
+NCM;55109000;sinteticas;capítulo 55 do SH;Outros fios de fibras artificiais descontínuas
+NCM;55109011;sinteticas;capítulo 55 do SH;Outros fios de fibras artificiais descontínuas, obtidos a partir de fibras de celulose, de raiom viscose, exceto modal
+NCM;55109012;sinteticas;capítulo 55 do SH;Outros fios de fibras artificiais descontínuas, obtidos a partir de fibras de celulose, de modal
+NCM;55109013;sinteticas;capítulo 55 do SH;Outros fios de fibras artificiais descontínuas, obtidos a partir de fibras de celulose, de liocel
+NCM;55109019;sinteticas;capítulo 55 do SH;Outros fios de fibras artificiais descontínuas, obtidos a partir de fibras de celulose, de outros materiais
+NCM;55109090;sinteticas;capítulo 55 do SH;Outros fios de fibras artificiais descontínuas, obtidos a partir de fibras que não sejam de celulose
+NCM;55111000;sinteticas;capítulo 55 do SH;Fios de fibras sintéticas descontínuas, que contenham pelo menos 85 %, em peso, destas fibras, acondicionados para venda a retalho
+NCM;55112000;sinteticas;capítulo 55 do SH;Fios de fibras sintéticas descontínuas, que contenham menos de 85 %, em peso, destas fibras, acondicionados para venda a retalho
+NCM;55113000;sinteticas;capítulo 55 do SH;Fios de fibras artificiais descontínuas, acondicionados para venda a retalho
+NCM;55121100;sinteticas;capítulo 55 do SH;Tecidos que contenham pelo menos 85 %, em peso, de fibras descontínuas de poliéster, crus ou branqueados
+NCM;55121900;sinteticas;capítulo 55 do SH;Outros tecidos que contenham pelo menos 85 %, em peso, de fibras descontínuas de poliéster
+NCM;55122100;sinteticas;capítulo 55 do SH;Tecidos que contenham pelo menos 85 %, em peso, de fibras descontínuas acrílicas ou modacrílicas, crus ou branqueados
+NCM;55122900;sinteticas;capítulo 55 do SH;Outros tecidos que contenham pelo menos 85 %, em peso, de fibras descontínuas acrílicas ou modacrílicas
+NCM;55129110;sinteticas;capítulo 55 do SH;Tecido de fibras de aramida, crus ou branqueados
+NCM;55129190;sinteticas;capítulo 55 do SH;Outros tecidos de outras fibras sintéticas descontínuas,  crus ou branqueados
+NCM;55129910;sinteticas;capítulo 55 do SH;Outros tecidos de fibras de aramida >= 85%
+NCM;55129990;sinteticas;capítulo 55 do SH;Outros tecidos de fibras sintéticas descontinuas >= 85%
+NCM;55131100;sinteticas;capítulo 55 do SH;Tecido de fibras descontínuas de poliéster < 85%, em ponto de tafetá, com algodão, peso <= 170 g/m2, cru/branqueado
+NCM;55131200;sinteticas;capítulo 55 do SH;Tecido de poliéster < 85% com algodão, peso <= 170 g/m2,  sarjado, cru/branqueado
+NCM;55131300;sinteticas;capítulo 55 do SH;Outros tecidos de poliéster < 85% com algodão, peso <= 170 g/m2, cru/branqueado
+NCM;55131900;sinteticas;capítulo 55 do SH;Outros tecidos de fibra sintética < 85% com algodão, peso <= 170 g/m2, cru/branqueado
+NCM;55132100;sinteticas;capítulo 55 do SH;Tecido de poliéster < 85% com algodão,  peso <= 170g/m2, tafetá, tinto
+NCM;55132310;sinteticas;capítulo 55 do SH;Outros tecidos de fibras descontínuas de poliéster, em ponto sarjado, incluindo o diagonal, cuja relação de textura não seja superior a 4, tintos
+NCM;55132390;sinteticas;capítulo 55 do SH;Outros tecidos de fibras descontínuas de poliéster, tintos
+NCM;55132900;sinteticas;capítulo 55 do SH;Outros tecidos de fibra sintética < 85% com algodão, peso <= 170 g/m2, tintos
+NCM;55133100;sinteticas;capítulo 55 do SH;Tecido poliéster < 85% com algodão, peso <= 170 g/m2, tafetá, diversas cores
+NCM;55133911;sinteticas;capítulo 55 do SH;Tecido de fios de diversas cores de fibras descontínuas de poliéster < 85%, em ponto sarjado, incluindo o diagonal, cuja relação de textura não seja superior a 4, peso <= 170 g/m2
+NCM;55133919;sinteticas;capítulo 55 do SH;Tecido de fios de diversas cores de fibras descontínuas de poliéster < 85%, peso <= 170 g/m2
+NCM;55133990;sinteticas;capítulo 55 do SH;Outros tecidos < 85% de fibras descontínuas sintéticas combinadas com algo
+NCM;55134100;sinteticas;capítulo 55 do SH;Tecido de poliéster < 85% com algodão, peso <= 170 g/m2,  tafetá, estampado
+NCM;55134911;sinteticas;capítulo 55 do SH;Tecido estampado < 85% fibras descontínuas de poliéster, em ponto sarjado, incluindo o diagonal, cuja relação de textura não seja superior a 4
+NCM;55134919;sinteticas;capítulo 55 do SH;Outros tecidos < 85% de fibras descontínuas de poliéster combinada com algodão
+NCM;55134990;sinteticas;capítulo 55 do SH;Outros tecidos < 85% de fibras descontínuas sintéticas combinadas com algodão
+NCM;55141100;sinteticas;capítulo 55 do SH;Tecido de fibras descontínuas de poliéster, que contenham menos de 85 %, em peso, destas fibras, combinados, principal ou unicamente, com algodão, de peso superior a 170 g/m2, em ponto de tafetá
+NCM;55141200;sinteticas;capítulo 55 do SH;Tecido de fibras descontínuas de poliéster, que contenham menos de 85 %, em peso, destas fibras, combinados, principal ou unicamente, com algodão, de peso > 170 g/m2, em ponto sarjado, incluindo o diagonal, cuja relação de textura não seja superior a 4
+NCM;55141910;sinteticas;capítulo 55 do SH;Outros tecidos < 85% fibra descontínuas poliéster, cru/branqueado, com algo
+NCM;55141990;sinteticas;capítulo 55 do SH;Outros tecidos < 85% fibra sintética descontínua cru/branqueado, com algodão
+NCM;55142100;sinteticas;capítulo 55 do SH;Tecido de poliéster < 85% com algodão, peso > 170 g/m2, tafetá, tinto
+NCM;55142200;sinteticas;capítulo 55 do SH;Tecido de poliéster < 85% com algodão, peso > 170 g/m2,  sarjado, tinto
+NCM;55142300;sinteticas;capítulo 55 do SH;Outros tecidos de poliéster < 85% com algodão,  peso > 170 g/m2, tintos
+NCM;55142900;sinteticas;capítulo 55 do SH;Outros tecidos de fibra sintética < 85% com algodão, peso > 170 g/m2, tintos
+NCM;55143011;sinteticas;capítulo 55 do SH;Tecidos < 85% fibra descontínua de poliéster, tafetá, combinado com algodão
+NCM;55143012;sinteticas;capítulo 55 do SH;Tecido < 85% fibras descontínuas, fios de diversas cores, com algodão, ponto sarjado
+NCM;55143019;sinteticas;capítulo 55 do SH;Outros tecidos < 85% fibras descontínuas de poliéster, fios de diversas cores, com algodão
+NCM;55143090;sinteticas;capítulo 55 do SH;Outros tecidos < 85% fibras descontínuas sintéticas, fios de diversas cores, com algodão
+NCM;55144100;sinteticas;capítulo 55 do SH;Tecido de poliéster < 85% com algodão, peso > 170 g/m2, tafetá,  estampado
+NCM;55144200;sinteticas;capítulo 55 do SH;Tecido de poliéster < 85% com algodão, peso > 170 g/m2, sarjado,  estampado
+NCM;55144300;sinteticas;capítulo 55 do SH;Outros tecidos de poliéster < 85% com algodão, peso > 170 g/m2,  estampados
+NCM;55144900;sinteticas;capítulo 55 do SH;Outros tecidos de fibra sintética < 85% com algodão, peso > 170 g/m2, estampado
+NCM;55151100;sinteticas;capítulo 55 do SH;Tecido de fibras descontínuas de poliéster, combinadas, principal ou unicamente, com fibras descontínuas de raiom viscose
+NCM;55151200;sinteticas;capítulo 55 do SH;Tecido de fibras descontínuas de poliéster, combinadas, principal ou unicamente, com filamentos sintéticos ou artificiais
+NCM;55151300;sinteticas;capítulo 55 do SH;Tecido de fibras descontínuas de poliéster, combinadas, principal ou unicamente, com lã ou pelos finos
+NCM;55151900;sinteticas;capítulo 55 do SH;Outros tecidos de fibras descontínuas de poliéster
+NCM;55152100;sinteticas;capítulo 55 do SH;Tecido de fibras descontínuas acrílicas ou modacrílicas, combinadas, principal ou unicamente, com filamentos sintéticos ou artificiais
+NCM;55152200;sinteticas;capítulo 55 do SH;Tecido de fibras descontínuas acrílicas ou modacrílicas, combinadas, principal ou unicamente, com lã ou pelos finos
+NCM;55152900;sinteticas;capítulo 55 do SH;Outros tecidos de fibras descontínuas acrílicas ou modacrílicas
+NCM;55159100;sinteticas;capítulo 55 do SH;Outros tecidos de fibras sintéticas descontínuas, combinados, principal ou unicamente, com filamentos sintéticos ou artificiais
+NCM;55159910;sinteticas;capítulo 55 do SH;Outros tecidos de fibras sintéticas descontínuas, combinados, principal ou unicamente, com lã ou pelos finos
+NCM;55159990;sinteticas;capítulo 55 do SH;Outros tecidos de fibras sintéticas descontínuas
+NCM;55161100;sinteticas;capítulo 55 do SH;Tecidos que contenham pelo menos 85 %, em peso, de fibras artificiais descontínuas, crus ou branqueados
+NCM;55161200;sinteticas;capítulo 55 do SH;Tecidos que contenham pelo menos 85 %, em peso, de fibras artificiais descontínuas, tintos
+NCM;55161300;sinteticas;capítulo 55 do SH;Tecidos que contenham pelo menos 85 %, em peso, de fibras artificiais descontínuas, de fios de diversas cores
+NCM;55161400;sinteticas;capítulo 55 do SH;Tecidos que contenham pelo menos 85 %, em peso, de fibras artificiais descontínuas, estampados
+NCM;55162100;sinteticas;capítulo 55 do SH;Tecidos que contenham menos de 85 %, em peso, de fibras artificiais descontínuas, combinadas, principal ou unicamente, com filamentos sintéticos ou artificiais, crus ou branqueados
+NCM;55162200;sinteticas;capítulo 55 do SH;Tecidos que contenham menos de 85 %, em peso, de fibras artificiais descontínuas, combinadas, principal ou unicamente, com filamentos sintéticos ou artificiais, tintos
+NCM;55162300;sinteticas;capítulo 55 do SH;Tecidos que contenham menos de 85 %, em peso, de fibras artificiais descontínuas, combinadas, principal ou unicamente, com filamentos sintéticos ou artificiais, de fios de diversas cores
+NCM;55162400;sinteticas;capítulo 55 do SH;Tecidos que contenham menos de 85 %, em peso, de fibras artificiais descontínuas, combinadas, principal ou unicamente, com filamentos sintéticos ou artificiais, estampados
+NCM;55163100;sinteticas;capítulo 55 do SH;Tecidos que contenham menos de 85 %, em peso, de fibras artificiais descontínuas, combinadas, principal ou unicamente, com lã ou pelos finos, crus ou branqueados
+NCM;55163200;sinteticas;capítulo 55 do SH;Tecidos que contenham menos de 85 %, em peso, de fibras artificiais descontínuas, combinadas, principal ou unicamente, com lã ou pelos finos, tintos
+NCM;55163300;sinteticas;capítulo 55 do SH;Tecidos que contenham menos de 85 %, em peso, de fibras artificiais descontínuas, combinadas, principal ou unicamente, com lã ou pelos finos, de fios de diversas cores
+NCM;55163400;sinteticas;capítulo 55 do SH;Tecidos que contenham menos de 85 %, em peso, de fibras artificiais descontínuas, combinadas, principal ou unicamente, com lã ou pelos finos, estampados
+NCM;55164100;sinteticas;capítulo 55 do SH;Tecidos que contenham menos de 85 %, em peso, de fibras artificiais descontínuas, combinadas, principal ou unicamente, com algodão, crus ou branqueados
+NCM;55164200;sinteticas;capítulo 55 do SH;Tecidos que contenham menos de 85 %, em peso, de fibras artificiais descontínuas, combinadas, principal ou unicamente, com algodão, tintos
+NCM;55164300;sinteticas;capítulo 55 do SH;Tecidos que contenham menos de 85 %, em peso, de fibras artificiais descontínuas, combinadas, principal ou unicamente, com algodão, de fios de diversas cores
+NCM;55164400;sinteticas;capítulo 55 do SH;Tecidos que contenham menos de 85 %, em peso, de fibras artificiais descontínuas, combinadas, principal ou unicamente, com algodão, estampados
+NCM;55169100;sinteticas;capítulo 55 do SH;Outros tecidos de fibras artificiais descontínuas, crus ou branqueados
+NCM;55169200;sinteticas;capítulo 55 do SH;Outros tecidos de fibras artificiais descontínuas, tintos
+NCM;55169300;sinteticas;capítulo 55 do SH;Outros tecidos de fibras artificiais descontínuas, de fios de diversas cores
+NCM;55169400;sinteticas;capítulo 55 do SH;Outros tecidos de fibras artificiais descontínuas, estampados
+NCM;56012110;algodao;descrição da NCM;Pastas (ouates) de algodão
+NCM;56012190;algodao;descrição da NCM;Outros artigos de pastas (ouates) de algodão
+NCM;56012211;sinteticas;descrição da NCM;Pastas (ouates) de fibras de aramida
+NCM;56012219;sinteticas;descrição da NCM;Pastas (ouates) de outras fibras sintéticas ou artificiais
+NCM;56012299;sinteticas;descrição da NCM;Outros artigos de pastas de fibras sintéticas ou artificiais
+NCM;56012900;outros;descrição sem fibra;Pastas/outros artigos de pastas, de outras matérias têxteis
+NCM;56013010;sinteticas;descrição da NCM;Tontisses, nós e bolotas de matérias têxteis, de aramida
+NCM;56013090;outros;descrição sem fibra;Tontisses, nós e bolotas, de outras matérias têxteis
+NCM;56021000;outros;descrição sem fibra;Feltros agulhados e artefatos obtidos por costura por entrelaçamento (cousus-tricotés)
+NCM;56022100;naturais;descrição da NCM;Outros feltros, não impregnados, nem revestidos, nem recobertos, nem estratificados, de lã ou de pelos finos
+NCM;56022900;outros;descrição sem fibra;Outros feltros, não impregnados, nem revestidos, nem recobertos, nem estratificados, de outras matérias têxteis
+NCM;56029000;outros;descrição sem fibra;Outros feltros, mesmo impregnados, revestidos, recobertos ou estratificados
+NCM;56031110;sinteticas;descrição da NCM;Falsos tecidos de aramida, mesmo impregnados, revestidos, recobertos ou estratificados, de peso não superior a 25 g/m2
+NCM;56031120;sinteticas;descrição da NCM;Falsos tecidos de poliéster, mesmo impregnados, revestidos, recobertos ou estratificados, de peso não superior a 25 g/m2
+NCM;56031130;sinteticas;descrição da NCM;Falsos tecidos de polipropileno, mesmo impregnados, revestidos, recobertos ou estratificados, de peso não superior a 25 g/m2
+NCM;56031140;sinteticas;descrição da NCM;Falsos tecidos de raiom viscose, mesmo impregnados, revestidos, recobertos ou estratificados, de peso não superior a 25 g/m2
+NCM;56031190;sinteticas;descrição da NCM;Falsos tecidos de outros filamentos sintéticos ou artificiais, de peso não superior a 25 g/m2
+NCM;56031210;sinteticas;descrição da NCM;Falsos tecidos de filamento de polietileno de alta densidade, de peso superior a 25 g/m2, mas não superior a 70 g/m2
+NCM;56031220;sinteticas;descrição da NCM;Falsos tecidos de filamentos de aramida, de peso superior a 25 g/m2, mas não superior a 70 g/m2
+NCM;56031230;sinteticas;descrição da NCM;Falsos tecidos de poliéster, de peso superior a 25 g/m2, mas não superior a 70 g/m2
+NCM;56031240;sinteticas;descrição da NCM;Falsos tecidos de polipropileno, de peso superior a 25 g/m2, mas não superior a 70 g/m2
+NCM;56031250;sinteticas;descrição da NCM;Falsos tecidos de raiom viscose, de peso superior a 25 g/m2, mas não superior a 70 g/m2
+NCM;56031290;sinteticas;descrição da NCM;Falsos tecidos de outros filamentos sintéticos ou artificiais, de peso superior a 25 g/m2, mas não superior a 70 g/m2
+NCM;56031310;sinteticas;descrição da NCM;Falsos tecidos de filamento de polietileno alta densidade, de peso superior a 70 g/m2 mas não superior a 150 g/m2
+NCM;56031320;sinteticas;descrição da NCM;Falsos tecidos de filamentos de aramida, de peso superior a 70 g/m2 mas não superior a 150 g/m2
+NCM;56031330;sinteticas;descrição da NCM;Falsos tecidos de poliéster, de peso superior a 70 g/m2 mas não superior a 150 g/m2
+NCM;56031340;sinteticas;descrição da NCM;Falsos tecidos de polipropileno, de peso superior a 70 g/m2 mas não superior a 150 g/m2
+NCM;56031350;sinteticas;descrição da NCM;Falsos tecidos de raiom viscose, de peso superior a 70 g/m2 mas não superior a 150 g/m2
+NCM;56031390;sinteticas;descrição da NCM;Falsos tecidos de outros filamentos sintéticos/artificiais, de peso superior a 70 g/m2 mas não superior a 150 g/m2
+NCM;56031410;sinteticas;descrição da NCM;Falsos tecidos de filamentos de aramida, de peso superior a 150 g/m2
+NCM;56031420;sinteticas;descrição da NCM;Falsos tecidos de poliéster, de peso superior a 150 g/m2
+NCM;56031430;sinteticas;descrição da NCM;Falsos tecidos de polipropileno, de peso superior a 150 g/m2
+NCM;56031440;sinteticas;descrição da NCM;Falsos tecidos de raiom viscose, de peso superior a 150 g/m2
+NCM;56031490;sinteticas;descrição da NCM;Falsos tecidos de outros filamentos sintéticos ou artificiais, de peso superior a 150 g/m2
+NCM;56039100;outros;descrição sem fibra;Outros falsos tecidos, peso <= 25 g/m2
+NCM;56039110;sinteticas;descrição da NCM;Outros falsos tecidos de poliéster, de peso não superior a 25 g/m2
+NCM;56039120;sinteticas;descrição da NCM;Outros falsos tecidos de polipropileno, de peso não superior a 25 g/m2
+NCM;56039130;sinteticas;descrição da NCM;Outros falsos tecidos de raiom viscose, de peso não superior a 25 g/m2
+NCM;56039190;outros;descrição sem fibra;Outros falsos tecidos, de peso não superior a 25 g/m2
+NCM;56039210;sinteticas;descrição da NCM;Outros falsos tecidos de polietileno de alta densidade, de peso superior a 25 g/m2 mas não superior a 70 g/m2
+NCM;56039220;sinteticas;descrição da NCM;Outros falsos tecidos de poliéster, de peso superior a 25 g/m2 mas não superior a 70 g/m2
+NCM;56039230;sinteticas;descrição da NCM;Outros falsos tecidos de polipropileno, de peso superior a 25 g/m2 mas não superior a 70 g/m2
+NCM;56039240;sinteticas;descrição da NCM;Outros falsos tecidos de raiom viscose, de peso superior a 25 g/m2 mas não superior a 70 g/m2
+NCM;56039290;outros;descrição sem fibra;Outros falsos tecidos, de peso superior a 25 g/m2 mas não superior a 70 g/m2
+NCM;56039310;sinteticas;descrição da NCM;Outros falsos tecidos de polietileno de alta densidade, de peso superior a 70 g/m2 mas não superior a 150 g/m2
+NCM;56039320;sinteticas;descrição da NCM;Outros falsos tecidos de poliéster, de peso superior a 70 g/m2 mas não superior a 150 g/m2
+NCM;56039330;sinteticas;descrição da NCM;Outros falsos tecidos de polipropileno, de peso superior a 70 g/m2 mas não superior a 150 g/m2
+NCM;56039340;sinteticas;descrição da NCM;Outros falsos tecidos raiom viscose, de peso superior a 70 g/m2 mas não superior a 150 g/m2
+NCM;56039390;outros;descrição sem fibra;Outros falsos tecidos, de peso superior a 70 g/m2 mas não superior a 150 g/m2
+NCM;56039400;outros;descrição sem fibra;Outros falsos tecidos, de peso superior a 150 g/m2
+NCM;56039410;sinteticas;descrição da NCM;Outros falsos tecidos de poliéster, de peso superior a 150 g/m2
+NCM;56039420;sinteticas;descrição da NCM;Outros falsos tecidos de polipropileno, de peso superior a 150 g/m2
+NCM;56039430;sinteticas;descrição da NCM;Outros falsos tecidos de raiom viscose, de peso superior a 150 g/m2
+NCM;56039490;outros;descrição sem fibra;Outros falsos tecidos, de peso superior a 150 g/m2
+NCM;56041000;outros;descrição sem fibra;Fios e cordas, de borracha, recobertos de têxteis
+NCM;56049010;naturais;descrição da NCM;Imitações de categute constituídas por fios de seda
+NCM;56049021;sinteticas;descrição da NCM;Fios de alta tenacidade, de poliésteres, náilon ou de outras poliamidas, ou de raiom viscose, impregnados ou revestidos, com borracha
+NCM;56049022;sinteticas;descrição da NCM;Fios de alta tenacidade, de poliésteres, náilon ou de outras poliamidas, ou de raiom viscose, impregnados ou revestidos, com plástico
+NCM;56049090;sinteticas;descrição da NCM;Outros fios de alta tenacidade, de poliésteres, náilon ou de outras poliamidas, ou de raiom viscose, impregnados ou revestidos
+NCM;56050010;outros;descrição sem fibra;Fios metálicos e fios metalizados, mesmo revestidos por enrolamento, constituídos por fios têxteis,lâminas ou formas semelhantes das posições 5404/5405,combinados com metal sob a forma de fios,de lâminas ou pós,ou recobertos de metal, com metais preciosos
+NCM;56050020;outros;descrição sem fibra;Fios metálicos e fios metalizados, mesmo revestidos por enrolamento, constituídos por fios têxteis,lâminas ou formas semelhantes das posições 5404/5405,combinados com metal sob a forma de fios,de lâminas ou pós,ou recobertos de metal
+NCM;56050090;outros;descrição sem fibra;Outros fios metálicos e fios metalizados, mesmo revestidos por enrolamento, constituídos por fios têxteis, lâminas ou formas semelhantes das posições 54.04 ou 54.05, combinados com metal sob a forma de fios, de lâminas ou de pós, ou recobertos de metal
+NCM;56060000;outros;descrição sem fibra;"Fios revestidos por enrolamento, lâminas e formas semelhantes das posições 5404 ou 5405,revestidas por enrolamento, exceto os da posição 5605 e os fios de crina revestidos por enrolamento;fios de froco (chenille);fios denominados ""de cadeia"" (chaînette)"
+NCM;56072100;outros;descrição sem fibra;Cordéis para atadeiras ou enfardadeiras, de sisal ou de outras fibras têxteis do gênero Agave
+NCM;56072900;naturais;descrição da NCM;"Outros cordéis, cordas e cabos, de sisal/outras fibras ""agave"""
+NCM;56074100;sinteticas;descrição da NCM;Cordéis para atadeiras ou enfardadeiras, de polietileno ou de polipropileno
+NCM;56074900;sinteticas;descrição da NCM;Outros cordéis, cordas, etc, de polietileno/polipropileno
+NCM;56075011;sinteticas;descrição da NCM;Cordéis, cordas e cabos, de fibras de náilon
+NCM;56075019;sinteticas;descrição da NCM;Cordéis, cordas e cabos, de fibras de outras poliamidas
+NCM;56075090;sinteticas;descrição da NCM;Cordéis, cordas e cabos, de outras fibras sintéticas
+NCM;56079010;algodao;descrição da NCM;Cordéis, cordas e cabos, de algodão
+NCM;56079020;naturais;descrição da NCM;Cordéis, corda, cabo, de juta, inferior ao número métrico 0,75 por fio simples
+NCM;56079090;outros;descrição sem fibra;Cordéis, cordas e cabos, de outras matérias têxteis
+NCM;56081100;sinteticas;descrição da NCM;Redes confeccionadas para a pesca, de matérias têxteis sintéticas ou artificiais
+NCM;56081900;sinteticas;descrição da NCM;Outras redes confeccionadas de matérias têxteis sintéticas ou artificiais
+NCM;56089000;outros;descrição sem fibra;Redes de malhas com nós, etc, de outras matérias têxteis
+NCM;56090010;algodao;descrição da NCM;Artigos de fios, lâminas ou formas semelhantes das posições 54.04 ou 54.05, cordéis, cordas ou cabos, não especificados nem compreendidos noutras posições, de algodão
+NCM;56090090;outros;descrição sem fibra;Artigos de fios, lâminas ou formas semelhantes das posições 54.04 ou 54.05, cordéis, cordas ou cabos, não especificados nem compreendidos noutras posições, de outras matérias
+NCM;57011011;naturais;descrição da NCM;Tapete de lã, de pontos nodados ou enrolados, feitos a mão
+NCM;57011012;naturais;descrição da NCM;Tapete de lã, de pontos nodados ou enrolados, feitos a máquina
+NCM;57011020;naturais;descrição da NCM;Tapete de pelos finos, de pontos nodados ou enrolados, mesmo confeccionados
+NCM;57019000;outros;descrição sem fibra;Tapete de pontos nodados ou enrolados, mesmo confeccionados, de outras matérias têxteis
+NCM;57021000;outros;descrição sem fibra;Tapetes denominados Kelim ou Kilim, Schumacks ou Soumak, Karamanie e tapetes semelhantes tecidos a mão
+NCM;57022000;naturais;descrição da NCM;Revestimentos para pisos (pavimentos), de cairo (fibras de coco)
+NCM;57023100;naturais;descrição da NCM;Tapete, etc, de lã ou de pelos finos, aveludado, não confeccionado
+NCM;57023200;sinteticas;descrição da NCM;Tapete, etc, de matérias têxteis sintéticas ou artificiais, aveludado, não confeccionado
+NCM;57023900;outros;descrição sem fibra;Tapete, etc, de outras matérias têxteis, aveludado, não confeccionado
+NCM;57024100;naturais;descrição da NCM;Tapete, etc, de lã ou pelos finos, aveludado, confeccionado
+NCM;57024200;sinteticas;descrição da NCM;Tapete, etc, de matérias têxteis sintéticas ou artificiais, aveludado, confeccionado
+NCM;57024900;outros;descrição sem fibra;Tapete, etc, de outras matérias têxteis, aveludado, confeccionado
+NCM;57025010;naturais;descrição da NCM;Tapetes revestidos para pavimento, não aveludado, não confeccionado, de lã ou de pelos finos
+NCM;57025020;sinteticas;descrição da NCM;Tapetes revestidos para pavimento, não aveludado, não confeccionado, de matérias têxteis sintéticas ou artificiais
+NCM;57025090;outros;descrição sem fibra;Tapetes revestidos para pavimento, não aveludado, não confeccionado, outras matérias
+NCM;57029100;naturais;descrição da NCM;Tapete, etc, de lã ou de pelos finos, não aveludado, confeccionado
+NCM;57029200;sinteticas;descrição da NCM;Tapete, etc, de matérias têxteis sintéticas ou artificiais, não aveludado, confeccionado
+NCM;57029900;outros;descrição sem fibra;Tapete, etc, de outras matérias têxteis, não aveludado, confeccionado
+NCM;57031000;naturais;descrição da NCM;Tapete/revestimento para pavimento, de lã ou de pelos finos, tufado
+NCM;57032000;sinteticas;descrição da NCM;Tapete/revestimento para pavimento, de náilon ou de outras poliamidas, tufado
+NCM;57032100;sinteticas;descrição da NCM;Grama (relva), de náilon ou de outras poliamidas
+NCM;57032900;sinteticas;descrição da NCM;Outros tapetes e revestimentos para pisos (pavimentos), de náilon ou de outras poliamidas, tufados, mesmo confeccionados
+NCM;57033000;sinteticas;descrição da NCM;Tapete/revestimento para pavimento, de outras matérias têxteis sintéticas ou de matérias têxteis artificiais, tufado
+NCM;57033100;sinteticas;descrição da NCM;Grama sintética ou artificial, exceto de náilon ou de outras poliamidas
+NCM;57033900;sinteticas;descrição da NCM;Outros tapetes e revestimentos para pisos (pavimentos), de outras matérias têxteis sintéticas ou de matérias têxteis artificiais, exceto grama (relva), tufados, mesmo confeccionados
+NCM;57039000;outros;descrição sem fibra;Tapete/revestimento para pavimento, de outras matérias têxteis
+NCM;57041000;outros;descrição sem fibra;Ladrilhos de feltro, para revestimento de pavimento, de superfície não superior a 0,3 m2
+NCM;57049000;outros;descrição sem fibra;Outros tapetes/revestimentos para pavimento, de feltro
+NCM;57050000;outros;descrição sem fibra;Outros tapetes e revestimentos para pisos (pavimentos), de matérias têxteis, mesmo confeccionados
+NCM;58011000;naturais;descrição da NCM;Veludos e pelúcias tecidos, de lã ou pelos finos
+NCM;58012100;algodao;descrição da NCM;Veludos e pelúcias obtidos por trama, não cortados, de algodão
+NCM;58012200;algodao;descrição da NCM;Veludos e pelúcias obtidos por trama, cortados, canelados (côtelés), de algodão
+NCM;58012300;algodao;descrição da NCM;Outros veludos e pelúcias obtidos por trama, de algodão
+NCM;58012400;algodao;descrição da NCM;Veludo/pelúcia, tecido, da urdidura de algodão, não cortado
+NCM;58012500;algodao;descrição da NCM;Veludo/pelúcia, tecido, da urdidura de algodão, cortado
+NCM;58012600;algodao;descrição da NCM;Tecido de froco (chenille), de algodão
+NCM;58012700;algodao;descrição da NCM;Veludos e pelúcias obtidos por urdidura, de algodão
+NCM;58013100;sinteticas;descrição da NCM;Veludos e pelúcias obtidos por trama, não cortados, de fibras sintéticas ou artificiais
+NCM;58013200;sinteticas;descrição da NCM;Veludos e pelúcias obtidos por trama, cortados, canelados (côtelés), de fibras sintéticas ou artificiais
+NCM;58013300;sinteticas;descrição da NCM;Outros veludos e pelúcias obtidos por trama, de fibras sintéticas ou artificiais
+NCM;58013400;sinteticas;descrição da NCM;Veludo/pelúcia, tecido, da urdidura fibra sintética/artificial, não cortado
+NCM;58013500;sinteticas;descrição da NCM;Veludo/pelúcia, tecido, da urdidura, de fibras sintéticas ou artificiais, cortado
+NCM;58013600;sinteticas;descrição da NCM;Tecido de froco (chenille) de fibras sintéticas ou artificiais
+NCM;58013700;sinteticas;descrição da NCM;Veludos e pelúcias obtidos por urdidura, de fibras sintéticas ou artificiais
+NCM;58019000;outros;descrição sem fibra;Veludos e pelúcias, tecido, de outras matérias têxteis
+NCM;58021000;outros;descrição sem fibra;Tecidos atoalhados (turcos), exceto os artigos da posição 58.06
+NCM;58021100;algodao;descrição da NCM;Tecido atoalhado, de algodão, cru
+NCM;58021900;algodao;descrição da NCM;Outros tecidos atoalhados, de algodão
+NCM;58022000;outros;descrição sem fibra;Tecido atoalhado, de outras matérias têxteis
+NCM;58023000;outros;descrição sem fibra;Tecidos tufados
+NCM;58030010;algodao;descrição da NCM;Tecidos em ponto de gaze, exceto os artefatos da posição 58.06, de algodão
+NCM;58030090;outros;descrição sem fibra;Tecidos em ponto de gaze, exceto os artefatos da posição 58.06, de outras matérias têxteis
+NCM;58041010;algodao;descrição da NCM;Tules, filó e tecidos de malhas com nós, de algodão
+NCM;58041090;outros;descrição sem fibra;Outras tules, filós e tecidos de malhas com nós
+NCM;58042100;sinteticas;descrição da NCM;Renda de fibras sintéticas ou artificiais, de fabricação mecânica
+NCM;58042910;algodao;descrição da NCM;Renda de algodão, de fabricação mecânica
+NCM;58042990;outros;descrição sem fibra;Renda de outras matérias têxteis, de fabricação mecânica
+NCM;58043010;algodao;descrição da NCM;Renda de algodão, de fabricação manual
+NCM;58043090;outros;descrição sem fibra;Outras rendas de fabricação manual
+NCM;58050010;algodao;descrição da NCM;Tapeçarias de algodão, tecidas à mão ou feitas à agulha
+NCM;58050020;sinteticas;descrição da NCM;Tapeçarias de fibras sintéticas ou artificiais, tecidas à mão, etc
+NCM;58050090;outros;descrição sem fibra;Tapeçarias de outras matérias têxteis, tecidas à mão, etc
+NCM;58061000;outros;descrição sem fibra;Fitas de veludo, de pelúcias, de tecidos de froco (chenille) ou de tecidos atoalhados
+NCM;58062000;sinteticas;descrição da NCM;Outras fitas que contenham, em peso, 5 % ou mais de fios de elastômeros ou de fios de borracha
+NCM;58063100;algodao;descrição da NCM;Fitas de algodão
+NCM;58063200;sinteticas;descrição da NCM;Fitas de fibras sintéticas ou artificiais
+NCM;58063900;outros;descrição sem fibra;Fitas de outras matérias têxteis
+NCM;58064000;outros;descrição sem fibra;Fitas sem trama, de fios ou fibras paralelizados e colados (bolducs)
+NCM;58071000;outros;descrição sem fibra;Etiquetas, emblemas e artefatos semelhantes de matérias têxteis, em peça, em fitas ou recortados em forma própria, não bordados, de tecidos
+NCM;58079000;outros;descrição sem fibra;Etiquetas, emblemas e artefatos semelhantes de matérias têxteis, em peça, em fitas ou recortados em forma própria, não bordados, outros materiais
+NCM;58081000;outros;descrição sem fibra;Tranças em peças
+NCM;58089000;outros;descrição sem fibra;"Artigos de passamanaria e artigos ornamentais análogos, em peça, não bordados, exceto de malha; borlas, pompons e artefatos semelhantes"
+NCM;58090000;outros;descrição sem fibra;Tecidos de fios de metal e tecidos de fios metálicos ou de fios têxteis metalizados da posição 56.05, dos tipos utilizados em vestuário, para guarnição de interiores ou usos semelhantes, não especificados nem compreendidos noutras posições
+NCM;58101000;outros;descrição sem fibra;Bordados químicos ou aéreos e bordados com fundo recortado, em tiras ou em motivos
+NCM;58109100;algodao;descrição da NCM;Bordados de algodão, em peça, em tiras ou em motivos
+NCM;58109200;sinteticas;descrição da NCM;Bordados de fibras sintéticas ou artificiais, em peça, tiras ou motivos
+NCM;58109900;outros;descrição sem fibra;Bordados de outras matérias têxteis, em peça/tiras/motivos
+NCM;58110000;outros;descrição sem fibra;Artefatos têxteis matelassês em peça, constituídos por uma ou várias camadas de matérias têxteis associadas a uma matéria de enchimento ou estofamento, acolchoados por qualquer processo, exceto os bordados da posição 58.10
+NCM;59011000;outros;descrição sem fibra;Tecidos revestidos de cola ou de matérias amiláceas, dos tipos utilizados na encadernação, cartonagem ou usos semelhantes
+NCM;59019000;outros;descrição sem fibra;"Telas para decalque e telas transparentes para desenho; telas preparadas para pintura; entretelas e tecidos rígidos semelhantes, dos tipos utilizados em chapéus e artefatos de uso semelhante"
+NCM;59021010;sinteticas;descrição da NCM;Telas para pneumáticos com fios de alta tenacidade de náilon ou de outras poliamidas, impregnadas, recobertas ou revestidas com borracha
+NCM;59021090;sinteticas;descrição da NCM;Outras telas para pneumáticos, de fios de alta tenacidade de náilon ou de outras poliamidas
+NCM;59022000;sinteticas;descrição da NCM;Telas para pneumáticos fabricadas com fios de alta tenacidade, de poliésteres
+NCM;59029000;sinteticas;descrição da NCM;Telas para pneumáticos fabricadas com fios de alta tenacidade, de raiom viscose
+NCM;59031000;outros;descrição sem fibra;Tecidos impregnados, revestidos, recobertos ou estratificados, com plástico, exceto os da posição 59.02, com poli(cloreto de vinila)
+NCM;59032000;outros;descrição sem fibra;Tecidos impregnados, revestidos, recobertos ou estratificados, com plástico, exceto os da posição 59.02, com poliuretano
+NCM;59039000;outros;descrição sem fibra;Tecidos impregnados, revestidos, recobertos ou estratificados, com outros plásticos
+NCM;59061000;outros;descrição sem fibra;Fitas adesivas de largura não superior a 20 cm, com borracha
+NCM;59069100;outros;descrição sem fibra;Tecidos de malha, com borracha
+NCM;59069900;outros;descrição sem fibra;Outros tecidos com borracha, exceto os da posição 59.02
+NCM;59070000;outros;descrição sem fibra;"Outros tecidos impregnados, revestidos ou recobertos; telas pintadas para cenários teatrais, para fundos de estúdio ou para usos semelhantes"
+NCM;59080000;outros;descrição sem fibra;"Mechas de matérias têxteis, tecidas, entrançadas ou tricotadas, para candeeiros, fogareiros, isqueiros, velas e semelhantes; camisas de incandescência e tecidos tubulares tricotados para a sua fabricação, mesmo impregnados"
+NCM;59090000;outros;descrição sem fibra;Mangueiras e tubos semelhantes, de matérias têxteis, mesmo com reforço ou acessórios de outras matérias
+NCM;59100000;outros;descrição sem fibra;Correias transportadoras ou de transmissão, de matérias têxteis, mesmo impregnadas, revestidas ou recobertas, de plástico, ou estratificadas com plástico ou reforçadas com metal ou com outras matérias
+NCM;59111000;outros;descrição sem fibra;Tecidos, feltros e tecidos forrados de feltro, combinados com uma ou mais camadas de borracha, couro ou de outras matérias, dos tipos utilizados na fabricação de guarnições de cardas, e produtos análogos para outros usos técnicos, etc...
+NCM;59112010;sinteticas;descrição da NCM;Gazes e telas para peneirar, mesmo confeccionadas, de matéria têxtil sintética ou artificial, em peça
+NCM;59112090;outros;descrição sem fibra;Gazes e telas para peneirar, mesmo confeccionadas, de outras matérias têxteis
+NCM;59113100;outros;descrição sem fibra;Tecidos e feltros, sem fim ou com dispositivos de união, dos tipos utilizados nas máquinas para fabricação de papel ou máquinas semelhantes (para obtenção de pasta de papel ou fibrocimento, por exemplo), de peso inferior a 650 g/m2
+NCM;59113200;outros;descrição sem fibra;Tecidos e feltros, sem fim ou com dispositivos de união, dos tipos utilizados nas máquinas para fabricação de papel ou máquinas semelhantes (para obtenção de pasta de papel ou fibrocimento, por exemplo), de peso igual ou superior a 650 g/m2
+NCM;59114000;outros;descrição sem fibra;Tecidos filtrantes e tecidos espessos, compreendendo os de cabelo, dos tipos usados em prensas de óleo ou outros usos técnicos análogos
+NCM;59119000;outros;descrição sem fibra;Outros produtos/artefatos, de matérias têxteis, para uso técnico
+NCM;60011010;algodao;descrição da NCM;"Tecidos de malha denominados de ""felpa longa"" ou ""pelo comprido"", de algodão"
+NCM;60011020;sinteticas;descrição da NCM;"Tecidos de malha denominados de ""felpa longa"" ou ""pelo comprido"", de fibras sintéticas ou artificiais"
+NCM;60011090;outros;descrição sem fibra;"Tecidos de malha denominados de ""felpa longa"" ou ""pelo comprido"", de outras matérias têxteis"
+NCM;60012100;algodao;descrição da NCM;Tecido atoalhado, de malha, de algodão
+NCM;60012200;sinteticas;descrição da NCM;Tecido atoalhado, de malha, de fibras sintéticas ou artificiais
+NCM;60012900;outros;descrição sem fibra;Tecido atoalhado, de malha, de outras matérias têxteis
+NCM;60019100;algodao;descrição da NCM;Veludo e pelúcia, de malha de algodão
+NCM;60019200;sinteticas;descrição da NCM;Veludo e pelúcia, de malha de fibra sintética/artificial
+NCM;60019900;outros;descrição sem fibra;Veludo e pelúcia, de malha de outras matérias têxteis
+NCM;60024010;outros;descrição sem fibra;Tecidos de malha de largura não superior a 30 cm, que contenham, em peso, 5 % ou mais de fios de elastômeros, mas que não contenham fios de borracha, exceto os da posição 60.01, de algodão
+NCM;60024020;sinteticas;descrição da NCM;Tecidos de malha de largura não superior a 30 cm, que contenham, em peso, 5 % ou mais de fios de elastômeros, mas que não contenham fios de borracha, exceto os da posição 60.01, de fibras sintéticas ou artificiais
+NCM;60024090;outros;descrição sem fibra;Tecidos de malha de largura não superior a 30 cm, que contenham, em peso, 5 % ou mais de fios de elastômeros, mas que não contenham fios de borracha, exceto os da posição 60.01, de outras matérias têxteis
+NCM;60029010;algodao;descrição da NCM;Outros tecidos de malha de algodão, largura <=30cm
+NCM;60029020;sinteticas;descrição da NCM;Outros tecidos de malha fibra sintética/artificial, largura <=30 cm
+NCM;60029090;outros;descrição sem fibra;Outros tecidos de malha de largura não superior a 30 cm, que contenham, em peso, 5 % ou mais de fios de elastômeros ou de fios de borracha, exceto os da posição 60.01, de outras matérias têxteis
+NCM;60031000;naturais;descrição da NCM;Tecidos de malha de largura não superior a 30 cm, exceto os das posições 60.01 e 60.02, de lã ou de pelos finos
+NCM;60032000;algodao;descrição da NCM;Tecidos de malha de largura não superior a 30 cm, exceto os das posições 60.01 e 60.02, de algodão
+NCM;60033000;sinteticas;descrição da NCM;Tecidos de malha de largura não superior a 30 cm, exceto os das posições 60.01 e 60.02, de fibras sintéticas
+NCM;60034000;sinteticas;descrição da NCM;Tecidos de malha de largura não superior a 30 cm, exceto os das posições 60.01 e 60.02, de fibras artificiais
+NCM;60039000;outros;descrição sem fibra;Outros tecidos de outras matérias têxteis, largura <= 30 cm
+NCM;60041010;outros;descrição sem fibra;Tecidos de malha de algodão, largura > 30 cm, elastômero >= 5%
+NCM;60041011;outros;descrição sem fibra;Tecidos de malha de largura superior a 30 cm, que contenham, em peso, 5 % ou mais de fios de elastômeros, mas que não contenham fios de borracha, exceto os da posição 60.01, de algodão, crus ou branqueados
+NCM;60041012;outros;descrição sem fibra;Tecidos de malha de largura superior a 30 cm, que contenham, em peso, 5 % ou mais de fios de elastômeros, mas que não contenham fios de borracha, exceto os da posição 60.01, de algodão, tintos
+NCM;60041013;outros;descrição sem fibra;Tecidos de malha de largura superior a 30 cm, que contenham, em peso, 5 % ou mais de fios de elastômeros, mas que não contenham fios de borracha, exceto os da posição 60.01, de algodão, de fios de diversas cores
+NCM;60041014;outros;descrição sem fibra;Tecidos de malha de largura superior a 30 cm, que contenham, em peso, 5 % ou mais de fios de elastômeros, mas que não contenham fios de borracha, exceto os da posição 60.01, de algodão, estampados
+NCM;60041020;sinteticas;descrição da NCM;Tecidos de malha de fibras sintéticas/artificiais, largura > 30 cm,  elastômero >= 5%
+NCM;60041031;sinteticas;descrição da NCM;Tecidos de malha de largura superior a 30 cm, que contenham, em peso, 5 % ou mais de fios de elastômeros, mas que não contenham fios de borracha, exceto os da posição 60.01, de fibras sintéticas, crus ou branqueados
+NCM;60041032;sinteticas;descrição da NCM;Tecidos de malha de largura superior a 30 cm, que contenham, em peso, 5 % ou mais de fios de elastômeros, mas que não contenham fios de borracha, exceto os da posição 60.01, de fibras sintéticas, tintos
+NCM;60041033;sinteticas;descrição da NCM;Tecidos de malha de largura superior a 30 cm, que contenham, em peso, 5 % ou mais de fios de elastômeros, mas que não contenham fios de borracha, exceto os da posição 60.01, de fibras sintéticas, de fios de diversas cores
+NCM;60041034;sinteticas;descrição da NCM;Tecidos de malha de largura superior a 30 cm, que contenham, em peso, 5 % ou mais de fios de elastômeros, mas que não contenham fios de borracha, exceto os da posição 60.01, de fibras sintéticas, estampados
+NCM;60041041;sinteticas;descrição da NCM;Tecidos de malha de largura superior a 30 cm, que contenham, em peso, 5 % ou mais de fios de elastômeros, mas que não contenham fios de borracha, exceto os da posição 60.01, de fibras artificiais, crus ou branqueados
+NCM;60041042;sinteticas;descrição da NCM;Tecidos de malha de largura superior a 30 cm, que contenham, em peso, 5 % ou mais de fios de elastômeros, mas que não contenham fios de borracha, exceto os da posição 60.01, de fibras artificiais, tintos
+NCM;60041043;sinteticas;descrição da NCM;Tecidos de malha de largura superior a 30 cm, que contenham, em peso, 5 % ou mais de fios de elastômeros, mas que não contenham fios de borracha, exceto os da posição 60.01, de fibras artificiais, de fios de diversas cores
+NCM;60041044;sinteticas;descrição da NCM;Tecidos de malha de largura superior a 30 cm, que contenham, em peso, 5 % ou mais de fios de elastômeros, mas que não contenham fios de borracha, exceto os da posição 60.01, de fibras artificiais, estampados
+NCM;60041090;outros;descrição sem fibra;Tecidos de malha de outras matérias têxteis, largura > 30 cm,  elastômero >= 5%
+NCM;60041091;outros;descrição sem fibra;Tecidos de malha de largura superior a 30 cm, que contenham, em peso, 5 % ou mais de fios de elastômeros, mas que não contenham fios de borracha, exceto os da posição 60.01, de outras matérias têxteis, crus ou branqueados
+NCM;60041092;outros;descrição sem fibra;Tecidos de malha de largura superior a 30 cm, que contenham, em peso, 5 % ou mais de fios de elastômeros, mas que não contenham fios de borracha, exceto os da posição 60.01, de outras matérias têxteis, tintos
+NCM;60041093;outros;descrição sem fibra;Tecidos de malha de largura superior a 30 cm, que contenham, em peso, 5 % ou mais de fios de elastômeros, mas que não contenham fios de borracha, exceto os da posição 60.01, de outras matérias têxteis, de fios de diversas cores
+NCM;60041094;outros;descrição sem fibra;Tecidos de malha de largura superior a 30 cm, que contenham, em peso, 5 % ou mais de fios de elastômeros, mas que não contenham fios de borracha, exceto os da posição 60.01, de outras matérias têxteis, estampados
+NCM;60049010;outros;descrição sem fibra;Outros tecidos de malha de largura superior a 30 cm,que contenham, em peso, 5 % ou mais de fios de elastômeros ou de fios de borracha, exceto os da posição 60.01, de algodão
+NCM;60049020;sinteticas;descrição da NCM;Outros tecidos de malhas de fibras sintéticas/artificiais, largura > 30 cm
+NCM;60049030;sinteticas;descrição da NCM;Outros tecidos de malha de largura superior a 30 cm,que contenham, em peso, 5 % ou mais de fios de elastômeros ou de fios de borracha, exceto os da posição 60.01, de fibras sintéticas
+NCM;60049040;sinteticas;descrição da NCM;Outros tecidos de malha de largura superior a 30 cm,que contenham, em peso, 5 % ou mais de fios de elastômeros ou de fios de borracha, exceto os da posição 60.01, de fibras artificiais
+NCM;60049090;outros;descrição sem fibra;Outros tecidos de malha de largura superior a 30 cm,que contenham, em peso, 5 % ou mais de fios de elastômeros ou de fios de borracha, exceto os da posição 60.01, de outras matérias têxteis
+NCM;60052100;algodao;descrição da NCM;Tecidos de malha-urdidura (incluindo os fabricados em teares para galões), exceto os das posições 60.01 a 60.04, de algodão, crus ou branqueados
+NCM;60052200;algodao;descrição da NCM;Tecidos de malha-urdidura (incluindo os fabricados em teares para galões), exceto os das posições 60.01 a 60.04, de algodão, tintos
+NCM;60052300;algodao;descrição da NCM;Tecidos de malha-urdidura (incluindo os fabricados em teares para galões), exceto os das posições 60.01 a 60.04, de algodão, de fios de diversas cores
+NCM;60052400;algodao;descrição da NCM;Tecidos de malha-urdidura (incluindo os fabricados em teares para galões), exceto os das posições 60.01 a 60.04, de algodão, estampados
+NCM;60053100;sinteticas;descrição da NCM;Tecidos de malha-urdidura (incluindo os fabricados em teares para galões), exceto os das posições 60.01 a 60.04, de fibras sintéticas, crus ou branqueados
+NCM;60053200;sinteticas;descrição da NCM;Tecidos de malha-urdidura (incluindo os fabricados em teares para galões), exceto os das posições 60.01 a 60.04, de fibras sintéticas, tintos
+NCM;60053300;sinteticas;descrição da NCM;Tecidos de malha-urdidura (incluindo os fabricados em teares para galões), exceto os das posições 60.01 a 60.04, de fibras sintéticas, de fios de diversas cores
+NCM;60053400;sinteticas;descrição da NCM;Tecidos de malha-urdidura (incluindo os fabricados em teares para galões), exceto os das posições 60.01 a 60.04, de fibras sintéticas, estampados
+NCM;60053500;sinteticas;descrição da NCM;Tecidos de malha-urdidura (incluindo os fabricados em teares para galões), exceto os das posições 60.01 a 60.04, de fibras sintéticas, mencionados na Nota de subposição 1 do presente Capítulo
+NCM;60053600;sinteticas;descrição da NCM;Outros tecidos de malha-urdidura (incluindo os fabricados em teares para galões), exceto os das posições 60.01 a 60.04, de fibras sintéticas, crus ou branqueados
+NCM;60053700;sinteticas;descrição da NCM;Outros tecidos de malha-urdidura (incluindo os fabricados em teares para galões), exceto os das posições 60.01 a 60.04, de fibras sintéticas, tintos
+NCM;60053800;outros;descrição sem fibra;Outros tecidos de malha-urdidura (incluindo os fabricados em teares para galões), exceto os das posições 60.01 a 60.04, de fios de diversas cores
+NCM;60053900;outros;descrição sem fibra;Outros tecidos de malha-urdidura (incluindo os fabricados em teares para galões), exceto os das posições 60.01 a 60.04, estampados
+NCM;60054100;sinteticas;descrição da NCM;Tecidos de malha-urdidura (incluindo os fabricados em teares para galões), exceto os das posições 60.01 a 60.04, de fibras artificiais, crus ou branqueados
+NCM;60054200;sinteticas;descrição da NCM;Tecidos de malha-urdidura (incluindo os fabricados em teares para galões), exceto os das posições 60.01 a 60.04, de fibras artificiais, tintos
+NCM;60054300;sinteticas;descrição da NCM;Tecidos de malha-urdidura (incluindo os fabricados em teares para galões), exceto os das posições 60.01 a 60.04, de fibras artificiais, de fios de diversas cores
+NCM;60054400;sinteticas;descrição da NCM;Tecidos de malha-urdidura (incluindo os fabricados em teares para galões), exceto os das posições 60.01 a 60.04, de fibras artificiais, estampados
+NCM;60059010;naturais;descrição da NCM;Tecidos de malha-urdidura (incluindo os fabricados em teares para galões), exceto os das posições 60.01 a 60.04, de lã ou pelos finos
+NCM;60059090;outros;descrição sem fibra;Outros tecidos de malha-urdidura (incluindo os fabricados em teares para galões), exceto os das posições 60.01 a 60.04.
+NCM;60061000;naturais;descrição da NCM;Outros tecidos de malha, de lã ou de pelos finos
+NCM;60062100;algodao;descrição da NCM;Outros tecidos de malha, de algodão, crus ou branqueados
+NCM;60062200;algodao;descrição da NCM;Outros tecidos de malha, de algodão, tingidos
+NCM;60062300;algodao;descrição da NCM;Outros tecidos de malha, de algodão, de fios de diversas cores
+NCM;60062400;algodao;descrição da NCM;Outros tecidos de malha, de algodão, estampados
+NCM;60063100;sinteticas;descrição da NCM;Outros tecidos de malha, de fibras sintéticas, crus ou branqueados
+NCM;60063110;sinteticas;descrição da NCM;Outros tecidos de malha, de fibras sintéticas, crus ou branqueados, de náilon ou de outras poliamidas
+NCM;60063120;sinteticas;descrição da NCM;Outros tecidos de malha, de fibras sintéticas, crus ou branqueados, de poliésteres
+NCM;60063130;sinteticas;descrição da NCM;Outros tecidos de malha, de fibras sintéticas, crus ou branqueados, acrílicos ou modacrílicos
+NCM;60063190;sinteticas;descrição da NCM;Outros tecidos de malha, de fibras sintéticas, crus ou branqueados, de outros tipos
+NCM;60063200;sinteticas;descrição da NCM;Outros tecidos de malha, de fibras sintéticas, tingidos
+NCM;60063210;sinteticas;descrição da NCM;Outros tecidos de malha, de fibras sintéticas, tintos, de náilon ou de outras poliamidas
+NCM;60063220;sinteticas;descrição da NCM;Outros tecidos de malha, de fibras sintéticas, tintos, de poliésteres
+NCM;60063230;sinteticas;descrição da NCM;Outros tecidos de malha, de fibras sintéticas, tintos, acrílicos ou modacrílicos
+NCM;60063290;sinteticas;descrição da NCM;Outros tecidos de malha, de fibras sintéticas, tintos, de outros tipos
+NCM;60063300;sinteticas;descrição da NCM;Outros tecidos de malha, de fibras sintéticas, de fios de diversas cores
+NCM;60063310;sinteticas;descrição da NCM;Outros tecidos de malha, de fibras sintéticas, de fios de diversas cores, de náilon ou de outras poliamidas
+NCM;60063320;sinteticas;descrição da NCM;Outros tecidos de malha, de fibras sintéticas, de fios de diversas cores, de poliésteres
+NCM;60063330;sinteticas;descrição da NCM;Outros tecidos de malha, de fibras sintéticas, de fios de diversas cores, acrílicos ou modacrílicos
+NCM;60063390;sinteticas;descrição da NCM;Outros tecidos de malha, de fibras sintéticas, de fios de diversas cores, de outros tipos
+NCM;60063400;sinteticas;descrição da NCM;Outros tecidos de malha, de fibras sintéticas, estampados
+NCM;60063410;sinteticas;descrição da NCM;Outros tecidos de malha, de fibras sintéticas, estampados, de náilon ou de outras poliamidas
+NCM;60063420;sinteticas;descrição da NCM;Outros tecidos de malha, de fibras sintéticas, estampados, de poliésteres
+NCM;60063430;sinteticas;descrição da NCM;Outros tecidos de malha, de fibras sintéticas, estampados, acrílicos ou modacrílicos
+NCM;60063490;sinteticas;descrição da NCM;Outros tecidos de malha, de fibras sintéticas, estampados, de outros tipos
+NCM;60064100;sinteticas;descrição da NCM;Outros tecidos de malha, de fibras artificiais, crus ou branqueados
+NCM;60064200;sinteticas;descrição da NCM;Outros tecidos de malha, de fibras artificiais, tingidos
+NCM;60064300;sinteticas;descrição da NCM;Outros tecidos de malha, de fibras artificiais, de fios de diversas cores
+NCM;60064400;sinteticas;descrição da NCM;Outros tecidos de malha, de fibras artificiais, estampados
+NCM;60069000;outros;descrição sem fibra;Outros tecidos de malha, de outros matérias têxteis
+NCM;61012000;algodao;descrição da NCM;Sobretudos, japonas, gabões, capas, anoraques, casacos e semelhantes, de malha, de uso masculino, exceto os artefatos da posição 61.03, de algodão
+NCM;61013000;sinteticas;descrição da NCM;Sobretudos, japonas, gabões, capas, anoraques, casacos e semelhantes, de malha, de uso masculino, exceto os artefatos da posição 61.03, de fibras sintéticas ou artificiais
+NCM;61019010;naturais;descrição da NCM;Sobretudos, japonas, gabões, capas, anoraques, casacos e semelhantes, de malha, de uso masculino, exceto os artefatos da posição 61.03, de lã ou pelos finos
+NCM;61019090;outros;descrição sem fibra;Sobretudos, japonas, gabões, capas, anoraques, casacos e semelhantes, de malha, de uso masculino, exceto os artefatos da posição 61.03, de outras matérias têxteis
+NCM;61021000;naturais;descrição da NCM;Mantôs, capas, anoraques, casacos e semelhantes, de malha, de uso feminino, exceto os artefatos da posição 61.04, de lã ou de pelos finos
+NCM;61022000;algodao;descrição da NCM;Mantôs, capas, anoraques, casacos e semelhantes, de malha, de uso feminino, exceto os artefatos da posição 61.04, de algodão
+NCM;61023000;sinteticas;descrição da NCM;Mantôs, capas, anoraques, casacos e semelhantes, de malha, de uso feminino, exceto os artefatos da posição 61.04, de fibras sintéticas ou artificiais
+NCM;61029000;outros;descrição sem fibra;Mantôs, capas, anoraques, casacos e semelhantes, de malha, de uso feminino, exceto os artefatos da posição 61.04, de outras matérias têxteis
+NCM;61031010;naturais;descrição da NCM;Ternos, de malha, de lã ou de pelos finos, uso masculino
+NCM;61031020;sinteticas;descrição da NCM;Ternos de malha de fibras sintéticas, uso masculino
+NCM;61031090;outros;descrição sem fibra;Ternos de malha de outras matérias têxteis, uso masculino
+NCM;61032200;algodao;descrição da NCM;Conjuntos de malha, de uso masculino, de algodão
+NCM;61032300;sinteticas;descrição da NCM;Conjuntos de malha, de uso masculino, de fibras sintéticas
+NCM;61032910;naturais;descrição da NCM;Conjuntos de malha, de uso masculino, de lã ou de pelos finos
+NCM;61032990;outros;descrição sem fibra;Conjuntos de malha, de uso masculino, de outras matérias têxteis
+NCM;61033100;naturais;descrição da NCM;Paletós, de malha, de uso masculino, de lã ou de pelos finos
+NCM;61033200;algodao;descrição da NCM;Paletós, de malha, de uso masculino, de algodão
+NCM;61033300;sinteticas;descrição da NCM;Paletós, de malha, de uso masculino, de fibras sintéticas
+NCM;61033900;outros;descrição sem fibra;Paletós, de malha, de uso masculino, de outras matérias têxteis
+NCM;61034100;naturais;descrição da NCM;Calças, jardineiras, bermudas e shorts (calções), de malha, de uso masculino, de lã ou de pelos finos
+NCM;61034200;algodao;descrição da NCM;Calças, jardineiras, bermudas e shorts (calções), de malha, de uso masculino, de algodão
+NCM;61034300;sinteticas;descrição da NCM;Calças, jardineiras, bermudas e shorts (calções), de malha, de uso masculino, de fibras sintéticas
+NCM;61034900;outros;descrição sem fibra;Calças, jardineiras, bermudas e shorts (calções), de malha, de uso masculino, de outras matérias têxteis
+NCM;61041300;sinteticas;descrição da NCM;Tailleurs de malha, de uso feminino, de fibras sintéticas
+NCM;61041910;naturais;descrição da NCM;Tailleurs de malha, de uso feminino, de lã ou de pelos finos
+NCM;61041920;algodao;descrição da NCM;Tailleurs de malha, de uso feminino, de algodão
+NCM;61041990;outros;descrição sem fibra;Tailleurs de malha, de uso feminino, de outras matérias têxteis
+NCM;61042200;algodao;descrição da NCM;Conjuntos de malha, de uso feminino, de algodão
+NCM;61042300;sinteticas;descrição da NCM;Conjuntos de malha, de uso feminino, de fibras sintéticas
+NCM;61042910;naturais;descrição da NCM;Conjuntos de malha, de uso feminino, de lã ou de pelos finos
+NCM;61042990;outros;descrição sem fibra;Conjuntos de malha, de uso feminino, de outras matérias têxteis
+NCM;61043100;naturais;descrição da NCM;Blazers de malha de uso feminino, de lã ou de pelos finos
+NCM;61043200;algodao;descrição da NCM;Blazers de malha de algodão, de uso feminino
+NCM;61043300;sinteticas;descrição da NCM;Blazers de malha de fibras sintéticas, de uso feminino
+NCM;61043900;outros;descrição sem fibra;Blazers de malha de outras matérias têxteis, de uso feminino
+NCM;61044100;naturais;descrição da NCM;Vestidos de malha de lã ou pelos finos, de uso feminino
+NCM;61044200;algodao;descrição da NCM;Vestidos de malha de algodão, de uso feminino
+NCM;61044300;sinteticas;descrição da NCM;Vestidos de malha de fibras sintéticas, de uso feminino
+NCM;61044400;sinteticas;descrição da NCM;Vestidos de malha de fibras artificiais, de uso feminino
+NCM;61044900;outros;descrição sem fibra;Vestidos de malha de outras matérias têxteis, de uso feminino
+NCM;61045100;naturais;descrição da NCM;Saias e saias-calças, de malha, de lã ou de pelos finos
+NCM;61045200;algodao;descrição da NCM;Saias e saias-calças, de malha, de algodão
+NCM;61045300;sinteticas;descrição da NCM;Saias e saias-calças, de malha, de fibras sintéticas
+NCM;61045900;outros;descrição sem fibra;Saias e saias-calças, de malha, de outras matérias têxteis
+NCM;61046100;naturais;descrição da NCM;Calças, jardineiras, bermudas e shorts (calções), de malha, de lã ou pelos finos, uso feminino
+NCM;61046200;algodao;descrição da NCM;Calças, jardineiras, bermudas e shorts (calções), de malha, de algodão, de uso feminino
+NCM;61046300;sinteticas;descrição da NCM;Calças, jardineiras, bermudas e shorts (calções), de malha, de fibras sintéticas, uso feminino
+NCM;61046900;outros;descrição sem fibra;Calças, jardineiras, bermudas e shorts (calções), de malha, de outras matérias têxteis, uso feminino
+NCM;61051000;algodao;descrição da NCM;Camisas de malha, de uso masculino, de algodão
+NCM;61052000;sinteticas;descrição da NCM;Camisas de malha, de uso masculino, de fibras sintéticas ou artificiais
+NCM;61059000;outros;descrição sem fibra;Camisas de malha, de uso masculino, de outras matérias têxteis
+NCM;61061000;algodao;descrição da NCM;Camisas, blusas, blusas chemisiers, de malha, de uso feminino, de algodão
+NCM;61062000;sinteticas;descrição da NCM;Camisas, blusas, blusas chemisiers, de malha, de uso feminino, de fibras sintéticas ou artificiais
+NCM;61069000;outros;descrição sem fibra;Camisas, blusas, blusas chemisiers, de malha, de uso feminino, de outras matérias têxteis
+NCM;61071100;algodao;descrição da NCM;Cuecas e ceroulas, de malha, de uso masculino, de algodão
+NCM;61071200;sinteticas;descrição da NCM;Cuecas e ceroulas, de malha, de uso masculino, de fibras sintéticas ou artificiais
+NCM;61071900;outros;descrição sem fibra;Cuecas e ceroulas, de malha, de uso masculino, de outras matérias têxteis
+NCM;61072100;algodao;descrição da NCM;Camisolões e pijamas, de malha, de uso masculino, de algodão
+NCM;61072200;sinteticas;descrição da NCM;Camisolões e pijamas, de malha, de uso masculino, de fibras sintéticas ou artificiais
+NCM;61072900;outros;descrição sem fibra;Camisolões e pijamas, de malha, de uso masculino, de outras matérias têxteis
+NCM;61079100;algodao;descrição da NCM;Roupões de banho, robes e semelhantes, de malha, de uso masculino, de algodão
+NCM;61079910;sinteticas;descrição da NCM;Roupões de banho, robes e semelhantes, de malha, de uso masculino, de fibras sintéticas ou artificiais
+NCM;61079990;outros;descrição sem fibra;Outros roupões de banho, robes e semelhantes, de malha, de uso masculino
+NCM;61081100;sinteticas;descrição da NCM;Combinações e anáguas, de malha, de uso feminino, de fibras sintéticas ou artificiais
+NCM;61081900;outros;descrição sem fibra;Combinações e anáguas, de malha de outras matérias têxteis
+NCM;61082100;algodao;descrição da NCM;Calcinhas, de malha, de uso feminino, de algodão
+NCM;61082200;sinteticas;descrição da NCM;Calcinhas, de malha, de uso feminino, de fibras sintéticas ou artificiais
+NCM;61082900;outros;descrição sem fibra;Calcinhas, de malha, de uso feminino, de outras matérias têxteis
+NCM;61083100;algodao;descrição da NCM;Camisolas e pijamas, de malha, de uso feminino, de algodão
+NCM;61083200;sinteticas;descrição da NCM;Camisolas e pijamas, de malha, de uso feminino, de fibras sintéticas ou artificiais
+NCM;61083900;outros;descrição sem fibra;Camisolas e pijamas, de malha, de uso feminino, de outras matérias têxteis
+NCM;61089100;algodao;descrição da NCM;Roupões de banho, penhoares e semelhantes, de malha, de uso feminino, de algodão
+NCM;61089200;sinteticas;descrição da NCM;Roupões de banho, penhoares e semelhantes, de malha, de uso feminino, de fibras sintéticas ou artificiais
+NCM;61089900;outros;descrição sem fibra;Roupões de banho, penhoares e semelhantes, de malha, de uso feminino, de outras matérias têxteis
+NCM;61091000;algodao;descrição da NCM;Camisetas, incluindo as interiores, de malha, de algodão
+NCM;61099000;outros;descrição sem fibra;Camisetas, incluindo as interiores, de malha, de outras matérias têxteis
+NCM;61101100;naturais;descrição da NCM;Suéteres, pulôveres, cardigãs, coletes e artigos semelhantes, de malha, de lã
+NCM;61101200;outros;descrição sem fibra;Suéteres, pulôveres, cardigãs, coletes e artigos semelhantes, de malha, de cabra de Caxemira
+NCM;61101900;naturais;descrição da NCM;Suéteres, pulôveres, cardigãs, coletes e artigos semelhantes, de malha, de outros pelos finos
+NCM;61102000;algodao;descrição da NCM;Suéteres, pulôveres, cardigãs, coletes e artigos semelhantes, de malha, de algodão
+NCM;61103000;sinteticas;descrição da NCM;Suéteres, pulôveres, cardigãs, coletes e artigos semelhantes, de malha, de fibras sintéticas ou artificiais
+NCM;61109000;outros;descrição sem fibra;Suéteres, pulôveres, cardigãs, coletes e artigos semelhantes, de malha, de outras matérias têxteis
+NCM;61112000;algodao;descrição da NCM;Vestuário para bebês e acessórios, de malha, de algodão
+NCM;61113000;sinteticas;descrição da NCM;Vestuário para bebês e acessórios, de malha de fibras sintéticas
+NCM;61119010;naturais;descrição da NCM;Vestuário para bebês e acessórios, de malha, de lã ou pelos finos
+NCM;61119090;outros;descrição sem fibra;Vestuário para bebês e acessórios, de malha, de outras matérias têxteis
+NCM;61121100;algodao;descrição da NCM;Abrigos para esporte, de malha, de algodão
+NCM;61121200;sinteticas;descrição da NCM;Abrigos para esporte, de malha, de fibras sintéticas
+NCM;61121900;outros;descrição sem fibra;Abrigos para esporte, de malha, de outras matérias têxteis
+NCM;61122000;outros;descrição sem fibra;Macacões e conjuntos de esqui, de malha
+NCM;61123100;sinteticas;descrição da NCM;Maiôs, shorts (calções) e sungas de banho, de malha, de uso masculino, de fibras sintéticas
+NCM;61123900;outros;descrição sem fibra;Maiôs, shorts (calções) e sungas de banho, de malha, de uso masculino, de outras matérias têxteis
+NCM;61124100;sinteticas;descrição da NCM;Maiôs e biquínis de banho, de malha, de uso feminino, de fibras sintéticas
+NCM;61124900;outros;descrição sem fibra;Maiôs e biquínis de banho, de malha, de uso feminino, de outras matérias têxteis
+NCM;61130000;outros;descrição sem fibra;Vestuário confeccionado com tecidos de malha das posições 59.03, 59.06 ou 59.07
+NCM;61142000;algodao;descrição da NCM;Outros vestuários de malha de algodão
+NCM;61143000;sinteticas;descrição da NCM;Outros vestuários de malha de fibra sintética/artificial
+NCM;61149010;naturais;descrição da NCM;Vestuário de malha, de lã ou de pelos finos
+NCM;61149090;outros;descrição sem fibra;Vestuário de malha, de outras matérias têxteis
+NCM;61151011;sinteticas;descrição da NCM;Meias-calças, de fibras sintéticas, de título inferior a 67 decitex, por fio simples
+NCM;61151012;sinteticas;descrição da NCM;Meias-calças, de fibras sintéticas, de título igual ou superior a 67 decitex, por fio simples
+NCM;61151013;naturais;descrição da NCM;Meias-calças, de malha, de lã ou de pelos finos
+NCM;61151014;algodao;descrição da NCM;Meias-calças, de malha, de algodão
+NCM;61151019;outros;descrição sem fibra;Meias-calças, de malha, de outras matérias têxteis
+NCM;61151021;sinteticas;descrição da NCM;Meias acima do joelho e meias até o joelho, de uso feminino, de título inferior a 67 decitex por fio simples, de fibras sintéticas ou artificiais
+NCM;61151022;algodao;descrição da NCM;Meias acima do joelho e meias até o joelho, de uso feminino, de título inferior a 67 decitex por fio simples, de algodão
+NCM;61151029;outros;descrição sem fibra;Meias acima do joelho e meias até o joelho, de uso feminino, de título inferior a 67 decitex por fio simples, de outras matérias têxteis
+NCM;61151091;naturais;descrição da NCM;Outras meias-calças e semelhantes, de lã ou de pelos finos
+NCM;61151092;algodao;descrição da NCM;Outras meias e semelhanrtes, de malha, de algodão
+NCM;61151093;sinteticas;descrição da NCM;Outras meias e semelhantes, de malha, de fibras sintéticas
+NCM;61151099;outros;descrição sem fibra;Outras meias-calças, de malha, de outras matérias têxteis
+NCM;61152100;sinteticas;descrição da NCM;Outras meias-calças de fibras sintéticas, de título inferior a 67 decitex, por fio simples
+NCM;61152200;sinteticas;descrição da NCM;Outras meias-calças de fibras sintéticas, de título igual ou superior a 67 decitex, por fio simples
+NCM;61152910;naturais;descrição da NCM;Outras meias-calças de malha, de lã ou de pelos finos
+NCM;61152920;algodao;descrição da NCM;Outras meias-calças de malha, de algodão
+NCM;61152990;outros;descrição sem fibra;Outras meias-calças de outras matérias têxteis
+NCM;61153010;sinteticas;descrição da NCM;Outras meias acima do joelho e meias até o joelho, de uso feminino, de título inferior a 67 decitex por fio simples, de fibras sintéticas ou artificiais
+NCM;61153020;algodao;descrição da NCM;Outras meias acima do joelho e meias até o joelho, de uso feminino, de título inferior a 67 decitex por fio simples, de algodão
+NCM;61153090;outros;descrição sem fibra;Outras meias acima do joelho e meias até o joelho, de uso feminino, de título inferior a 67 decitex por fio simples, de outras matérias têxteis
+NCM;61159400;naturais;descrição da NCM;Outras meias-calças e semelhantes, de lã ou de pelos finos
+NCM;61159500;algodao;descrição da NCM;Outras meias e semelhantes, de malha de algodão
+NCM;61159600;sinteticas;descrição da NCM;Outras meias-calças e semelhantes, de malha. de fibras sintéticas
+NCM;61159900;outros;descrição sem fibra;Outras meias de malha de outras matérias têxteis
+NCM;61161000;outros;descrição sem fibra;Luvas, mitenes e semelhantes, de malha, impregnadas, revestidas ou recobertas, de plásticos ou de borracha
+NCM;61169100;naturais;descrição da NCM;Luvas, mitenes e semelhantes, de malha, de lã ou de pelos finos
+NCM;61169200;algodao;descrição da NCM;Luvas, mitenes e semelhantes, de malha, de algodão
+NCM;61169300;sinteticas;descrição da NCM;Luvas, mitenes e semelhantes, de malha, de fibras sintéticas
+NCM;61169900;outros;descrição sem fibra;Luvas, mitenes e semelhantes, de malha, de outras matérias têxteis
+NCM;61171000;outros;descrição sem fibra;Xales, echarpes, lenços de pescoço, cachenês, cachecóis, mantilhas, véus e semelhantes, de malha
+NCM;61178010;outros;descrição sem fibra;Gravatas, gravatas-borboletas e plastrons, de malha
+NCM;61178090;outros;descrição sem fibra;Outros acessórios de vestidos confeccionados, de malha
+NCM;61179000;outros;descrição sem fibra;Partes de vestuários ou seus acessórios, de malha
+NCM;62011100;naturais;descrição da NCM;Sobretudos, impermeáveis, japonas, gabões, capas e semelhantes, de uso masculino, de lã ou de pelos finos
+NCM;62011200;algodao;descrição da NCM;Sobretudos, impermeáveis, japonas, gabões, capas e semelhantes, de uso masculino, de algodão
+NCM;62011300;sinteticas;descrição da NCM;Sobretudos, impermeáveis, japonas, gabões, capas e semelhantes, de uso masculino, de fibras sintéticas ou artificiais
+NCM;62011900;outros;descrição sem fibra;Sobretudos, impermeáveis, japonas, gabões, capas e semelhantes, de uso masculino, de outras matérias têxteis
+NCM;62012000;naturais;descrição da NCM;Sobretudos, japonas, gabões, capas, anoraques, casacos (blusões) e semelhantes, de lã ou de pelos finos, de uso masculino, exceto os artigos da posição 62.03
+NCM;62013000;algodao;descrição da NCM;Sobretudos, japonas, gabões, capas, anoraques, casacos (blusões) e semelhantes, de algodão, de uso masculino, exceto os artigos da posição 62.03
+NCM;62014000;sinteticas;descrição da NCM;Sobretudos, japonas, gabões, capas, anoraques, casacos (blusões) e semelhantes, de fibras sintéticas ou artificiais, de uso masculino, exceto os artigos da posição 62.03
+NCM;62019000;outros;descrição sem fibra;Sobretudos, japonas, gabões, capas, anoraques, casacos (blusões) e semelhantes, de outras matérias têxteis, de uso masculino, exceto os artigos da posição 62.03
+NCM;62019100;naturais;descrição da NCM;Outros sobretudos, etc, de lã/pelos finos, de uso masculino
+NCM;62019200;algodao;descrição da NCM;Outros sobretudos, etc, de algodão, de uso masculino
+NCM;62019300;sinteticas;descrição da NCM;Outros sobretudos, etc, de fibras sintéticas ou artificiais, de uso masculino
+NCM;62019900;outros;descrição sem fibra;Outros sobretudos, etc, de outras matérias têxteis, de uso masculino
+NCM;62021100;naturais;descrição da NCM;Mantôs, impermeáveis, capas e semelhantes, de uso feminino, de lã ou de pelos finos
+NCM;62021200;algodao;descrição da NCM;Mantôs, impermeáveis, capas e semelhantes, de uso feminino, de algodão
+NCM;62021300;sinteticas;descrição da NCM;Mantôs, impermeáveis, capas e semelhantes, de uso feminino, de fibras sintéticas ou artificiais
+NCM;62021900;outros;descrição sem fibra;Mantôs, impermeáveis, capas e semelhantes, de uso feminino, de outras matérias têxteis
+NCM;62022000;naturais;descrição da NCM;Mantôs (Casacos compridos), capas, anoraques, casacos (blusões) e semelhantes, de lã ou de pelos finos, de uso feminino, exceto os artigos da posição 62.04
+NCM;62023000;algodao;descrição da NCM;Mantôs (casacos compridos), capas, anoraques, casacos (blusões) e semelhantes, de algodão, de uso feminino, exceto os artigos da posição 62.04
+NCM;62024000;sinteticas;descrição da NCM;Mantôs (casacos compridos), capas, anoraques, casacos (blusões) e semelhantes, de fibras sintéticas ou artificiais, exceto os artigos da posição 62.04
+NCM;62029000;outros;descrição sem fibra;Mantôs (casacos compridos), capas, anoraques, casacos (blusões) e semelhantes, de outras matérias têxteis, exceto os artigos da posição 62.04
+NCM;62029100;naturais;descrição da NCM;Outros mantos, etc, de lã ou pelos finos, de uso feminino
+NCM;62029200;algodao;descrição da NCM;Outros mantos, etc, de algodão, de uso feminino
+NCM;62029300;sinteticas;descrição da NCM;Outros mantos, etc, de fibras sintéticas ou artificiais, de uso feminino
+NCM;62029900;outros;descrição sem fibra;Outros mantos, etc, de outras matérias têxteis, uso feminino
+NCM;62031100;naturais;descrição da NCM;Ternos, de uso masculino, de lã ou de pelos finos
+NCM;62031200;sinteticas;descrição da NCM;Ternos, de uso masculino, de fibras sintéticas
+NCM;62031900;outros;descrição sem fibra;Ternos, de uso masculino, de outras matérias têxteis
+NCM;62032200;algodao;descrição da NCM;Conjuntos, de uso masculino, de algodão
+NCM;62032300;sinteticas;descrição da NCM;Conjuntos, de uso masculino, de fibras sintéticas
+NCM;62032910;naturais;descrição da NCM;Conjuntos, de uso masculino, de lã ou de pelos finos
+NCM;62032990;outros;descrição sem fibra;Conjuntos de outras matérias têxteis, de uso masculino
+NCM;62033100;naturais;descrição da NCM;Paletós, de uso masculino, de lã ou de pelos finos
+NCM;62033200;algodao;descrição da NCM;Paletós, de uso masculino, de algodão
+NCM;62033300;sinteticas;descrição da NCM;Paletós, de uso masculino, de fibras sintéticas
+NCM;62033900;outros;descrição sem fibra;Paletós, de uso masculino, de outras matérias têxteis
+NCM;62034100;naturais;descrição da NCM;Calças, jardineiras, bermudas e shorts (calções), de uso masculino, de lã ou de pelos finos
+NCM;62034200;algodao;descrição da NCM;Calças, jardineiras, bermudas e shorts (calções), de uso masculino, de algodão
+NCM;62034300;sinteticas;descrição da NCM;Calças, jardineiras, bermudas e shorts (calções),de fibras sintéticas
+NCM;62034900;outros;descrição sem fibra;Calças, jardineiras, bermudas e shorts (calções), de uso masculino, de outras matérias têxteis
+NCM;62041100;naturais;descrição da NCM;Tailleurs, de uso feminino, de lã ou de pelos finos
+NCM;62041200;algodao;descrição da NCM;Tailleurs, de uso feminino, de algodão
+NCM;62041300;sinteticas;descrição da NCM;Tailleurs, de uso feminino, de fibras sintéticas
+NCM;62041900;outros;descrição sem fibra;Tailleurs, de uso feminino, de outras matérias têxteis
+NCM;62042100;naturais;descrição da NCM;Conjuntos, de uso feminino, de lã ou de pelos finos
+NCM;62042200;algodao;descrição da NCM;Conjuntos, de uso feminino, de algodão
+NCM;62042300;sinteticas;descrição da NCM;Conjuntos, de uso feminino, de fibras sintéticas
+NCM;62042900;outros;descrição sem fibra;Conjuntos, de uso feminino, de outras matérias têxteis
+NCM;62043100;naturais;descrição da NCM;Blazers, de uso feminino, de lã ou de pelos finos
+NCM;62043200;algodao;descrição da NCM;Blazers, de uso feminino, de algodão
+NCM;62043300;sinteticas;descrição da NCM;Blazers, de uso feminino, de fibras sintéticas
+NCM;62043900;outros;descrição sem fibra;Blazers, de uso feminino, de outras matérias têxteis
+NCM;62044100;naturais;descrição da NCM;Vestidos, de uso feminino, de lã ou de pelos finos
+NCM;62044200;algodao;descrição da NCM;Vestidos, de uso feminino, de algodão
+NCM;62044300;sinteticas;descrição da NCM;Vestidos, de uso feminino, de fibras sintéticas
+NCM;62044400;sinteticas;descrição da NCM;Vestidos, de uso feminino, de fibras artificiais
+NCM;62044900;outros;descrição sem fibra;Vestidos, de uso feminino, de outras matérias têxteis
+NCM;62045100;naturais;descrição da NCM;Saias e saias-calças, de uso feminino, de lã ou de pelos finos
+NCM;62045200;algodao;descrição da NCM;Saias e saias-calças, de uso feminino, de algodão
+NCM;62045300;sinteticas;descrição da NCM;Saias e saias-calças, de uso feminino, de fibras sintéticas
+NCM;62045900;outros;descrição sem fibra;Saias e saias-calças, de uso feminino, de outras matérias têxteis
+NCM;62046100;naturais;descrição da NCM;Calças, jardineiras, bermudas e shorts (calções), de uso feminino, de lã ou de pelos finos
+NCM;62046200;algodao;descrição da NCM;Calças, jardineiras, bermudas e shorts (calções), de uso feminino, de algodão
+NCM;62046300;sinteticas;descrição da NCM;Calças, jardineiras, bermudas e shorts (calções), de uso feminino, de fibras sintéticas
+NCM;62046900;outros;descrição sem fibra;Calças, jardineiras, bermudas e shorts (calções), de uso feminino, de outras matérias têxteis
+NCM;62052000;algodao;descrição da NCM;Camisas de uso masculino, de algodão
+NCM;62053000;sinteticas;descrição da NCM;Camisas de uso masculino, de fibras sintéticas ou artificiais
+NCM;62059010;naturais;descrição da NCM;Camisas de uso masculino, de lã ou de pelos finos
+NCM;62059090;outros;descrição sem fibra;Camisas de uso masculino, de outras matérias têxteis
+NCM;62061000;naturais;descrição da NCM;Camisas, blusas, blusas chemisiers, de uso feminino, de seda ou de desperdícios de seda
+NCM;62062000;naturais;descrição da NCM;Camisas, blusas, blusas chemisiers, de uso feminino, de lã ou de pelos finos
+NCM;62063000;algodao;descrição da NCM;Camisas, blusas, blusas chemisiers, de uso feminino, de algodão
+NCM;62064000;sinteticas;descrição da NCM;Camisas, blusas, blusas chemisiers, de uso feminino, de fibras sintéticas ou artificiais
+NCM;62069000;outros;descrição sem fibra;Camisas, blusas, blusas chemisiers, de uso feminino, de outras matérias têxteis
+NCM;62071100;algodao;descrição da NCM;Cuecas e ceroulas, de algodão
+NCM;62071900;outros;descrição sem fibra;Cuecas e ceroulas, de outras matérias têxteis
+NCM;62072100;algodao;descrição da NCM;Camisolões e pijamas, de uso masculino, de algodão
+NCM;62072200;sinteticas;descrição da NCM;Camisolões e pijamas, de uso masculino, de fibras sintéticas ou artificiais
+NCM;62072900;outros;descrição sem fibra;Camisolões e pijamas, de uso masculino, de outras matérias têxteis
+NCM;62079100;algodao;descrição da NCM;Camisetas interiores, etc, de algodão, de uso masculino
+NCM;62079910;sinteticas;descrição da NCM;Outros (camisetas, rob., semelhantes), de fibras sintéticas/articiais, uso masculino
+NCM;62079990;outros;descrição sem fibra;Outros (camisetas, robes, semelhantes), de outras matérias têxteis, uso masculino
+NCM;62081100;sinteticas;descrição da NCM;Combinações e anáguas, de uso feminino, de fibras sintéticas ou artificiais
+NCM;62081900;outros;descrição sem fibra;Combinações e anáguas, de uso feminino, de outras matérias têxteis
+NCM;62082100;algodao;descrição da NCM;Camisolas e pijamas, de uso feminino, de algodão
+NCM;62082200;sinteticas;descrição da NCM;Camisolas e pijamas, de uso feminino, de fibras sintéticas ou artificiais
+NCM;62082900;outros;descrição sem fibra;Camisolas e pijamas, de uso feminino, de outras matérias têxteis
+NCM;62089100;algodao;descrição da NCM;Corpetes, calcinhas, penhoares, etc., de algodão
+NCM;62089200;sinteticas;descrição da NCM;Corpetes, calcinhas, penhoares, etc, de fibras sintéticas/artificiais
+NCM;62089900;outros;descrição sem fibra;Corpetes, calcinhas, penhoares, etc, de outras matérias têxteis
+NCM;62092000;algodao;descrição da NCM;Vestuário e seus acessórios, para bebês, de algodão
+NCM;62093000;sinteticas;descrição da NCM;Vestuário e seus acessórios, para bebês, de fibras sintéticas
+NCM;62099010;naturais;descrição da NCM;Vestuário e seus acessórios, para bebês, de lã ou de pelos finos
+NCM;62099090;outros;descrição sem fibra;Vestuário e seus acessórios, para bebês, de outras matérias têxteis
+NCM;62101000;outros;descrição sem fibra;Vestuário confeccionado com feltros ou falsos tecidos
+NCM;62102000;outros;descrição sem fibra;Sobretudos, impermeáveis, etc, de matéria têxtil com plástico/borracha
+NCM;62103000;outros;descrição sem fibra;Mantos, impermeáveis, etc, de matéria têxtil com plástico/borracha
+NCM;62104000;outros;descrição sem fibra;Outros vestuários confeccionados com plástico/borracha, masculino
+NCM;62105000;outros;descrição sem fibra;Outros vestuários confeccionados com plástico/borracha, feminino
+NCM;62111100;outros;descrição sem fibra;Shorts e sungas, de banho, exceto de malha
+NCM;62111200;outros;descrição sem fibra;Maiôs e biquínis, de banho, exceto de malha
+NCM;62112000;outros;descrição sem fibra;Macacões e conjuntos, de esqui, exceto de malha
+NCM;62113200;algodao;descrição da NCM;Outro vestuário de uso masculino, de algodão
+NCM;62113300;sinteticas;descrição da NCM;Outro vestuário de uso masculino, de fibras sintéticas ou artificiais
+NCM;62113910;naturais;descrição da NCM;Outro vestuário de uso masculino, de lã ou de pelos finos
+NCM;62113990;outros;descrição sem fibra;Outro vestuário de uso masculino, de outras matérias têxteis
+NCM;62114100;naturais;descrição da NCM;Outros vestuários de lã ou pelos finos, de uso feminino
+NCM;62114200;algodao;descrição da NCM;Outro vestuário de uso feminino, de algodão
+NCM;62114300;sinteticas;descrição da NCM;Outro vestuário de uso feminino, de fibras sintéticas ou artificiais
+NCM;62114900;outros;descrição sem fibra;Outro vestuário de uso feminino, de outras matérias têxteis
+NCM;62121000;outros;descrição sem fibra;Sutiãs e bustiês
+NCM;62122000;outros;descrição sem fibra;Cintas e cintas-calças
+NCM;62123000;outros;descrição sem fibra;Modeladores de torso inteiro
+NCM;62129000;outros;descrição sem fibra;Espartilhos, suspensórios, ligas, artefatos semelhantes e suas partes
+NCM;62132000;algodao;descrição da NCM;Lenços de assoar e de bolso, de algodão
+NCM;62139010;naturais;descrição da NCM;Lenços de assoar e de bolso, de seda ou de desperdícios de seda
+NCM;62139090;outros;descrição sem fibra;Lenços de assoar e de bolso, de outras matérias têxteis
+NCM;62141000;naturais;descrição da NCM;Xales, echarpes, lenços de pescoço, cachenês, cachecóis, mantilhas, véus e artefatos semelhantes, de seda ou de desperdícios de seda
+NCM;62142000;naturais;descrição da NCM;Xales, echarpes, lenços de pescoço, cachenês, cachecóis, mantilhas, véus e artefatos semelhantes, de lã ou de pelos finos
+NCM;62143000;sinteticas;descrição da NCM;Xales, echarpes, lenços de pescoço, cachenês, cachecóis, mantilhas, véus e artefatos semelhantes, de fibras sintéticas
+NCM;62144000;sinteticas;descrição da NCM;Xales, echarpes, lenços de pescoço, cachenês, cachecóis, mantilhas, véus e artefatos semelhantes, de fibras artificiais
+NCM;62149010;algodao;descrição da NCM;Xales, echarpes, lenços de pescoço, cachenês, cachecóis, mantilhas, véus e artefatos semelhantes, de algodão
+NCM;62149090;outros;descrição sem fibra;Xales, echarpes, lenços de pescoço, cachenês, cachecóis, mantilhas, véus e artefatos semelhantes, de outras matérias têxteis
+NCM;62151000;naturais;descrição da NCM;Gravatas, gravatas-borboletas e plastrons, de seda ou de desperdícios de seda
+NCM;62152000;sinteticas;descrição da NCM;Gravatas, gravatas-borboletas e plastrons, de fibras sintéticas ou artificiais
+NCM;62159000;outros;descrição sem fibra;Gravatas, gravatas-borboletas e plastrons, de outras matérias têxteis
+NCM;62160000;outros;descrição sem fibra;Luvas, mitenes e semelhantes
+NCM;62171000;outros;descrição sem fibra;Outros acessórios confeccionados de vestuário
+NCM;62179000;outros;descrição sem fibra;Outras partes de vestuário ou dos seus acessórios
+NCM;63012000;naturais;descrição da NCM;Cobertores e mantas (exceto os elétricos), de lã ou de pelos finos
+NCM;63013000;algodao;descrição da NCM;Cobertores e mantas (exceto os elétricos), de algodão
+NCM;63014000;sinteticas;descrição da NCM;Cobertores e mantas (exceto os elétricos), de fibras sintéticas
+NCM;63019000;outros;descrição sem fibra;Outros cobertores e mantas
+NCM;63021000;outros;descrição sem fibra;Roupas de cama, de malha
+NCM;63022100;algodao;descrição da NCM;Roupas de cama, de algodão, estampadas
+NCM;63022200;sinteticas;descrição da NCM;Roupas de cama, de fibras sintéticas ou artificiais, estampadas
+NCM;63022900;outros;descrição sem fibra;Roupas de cama, de outras matérias têxteis, estampadas
+NCM;63023100;algodao;descrição da NCM;Outras roupas de cama, de algodão
+NCM;63023200;sinteticas;descrição da NCM;Outras roupas de cama, de fibras sintéticas ou artificiais
+NCM;63023900;outros;descrição sem fibra;Outras roupas de cama, de outras matérias têxteis
+NCM;63024000;outros;descrição sem fibra;Roupas de mesa, de malha
+NCM;63025100;algodao;descrição da NCM;Roupas de mesa, de algodão, exceto de malha
+NCM;63025300;sinteticas;descrição da NCM;Roupas de mesa, de fibras sintéticas ou artificiais, exceto de malha
+NCM;63025910;naturais;descrição da NCM;Roupas de mesa de linho, exceto de malha
+NCM;63025990;outros;descrição sem fibra;Outras roupas de mesa de outras matérias têxteis
+NCM;63026000;algodao;descrição da NCM;Roupas de toucador ou de cozinha, de tecidos atoalhados de algodão
+NCM;63029100;algodao;descrição da NCM;Outras roupas de toucador ou de cozinha, de algodão
+NCM;63029300;sinteticas;descrição da NCM;Roupas de toucador/cozinha, de fibras sintéticas ou artificiais
+NCM;63029910;naturais;descrição da NCM;Outras roupas/cama/cozinha/toucador/mesa, de linho
+NCM;63029990;outros;descrição sem fibra;Outras roupas/cama/cozinha/toucador/mesa, de outras matérias têxteis
+NCM;63031200;sinteticas;descrição da NCM;"Cortinados, cortinas, reposteiros e estores; sanefas, de malha, de fibras sintéticas"
+NCM;63031910;algodao;descrição da NCM;"Cortinados, cortinas, reposteiros e estores; sanefas, de malha, de algodão"
+NCM;63031990;outros;descrição sem fibra;Cortinados, cortinado estampado, sanefas, semelhantes, de malha de outra matéria têxtil
+NCM;63039100;algodao;descrição da NCM;"Cortinados, cortinas, reposteiros e estores; sanefas, de algodão, exceto de malha"
+NCM;63039200;sinteticas;descrição da NCM;"Cortinados, cortinas, reposteiros e estores; sanefas, de fibras sintéticas, exceto de malha"
+NCM;63039900;outros;descrição sem fibra;"Cortinados, cortinas, reposteiros e estores; sanefas, de outras matérias têxteis, exceto de malha"
+NCM;63041100;outros;descrição sem fibra;Colchas de malha
+NCM;63041910;algodao;descrição da NCM;Colchas de algodão, exceto de malha
+NCM;63041990;outros;descrição sem fibra;Colchas de outras matérias têxteis
+NCM;63042000;outros;descrição sem fibra;Mosquiteiros para camas mencionados na Nota de subposição 1 do presente Capítulo
+NCM;63049100;outros;descrição sem fibra;Outros artefatos para guarnição de interiores, de malha
+NCM;63049200;algodao;descrição da NCM;Outros artefatos para guarnição de interiores, de algodão, exceto de malha
+NCM;63049300;sinteticas;descrição da NCM;Outros artefatos para guarnição de interiores, de fibra sintética, exceto de malha
+NCM;63049900;outros;descrição sem fibra;Outros artefatos para guarnição de interiores, de outras matérias têxteis, exceto malha
+NCM;63051000;outros;descrição sem fibra;Sacos de quaisquer dimensões, para embalagem, de juta ou de outras fibras têxteis liberianas da posição 53.03
+NCM;63052000;algodao;descrição da NCM;Sacos de quaisquer dimensões, para embalagem, de algodão
+NCM;63053200;sinteticas;descrição da NCM;Recipientes flexíveis para produtos a granel, de matérias têxteis sintéticas ou artificiais
+NCM;63053310;sinteticas;descrição da NCM;Sacos de quaisquer dimensões, para embalagem, de malha, de polietileno ou de polipropileno
+NCM;63053390;sinteticas;descrição da NCM;Outros sacos para embalagem, de lâminas de polietileno, etc.
+NCM;63053900;sinteticas;descrição da NCM;Sacos para embalagem, de outras matérias têxteis sintéticas ou artificiais
+NCM;63059000;outros;descrição sem fibra;Outros sacos para embalagem
+NCM;63061200;sinteticas;descrição da NCM;Encerados e toldos, de fibras sintéticas
+NCM;63061910;algodao;descrição da NCM;Encerados e toldos, de algodão
+NCM;63061990;outros;descrição sem fibra;Encerados e toldos, de outras matérias têxteis
+NCM;63062200;sinteticas;descrição da NCM;Tendas, de fibras sintéticas
+NCM;63062910;algodao;descrição da NCM;Tendas, de algodão
+NCM;63062990;outros;descrição sem fibra;Tendas, de outras matérias têxteis
+NCM;63063010;sinteticas;descrição da NCM;Velas para embarcações, para pranchas a vela ou para carros a vela, de fibras sintéticas
+NCM;63063090;outros;descrição sem fibra;Velas para embarcações, para pranchas a vela ou para carros a vela, de outras matérias têxteis
+NCM;63064010;algodao;descrição da NCM;Colchões pneumáticos, de algodão
+NCM;63064090;outros;descrição sem fibra;Colchões pneumáticos, de outras matérias têxteis
+NCM;63069000;outros;descrição sem fibra;Outros artigos para acampamento, outros encerados e toldos
+NCM;63069100;algodao;descrição da NCM;Artigos para acampamento, de algodão
+NCM;63069900;outros;descrição sem fibra;Artigos para acampamento, de outras matérias têxteis
+NCM;63071000;outros;descrição sem fibra;Rodilhas, esfregões, panos de prato ou de cozinha, flanelas e artefatos de limpeza semelhantes
+NCM;63079010;outros;descrição sem fibra;Outros artefatos confeccionados, de falso tecido
+NCM;63079020;outros;descrição sem fibra;Artefato tubular com tratamento ignífugo, próprio para saída de emergência de pessoas, mesmo com seus elementos de montagem
+NCM;63079090;outros;descrição sem fibra;Outros artefatos têxteis confeccionados
+NCM;63080000;outros;descrição sem fibra;Sortidos constituídos por cortes de tecido e fios, mesmo com acessórios, para confecção de tapetes, tapeçarias, toalhas de mesa ou guardanapos, bordados, ou artefatos têxteis semelhantes, em embalagens para venda a retalho
+NCM;65010000;outros;descrição sem fibra;Esboços não enformados nem na copa nem na aba, discos e cilindros, mesmo cortados no sentido da altura, de feltro, para chapéus
+NCM;65020010;outros;descrição sem fibra;Esboços de chapéus, entrançados ou obtidos por reunião de tiras de qualquer matéria, sem copa nem aba enformadas e sem guarnições, de palha fina (manila, panamá e semelhantes)
+NCM;65020090;outros;descrição sem fibra;Esboços de chapéus, entrançados ou obtidos por reunião de tiras de qualquer matéria, sem copa nem aba enformadas e sem guarnições, de outras matérias
+NCM;65040010;outros;descrição sem fibra;Chapéus e outros artefatos de uso semelhante, entrançados ou obtidos por reunião de tiras, de qualquer matéria, mesmo guarnecidos, de palha fina (manila, panamá e semelhantes)
+NCM;65040090;outros;descrição sem fibra;Chapéus e outros artefatos de uso semelhante, entrançados ou obtidos por reunião de tiras, de qualquer matéria, mesmo guarnecidos, de outras matérias
+NCM;65050011;algodao;descrição da NCM;Bonés de algodão
+NCM;65050012;sinteticas;descrição da NCM;Bonés de fibras sintéticas ou artificiais
+NCM;65050019;outros;descrição sem fibra;Bonés de outras matérias têxteis
+NCM;65050021;algodao;descrição da NCM;Gorros de algodão
+NCM;65050022;sinteticas;descrição da NCM;Gorros de fibras sintéticas ou artificiais
+NCM;65050029;outros;descrição sem fibra;Gorros de outras matérias têxteis
+NCM;65050031;algodao;descrição da NCM;Chapéus de algodão
+NCM;65050032;sinteticas;descrição da NCM;Chapéus de fibras sintéticas ou artificiais
+NCM;65050039;outros;descrição sem fibra;Chapéus de outras matérias têxteis
+NCM;65050090;outros;descrição sem fibra;"Artigos de uso semelhante a chapéu; coifas e rede para cabelo"
+NCM;65051000;outros;descrição sem fibra;Coifas e redes, para o cabelo
+NCM;65059000;outros;descrição sem fibra;Chapéus e outros artefatos de malha/confeccionado com rendas,  etc
+NCM;65069900;outros;descrição sem fibra;Outros chapéus e artefatos de uso semelhante, mesmo guarnecidos, de outras matérias
+NCM;65070000;outros;descrição sem fibra;Carneiras, forros, capas, armações, palas e barbicachos, para chapéus e artefatos de uso semelhante
+NCM;70191300;outros;capítulo 70 (não têxtil);Outras mechas e fios, de fibras de vidro
+NCM;70191400;outros;capítulo 70 (não têxtil);Mantas (mats) de fibras de vidro (incluindo a lã de vidro), consolidadas mecanicamente
+NCM;70191500;outros;capítulo 70 (não têxtil);Mantas (mats) de fibras de vidro (incluindo a lã de vidro), consolidadas quimicamente
+NCM;70194000;outros;capítulo 70 (não têxtil);Tecidos de mechas ligeiramente torcidas (rovings), de fibras de vidro
+NCM;70195100;outros;capítulo 70 (não têxtil);Tecidos de fibras de vidro, de largura não superior a 30 cm
+NCM;70195210;outros;capítulo 70 (não têxtil);Tecidos de fibras de vidro, com um teor de matéria orgânica superior ou igual a 0,075 % e inferior ou igual a 0,3 %, em peso, segundo Norma ANSI/IPC-EG-140, próprios para fabricação de placas para circuitos impressos
+NCM;70195290;outros;capítulo 70 (não têxtil);Outros tecidos de fibras de vidro, de largura superior a 30 cm, em ponto de tafetá, com peso inferior a 250 g/m2, de filamentos de título não superior a 136 tex, por fio simples
+NCM;70195900;outros;capítulo 70 (não têxtil);Outros tecidos de fibras de vidro
+NCM;70196100;outros;capítulo 70 (não têxtil);Tecidos de fibras de vidro consolidados mecanicamente, de mechas ligeiramente torcidas (rovings) de malha fechada (closed woven fabrics)
+NCM;70196200;outros;capítulo 70 (não têxtil);Outros tecidos de fibras de vidro consolidados mecanicamente, obtidos de mechas ligeiramente torcidas (rovings) de malha fechada (other closed fabrics)
+NCM;70196300;outros;capítulo 70 (não têxtil);Tecidos de fibras de vidro consolidados mecanicamente, de fios de malha fechada, em ponto de tafetá, não revestidos nem estratificados
+NCM;70196400;outros;capítulo 70 (não têxtil);Tecidos de fibras de vidro consolidados mecanicamente, de fios de malha fechada, em ponto de tafetá, revestidos ou estratificados
+NCM;70196500;outros;capítulo 70 (não têxtil);Tecidos de fibras de vidro consolidados mecanicamente, de malha aberta de largura não superior a 30 cm
+NCM;70196600;outros;capítulo 70 (não têxtil);Tecidos de fibras de vidro de malha aberta de largura superior a 30 cm
+NCM;70196900;outros;capítulo 70 (não têxtil);Outros tecidos de fibras de vidro consolidados mecanicamente
+NCM;70197100;outros;capítulo 70 (não têxtil);Véus de fibras de vidro, não tecidos
+NCM;70197200;outros;capítulo 70 (não têxtil);Outros tecidos de fibras de vidro de malha fechada consolidados quimicamente
+NCM;70197310;outros;capítulo 70 (não têxtil);Outros tecidos de fibras de vidro de malha aberta, consolidados quimicamente, constituídos por fios paralelizados e superpostos entre si em ângulo de 90°, impregnados e soldados nos pontos de interseção com resina termoplástica, com densidade igual ou superior a 3 e inferior ou igual a 7 fios por centímetro
+NCM;70197390;outros;capítulo 70 (não têxtil);Outros tecidos de fibras de vidro de malha aberta, não classificados em códigos anteriores
+NCM;70198000;outros;capítulo 70 (não têxtil);Lã de vidro e suas obras
+NCM;88040000;outros;descrição sem fibra;"Pára-quedas (incluindo os pára-quedas dirigíveis e os parapentes) e os pára-quedas giratórios; suas partes e acessórios"
+NCM;94043000;outros;descrição sem fibra;Sacos de dormir
+NCM;94049000;outros;descrição sem fibra;Edredões, almofadas, pufes, travesseiros e artigos semelhantes
+PRODLIST;1311.2010;algodao;descrição do Prodlist;Algodão cardado ou penteado
+PRODLIST;1311.2025;algodao;descrição do Prodlist;Desperdícios da preparação, beneficiamento e fiação do algodão, (p. ex. Fiapos de matérias têxteis, predominando as de algodão, denominadas de estopa)
+PRODLIST;1311.2040;algodao;descrição do Prodlist;"Fibras de algodão (curta, média ou longa); algodão em pluma; algodão em rama"
+PRODLIST;1311.2050;algodao;descrição do Prodlist;"Fios de algodão acondicionados para venda final; exceto linhas para costurar"
+PRODLIST;1311.2060;algodao;descrição do Prodlist;"Fios de algodão retorcidos ou retorcidos múltiplos; não acondicionados para venda final"
+PRODLIST;1311.2070;algodao;descrição do Prodlist;"Fios de algodão singelos (simples); não acondicionados para venda final"
+PRODLIST;1312.2010;naturais;descrição do Prodlist;Desperdícios da fiação de fibras têxteis naturais
+PRODLIST;1312.2015;naturais;descrição do Prodlist;Desperdícios de lã, pelos finos e grosseiros
+PRODLIST;1312.2020;naturais;descrição do Prodlist;Desperdícios de lã, pêlos finos e grosseiros, inclusive fiapos
+PRODLIST;1312.2030;naturais;descrição do Prodlist;Fibras de juta ou malva preparadas para fiação e seus resíduos (estopas e desperdícios)
+PRODLIST;1312.2040;naturais;descrição do Prodlist;"Fibras de lã cardada, penteada ou em ""tops""; pelos finos ou grosseiros, cardados ou penteados"
+PRODLIST;1312.2050;naturais;descrição do Prodlist;Fibras de lã lavada (desengordurada)
+PRODLIST;1312.2060;naturais;descrição do Prodlist;Fibras de linho preparadas para fiação, e resíduos (estopas e desperdícios)
+PRODLIST;1312.2070;naturais;descrição do Prodlist;Fibras de sisal ou agave preparadas para fiação, e seus resíduos (estopas ou desperdícios)
+PRODLIST;1312.2080;naturais;descrição do Prodlist;Fibras têxteis naturais n.e., preparadas para fiação e seus resíduos (estopas e desperdícios)
+PRODLIST;1312.2090;naturais;descrição do Prodlist;"Fios de fibras têxteis naturais, n.e.; fios de papel"
+PRODLIST;1312.2100;naturais;descrição do Prodlist;Fios de juta ou malva
+PRODLIST;1312.2110;naturais;descrição do Prodlist;Fios de lã cardada ou penteada, com predominância em lã
+PRODLIST;1312.2120;naturais;descrição do Prodlist;Fios de linho
+PRODLIST;1312.2130;naturais;descrição do Prodlist;Fios de seda ou de desperdícios de seda
+PRODLIST;1312.2135;naturais;descrição do Prodlist;Seda crua (não fiada)
+PRODLIST;1312.2140;naturais;descrição do Prodlist;Seda crua (não fiada) e seus desperdícios
+PRODLIST;1312.2150;outros;descrição sem fibra;Suarda, incluindo lanolina
+PRODLIST;1313.2010;sinteticas;descrição do Prodlist;Desperdícios da fiação de fibras artificiais ou sintéticas, descontínuas
+PRODLIST;1313.2020;sinteticas;descrição do Prodlist;Fibras artificiais descontínuas, cardadas, penteadas ou preparadas de outro modo para fiação
+PRODLIST;1313.2030;sinteticas;descrição do Prodlist;Fibras sintéticas descontínuas, cardadas, penteadas ou preparadas de outro modo para fiação
+PRODLIST;1313.2040;sinteticas;descrição do Prodlist;Fios de fibras artificiais descontínuas, com predominância de fibras artificiais descontínuas
+PRODLIST;1313.2050;sinteticas;descrição do Prodlist;Fios de fibras sintéticas descontínuas, mesmo combinadas com outras fibras
+PRODLIST;1313.2060;sinteticas;descrição do Prodlist;"Fios de fibras artificiais ou sintéticas, descontínuas acondicionados para venda final; exceto linhas para costurar"
+PRODLIST;1313.2070;sinteticas;descrição do Prodlist;"Fios de filamentos artificiais ou sintéticos acondicionados para venda final; exceto linhas para costurar"
+PRODLIST;1313.2080;sinteticas;descrição do Prodlist;Fios retorcidos ou retorcidos múltiplos de filamentos artificiais
+PRODLIST;1313.2090;sinteticas;descrição do Prodlist;Fios retorcidos ou retorcidos múltiplos de filamentos sintéticos
+PRODLIST;1314.2010;algodao;descrição do Prodlist;Linhas ou fios de algodão para costurar, bordar e semelhantes
+PRODLIST;1314.2020;sinteticas;descrição do Prodlist;Linhas ou fios de filamentos artificiais para costurar, bordar e semelhantes
+PRODLIST;1314.2030;sinteticas;descrição do Prodlist;Linhas ou fios de filamentos sintéticos para costurar, bordar e semelhantes
+PRODLIST;1314.2040;naturais;descrição do Prodlist;"Linhas ou fios de têxteis naturais; exceto de algodão; para costurar, bordar e semelhantes"
+PRODLIST;1321.2010;algodao;descrição do Prodlist;Cobertores e mantas de algodão, quando integrados à tecelagem
+PRODLIST;1321.2020;algodao;descrição do Prodlist;Roupas de banho (toalhas de banho, rosto, mãos e semelhantes) de tecidos de algodão, inclusive atoalhados, quando integradas à tecelagem
+PRODLIST;1321.2035;algodao;descrição do Prodlist;"Roupas de cama de tecidos de algodão, quando integradas à tecelagem; exceto colchas, cobertores e mantas"
+PRODLIST;1321.2040;algodao;descrição do Prodlist;Roupas de mesa, copa e cozinha, de tecidos de algodão, inclusive atoalhados, quando integradas à tecelagem
+PRODLIST;1321.2050;algodao;descrição do Prodlist;Sacos (sacaria) de algodão para embalagem, quando integrados à tecelagem
+PRODLIST;1321.2060;algodao;descrição do Prodlist;"Tecidos atoalhados (felpudos), de algodão; tecidos tufados"
+PRODLIST;1321.2070;algodao;descrição do Prodlist;Tecidos de algodão crus ou alvejados com menos de 85%, em peso, de algodão, combinados e outros tecidos de algodão crus ou alvejados misturados
+PRODLIST;1321.2080;algodao;descrição do Prodlist;Tecidos de algodão tintos, estampados ou tintos em fio, inclusive combinados
+PRODLIST;1321.2090;algodao;descrição do Prodlist;"Tecidos de algodão, denominados ""denim"" com fios tintos em ""índigo blue"""
+PRODLIST;1321.2100;algodao;descrição do Prodlist;Tecidos de algodão crus ou alvejados com 85% ou mais, em peso, de algodão
+PRODLIST;1321.2110;algodao;descrição do Prodlist;Tecidos de algodão tintos ou estampados, exceto combinados
+PRODLIST;1321.2120;algodao;descrição do Prodlist;Tecidos em ponto de gaze, de algodão
+PRODLIST;1321.2130;algodao;descrição do Prodlist;Veludos e pelúcias, de algodão
+PRODLIST;1322.2010;naturais;descrição do Prodlist;Cobertores e mantas de lã ou de pelos finos ou de outras matérias têxteis naturais, quando integrados à tecelagem
+PRODLIST;1322.2020;naturais;descrição do Prodlist;"Roupas de banho (toalhas de banho, rosto, mãos e semelhantes) de tecidos de fibras naturais, quando integradas à tecelagem; exceto algodão"
+PRODLIST;1322.2035;naturais;descrição do Prodlist;"Roupas de cama (exceto colchas, cobertores e mantas) de lã, de pelos finos ou de outras matérias têxteis naturais, quando integradas à tecelagem; exceto algodão"
+PRODLIST;1322.2040;naturais;descrição do Prodlist;"Roupas de mesa, copa e cozinha, de tecidos de fibras naturais, quando integradas à tecelagem; exceto algodão"
+PRODLIST;1322.2050;naturais;descrição do Prodlist;"Sacos (sacaria) de juta ou de outras matérias têxteis naturais, para embalagem, quando integrados à tecelagem; exceto algodão"
+PRODLIST;1322.2060;naturais;descrição do Prodlist;"Tecidos atoalhados de matérias têxteis naturais; exceto algodão"
+PRODLIST;1322.2070;naturais;descrição do Prodlist;Tecidos de fibras naturais, n.e.
+PRODLIST;1322.2080;naturais;descrição do Prodlist;Tecidos de lã ou pelos finos cardados ou penteados, inclusive combinados
+PRODLIST;1322.2090;naturais;descrição do Prodlist;Tecidos de linho, inclusive misto
+PRODLIST;1322.2100;naturais;descrição do Prodlist;Tecidos de seda ou de desperdícios de seda
+PRODLIST;1322.2110;naturais;descrição do Prodlist;Tecidos em ponto de gaze de matérias têxteis naturais, exceto algodão
+PRODLIST;1322.2120;naturais;descrição do Prodlist;Tecidos ou telas de juta ou malva
+PRODLIST;1322.2130;naturais;descrição do Prodlist;Veludos e pelúcias de matérias têxteis naturais, exceto algodão
+PRODLIST;1323.2010;sinteticas;descrição do Prodlist;Cobertores e mantas de fibras sintéticas, quando integrados à tecelagem
+PRODLIST;1323.2020;sinteticas;descrição do Prodlist;Mantas de filamentos sintéticos
+PRODLIST;1323.2030;sinteticas;descrição do Prodlist;Roupas de banho (toalhas de banho, rosto, mãos e semelhantes) de tecidos de fios artificiais ou sintéticos, quando integradas à tecelagem
+PRODLIST;1323.2045;sinteticas;descrição do Prodlist;"Roupas de cama de fios artificiais ou sintéticos, quando integradas à tecelagem; exceto colchas, cobertores e mantas"
+PRODLIST;1323.2050;sinteticas;descrição do Prodlist;Roupas de mesa, copa e cozinha de tecidos de fios artificiais ou sintéticos, quando integradas à tecelagem
+PRODLIST;1323.2060;sinteticas;descrição do Prodlist;Sacos, inclusive contentores flexíveis (big-bags) para embalagem, de matérias têxteis artificiais ou sintéticas, quando integrados à tecelagem
+PRODLIST;1323.2070;outros;descrição sem fibra;Tecidos de fibras de vidro
+PRODLIST;1323.2080;sinteticas;descrição do Prodlist;Tecidos de fibras descontínuas artificiais, crus ou alvejados, inclusive combinados com outras fibras
+PRODLIST;1323.2090;sinteticas;descrição do Prodlist;Tecidos de fibras descontínuas artificiais, tintos ou estampados, inclusive combinados com outras fibras
+PRODLIST;1323.2100;sinteticas;descrição do Prodlist;Tecidos de fibras descontínuas sintéticas, crus ou alvejados, inclusive combinados com outras fibras
+PRODLIST;1323.2110;sinteticas;descrição do Prodlist;Tecidos de fibras descontínuas sintéticas, tintos ou estampados, inclusive combinados com outras fibras
+PRODLIST;1323.2120;sinteticas;descrição do Prodlist;Tecidos de filamentos artificiais, crus ou alvejados
+PRODLIST;1323.2130;sinteticas;descrição do Prodlist;Tecidos de filamentos artificiais, tintos ou estampados
+PRODLIST;1323.2140;sinteticas;descrição do Prodlist;Tecidos de filamentos de aramida e/ou de poliamida de alta tenacidade, sem fios de borracha
+PRODLIST;1323.2150;sinteticas;descrição do Prodlist;Tecidos de filamentos de aramida e/ou de poliamida de alta tenacidade, com fios de borracha
+PRODLIST;1323.2160;sinteticas;descrição do Prodlist;Tecidos de filamentos sintéticos, crus ou alvejados, inclusive combinados com outras fibras
+PRODLIST;1323.2170;sinteticas;descrição do Prodlist;Tecidos de filamentos sintéticos, tintos ou estampados, inclusive combinados com outras fibras
+PRODLIST;1323.2180;sinteticas;descrição do Prodlist;Tecidos de fios de ráfia ou lâminas sintéticas
+PRODLIST;1323.2190;sinteticas;descrição do Prodlist;Tecidos de fios de raiom viscose de alta tenacidade
+PRODLIST;1323.2200;sinteticas;descrição do Prodlist;Veludos e pelúcias, de fibras artificiais ou sintéticas
+PRODLIST;1330.2010;algodao;descrição do Prodlist;Tecidos de malha de algodão atoalhados, veludos e pelúcias
+PRODLIST;1330.2020;algodao;descrição do Prodlist;Tecidos de malha de algodão, exceto atoalhados
+PRODLIST;1330.2030;sinteticas;descrição do Prodlist;Tecidos de malha de fibras sintéticas ou artificiais, atoalhados, veludos e pelúcias
+PRODLIST;1330.2040;sinteticas;descrição do Prodlist;Tecidos de malha de fibras sintéticas ou artificiais, exceto atoalhados
+PRODLIST;1330.2050;naturais;descrição do Prodlist;Tecidos de malha de outras matérias têxteis naturais, n.e., atoalhados, veludos e pelúcias
+PRODLIST;1330.2060;naturais;descrição do Prodlist;Tecidos de malha de outras matérias têxteis naturais, n.e., exceto atoalhados
+PRODLIST;1351.2010;outros;descrição sem fibra;Almofadas, pufes, travesseiros e semelhantes
+PRODLIST;1351.2020;outros;descrição sem fibra;Cortinas e acessórios de tecidos de qualquer matéria têxtil
+PRODLIST;1351.2030;outros;descrição sem fibra;Rodilhas e outros artefatos confeccionados com têxteis, para limpeza
+PRODLIST;1351.2040;outros;descrição sem fibra;Roupas de banho (toalhas de banho, rosto, mãos e semelhantes) de qualquer tecido, quando não integradas à tecelagem
+PRODLIST;1351.2050;outros;descrição sem fibra;Roupas de cama (colchas, cobertores, edredons, lençóis, etc.), de tecidos, quando não integradas à tecelagem
+PRODLIST;1351.2060;outros;descrição sem fibra;Roupas de mesa, copa e cozinha, de tecidos, quando não integradas à tecelagem
+PRODLIST;1351.2070;outros;descrição sem fibra;Sortidos de cortes de tecidos ou fios para confeccionar tapetes, toalhas de mesa, guardanapos ou artefatos semelhantes
+PRODLIST;1352.2010;outros;descrição sem fibra;Tapeçarias feitas à mão ou à agulha
+PRODLIST;1352.2020;outros;descrição sem fibra;Tapetes, carpetes e outros revestimentos para pisos, de feltro ou de matérias têxteis, com suportes, inclusive para veículos
+PRODLIST;1352.2030;outros;descrição sem fibra;Tapetes, carpetes e outros revestimentos para pisos, de matérias têxteis, não tufados ou flocados
+PRODLIST;1352.2040;outros;descrição sem fibra;Tapetes, carpetes e outros revestimentos para pisos, de matérias têxteis, tufados, mesmo confeccionados, inclusive para veículos
+PRODLIST;1352.2050;outros;descrição sem fibra;Tapetes, carpetes e outros revestimentos para pisos de matérias têxteis, de pontos nodados ou enrolados, mesmo confeccionados
+PRODLIST;1352.2060;outros;descrição sem fibra;Tapetes e outros revestimentos têxteis para pavimentos, obtidos por tecelagem
+PRODLIST;1353.2010;outros;descrição sem fibra;Cordéis, cordas e cabos de fibras de algodão, de juta ou de matérias têxteis, n.e.
+PRODLIST;1353.2020;sinteticas;descrição do Prodlist;Cordéis, cordas e cabos de fibras sintéticas (poliamida, náilon, etc.), exceto polietileno e polipropileno
+PRODLIST;1353.2030;sinteticas;descrição do Prodlist;Cordéis, cordas e cabos de polietileno ou de polipropileno
+PRODLIST;1353.2040;naturais;descrição do Prodlist;Cordéis, cordas e cabos de sisal ou de outras fibras duras
+PRODLIST;1353.2050;outros;descrição sem fibra;Redes e artigos confeccionados com fios, lâminas e materiais têxteis (redes para pescar, redes de dormir, etc.)
+PRODLIST;1354.2010;outros;descrição sem fibra;Artefatos diversos confeccionados com tecido não tecidos (falsos tecidos), exceto para segurança e proteção
+PRODLIST;1354.2020;outros;descrição sem fibra;Artefatos diversos de tecidos confeccionados com tecidos especiais
+PRODLIST;1354.2030;outros;descrição sem fibra;Feltros, mesmo impregnados, revestidos, recobertos ou estratificados
+PRODLIST;1354.2040;outros;descrição sem fibra;Lonas, toldos, tendas, velas para embarcações, artigos para acampamento e semelhantes de tecido de acabamento especial
+PRODLIST;1354.2050;outros;descrição sem fibra;Mangueiras, tubos e correias transportadoras ou transmissão de materiais têxteis - inclusive mangueiras de incêndio
+PRODLIST;1354.2060;outros;descrição sem fibra;"Mechas de matérias têxteis, tecidas, entrançadas ou tricotadas, para candeeiros, fogareiros e semelhantes; camisas de incandescência e tecidos tubulares tricotados, mesmo impregnados"
+PRODLIST;1354.2075;outros;descrição sem fibra;"Paraquedas, parapentes e semelhantes; partes e acessórios"
+PRODLIST;1354.2085;outros;descrição sem fibra;"Pastas (“ouates”) de matérias têxteis e artigos destas pastas; tontisses, nós e bolotas de fibras têxteis"
+PRODLIST;1354.2090;outros;descrição sem fibra;Tecido não tecido ou falsos tecidos, de fibras naturais, artificiais ou sintéticas, mesmo acabados
+PRODLIST;1354.2110;outros;descrição sem fibra;Tecidos com fios metalizados
+PRODLIST;1354.2120;outros;descrição sem fibra;Tecidos e feltros combinados com matérias diversas, inclusive artefatos, para usos técnicos
+PRODLIST;1354.2130;outros;descrição sem fibra;Tecidos revestidos ou impregnados, inclusive as entretelas
+PRODLIST;1354.2140;sinteticas;descrição do Prodlist;Telas para pneumáticos fabricadas com fios sintéticos ou artificiais de alta tenacidade
+PRODLIST;1359.2010;outros;descrição sem fibra;Artefatos têxteis confeccionados, n.e.
+PRODLIST;1359.2020;outros;descrição sem fibra;Artefatos têxteis matelassês em peças, etc.
+PRODLIST;1359.2030;outros;descrição sem fibra;Artigos de passamanaria (etiquetas não bordadas, emblemas, viés, galões, etc.)
+PRODLIST;1359.2040;outros;descrição sem fibra;Bordados em peças, tiras ou em motivos (inclusive as etiquetas bordadas)
+PRODLIST;1359.2050;outros;descrição sem fibra;Colchonetes e sacos de dormir
+PRODLIST;1359.2060;outros;ajuste manual;"Fios, fitas e cordas de borracha ou plástico, recobertos de têxteis; imitações de categute de fios de seda"
+PRODLIST;1359.2070;outros;descrição sem fibra;"Fios e lâminas revestidos por enrolamento; fios de froco (chenille); fios denominados ""de cadeia"""
+PRODLIST;1359.2080;outros;descrição sem fibra;Fios têxteis metálicos ou metalizados
+PRODLIST;1359.2090;outros;descrição sem fibra;Fitas de tecidos, inclusive as fitas ou os tecidos elásticos
+PRODLIST;1359.2100;outros;descrição sem fibra;Rendas de fabricação mecânica, em peças, em tiras ou em motivos
+PRODLIST;1359.2110;outros;descrição sem fibra;Rendas de fabricação manual, em peças, em tiras ou em motivos
+PRODLIST;1359.2120;outros;descrição sem fibra;Sacos (sacaria) para embalagem, de tecido de algodão, juta ou outras fibras naturais, quando não integrados à tecelagem
+PRODLIST;1359.2130;sinteticas;descrição do Prodlist;Sacos, inclusive contentores flexíveis (big-bags) para embalagem, de matérias têxteis artificiais ou sintéticas, quando não integrados à tecelagem
+PRODLIST;1359.2150;outros;descrição sem fibra;Tules, filó e tecidos de malhas com nós, de qualquer matéria têxtil
+PRODLIST;1411.2010;outros;descrição sem fibra;Calcinhas de malha
+PRODLIST;1411.2020;outros;descrição sem fibra;Calcinhas, exceto de malha
+PRODLIST;1411.2030;outros;descrição sem fibra;Cintas e cintas-calças, inclusive de malha
+PRODLIST;1411.2040;outros;descrição sem fibra;Cintas-sutiãs (modeladores de torso inteiro), inclusive de malha
+PRODLIST;1411.2050;outros;descrição sem fibra;Cuecas e semelhantes, de malha
+PRODLIST;1411.2060;outros;descrição sem fibra;Cuecas e semelhantes, exceto de malha
+PRODLIST;1411.2070;outros;descrição sem fibra;"Espartilhos, suspensórios, ligas, artefatos semelhantes e suas partes; bojos para sutiã e calcinha, inclusive de malha"
+PRODLIST;1411.2080;outros;descrição sem fibra;Roupas de dormir ou de banho (camisolas, pijamas, roupões e semelhantes), de malha, de uso feminino
+PRODLIST;1411.2090;outros;descrição sem fibra;Roupas de dormir ou de banho (camisolas, pijamas, roupões e semelhantes), exceto de malha, de uso feminino
+PRODLIST;1411.2100;outros;descrição sem fibra;Roupas de dormir ou de banho (pijamas, roupões e semelhantes), de malha, de uso masculino
+PRODLIST;1411.2110;outros;descrição sem fibra;Roupas de dormir ou de banho (pijamas, roupões e semelhantes), exceto de malha, de uso masculino
+PRODLIST;1411.2120;outros;descrição sem fibra;Roupas interiores (anáguas, combinações, corpetes, espartilhos e semelhantes), de malha
+PRODLIST;1411.2130;outros;descrição sem fibra;Roupas interiores (anáguas, combinações, corpetes, espartilhos e semelhantes), exceto de malha
+PRODLIST;1411.2140;outros;descrição sem fibra;Sutiãs de malha
+PRODLIST;1411.2150;outros;descrição sem fibra;Sutiãs exceto de malha
+PRODLIST;1412.2010;outros;descrição sem fibra;Artigos do vestuário, impregnados (com plástico, borracha ou outros materiais), para uso adulto, confeccionados com tecidos, de malha, exceto roupas profissionais
+PRODLIST;1412.2020;outros;descrição sem fibra;Artigos do vestuário, impregnados (com plástico, borracha ou outros materiais), para uso adulto, confeccionados com tecidos, exceto de malha e roupas profissionais
+PRODLIST;1412.2030;outros;descrição sem fibra;Bermudas, jardineiras, shorts e semelhantes, exceto de malha, de uso feminino - adulto
+PRODLIST;1412.2040;outros;descrição sem fibra;Bermudas, jardineiras, shorts e semelhantes, exceto de malha, de uso masculino - adulto
+PRODLIST;1412.2055;outros;descrição sem fibra;Blazers, paletós, casacos, mantôs jaquetas e semelhantes, de malha, de uso feminino - adulto
+PRODLIST;1412.2065;outros;descrição sem fibra;Blazers, paletós, casacos, mantôs jaquetas e semelhantes, exceto de malha, de uso feminino - adulto
+PRODLIST;1412.2070;outros;descrição sem fibra;Bermudas, jardineiras, shorts, calças e semelhantes, de malha, de uso feminino - adulto
+PRODLIST;1412.2080;outros;descrição sem fibra;Bermudas, jardineiras, shorts, calças e semelhantes, de malha, de uso masculino - adulto
+PRODLIST;1412.2090;outros;descrição sem fibra;Calças compridas, exceto de malha, de uso feminino - adulto
+PRODLIST;1412.2100;outros;descrição sem fibra;Calças compridas, exceto de malha, de uso masculino - adulto
+PRODLIST;1412.2110;outros;descrição sem fibra;Calções, sungas e semelhantes de praia, de malha - adulto e infantil
+PRODLIST;1412.2120;outros;descrição sem fibra;Calções, sungas e semelhantes de praia, exceto de malha - adulto e infantil
+PRODLIST;1412.2130;outros;descrição sem fibra;Blusas, camisas e semelhantes, de malha, de uso feminino - adulto
+PRODLIST;1412.2140;outros;descrição sem fibra;Camisas, blusas e semelhantes, exceto de malha, de uso feminino - adulto
+PRODLIST;1412.2150;outros;descrição sem fibra;Blusas, camisas e semelhantes, de malha, de uso masculino - adulto
+PRODLIST;1412.2160;outros;descrição sem fibra;Camisas, blusas e semelhantes, exceto de malha, de uso masculino - adulto
+PRODLIST;1412.2170;outros;descrição sem fibra;"Camisetas com ou sem manga (""T-Shirts"") e camisetas interiores - adulto"
+PRODLIST;1412.2180;outros;descrição sem fibra;Conjuntos, de malha, de uso feminino - adulto
+PRODLIST;1412.2190;outros;descrição sem fibra;Conjuntos, de malha, de uso masculino - adulto
+PRODLIST;1412.2200;outros;descrição sem fibra;Conjuntos de saia-casaco (tailleurs), de malha, de uso feminino - adulto
+PRODLIST;1412.2210;outros;descrição sem fibra;Conjuntos de saia-casaco (tailleurs), exceto de malha, de uso feminino - adulto
+PRODLIST;1412.2220;outros;descrição sem fibra;Conjuntos, exceto de malha, de uso feminino - adulto
+PRODLIST;1412.2230;outros;descrição sem fibra;Conjuntos, exceto de malha, de uso masculino - adulto
+PRODLIST;1412.2240;outros;descrição sem fibra;Macacões, agasalhos e conjuntos para esporte, de malha - adulto
+PRODLIST;1412.2250;outros;descrição sem fibra;Macacões, agasalhos e conjuntos para esporte, exceto de malha - adulto
+PRODLIST;1412.2260;outros;descrição sem fibra;Maiôs, biquínis e semelhantes de praia, de malha - adulto e infantil
+PRODLIST;1412.2270;outros;descrição sem fibra;Maiôs, biquínis e semelhantes de praia, exceto de malha - adulto e infantil
+PRODLIST;1412.2285;outros;descrição sem fibra;Paletós, blazers, casacos, sobretudos, japonas, capas e semelhantes, de malha, de uso masculino
+PRODLIST;1412.2315;outros;descrição sem fibra;Paletós, blazers, casacos, sobretudos, japonas, capas e semelhantes, exceto de malha, de uso masculino - adulto
+PRODLIST;1412.2320;outros;descrição sem fibra;Partes do vestuário (mangas, golas, colarinhos, cós, ombreiras e semelhantes)
+PRODLIST;1412.2330;outros;descrição sem fibra;Saias e saias-calças, de malha - adulto
+PRODLIST;1412.2340;outros;descrição sem fibra;Saias e saias-calças, exceto de malha - adulto
+PRODLIST;1412.2370;outros;descrição sem fibra;Ternos, de malha, de uso masculino
+PRODLIST;1412.2380;outros;descrição sem fibra;Ternos, exceto de malha, de uso masculino - adulto
+PRODLIST;1412.2385;outros;descrição sem fibra;Blazers, casacos, sobretudos, japonas, capas e semelhantes, de malha, de uso masculino - adulto
+PRODLIST;1412.2390;outros;descrição sem fibra;Vestidos, de malha - adulto
+PRODLIST;1412.2400;outros;descrição sem fibra;Vestuário, de couro natural ou reconstituído - adulto
+PRODLIST;1412.2410;outros;descrição sem fibra;Vestuário, de plástico, exceto de uso profissional - adulto
+PRODLIST;1412.2420;outros;descrição sem fibra;Vestidos, exceto de malha - adulto
+PRODLIST;1412.2425;outros;descrição sem fibra;Vestuário de outros tipos, de malha, de uso feminino ou masculino - adulto
+PRODLIST;1412.2435;outros;descrição sem fibra;Vestuário de outros tipos, exceto de malha, de uso feminino ou masculino - adulto
+PRODLIST;1412.2443;outros;descrição sem fibra;"Vestuário infantil e seus acessórios de malha; exceto roupas de praia e semelhantes"
+PRODLIST;1412.2445;outros;descrição sem fibra;Vestuário infantil e seus acessórios, exceto de malha e roupas de praia
+PRODLIST;1412.2450;outros;descrição sem fibra;Vestuário para bebês e seus acessórios, de malha
+PRODLIST;1412.2460;outros;descrição sem fibra;Vestuário para bebês e seus acessórios, exceto de malha
+PRODLIST;1413.2010;outros;descrição sem fibra;Blazers (paletós, casacos) para uso profissional, de tecido inclusive de malha, de uso feminino
+PRODLIST;1413.2020;outros;descrição sem fibra;Blazers (paletós, casacos) para uso profissional, de tecido inclusive de malha, de uso masculino
+PRODLIST;1413.2030;outros;descrição sem fibra;Calças, bermudas, jardineiras, shorts e semelhantes para uso profissional, de tecido inclusive de malha, de uso feminino
+PRODLIST;1413.2040;outros;descrição sem fibra;Calças, bermudas, jardineiras, shorts e semelhantes para uso profissional, de tecido inclusive de malha, de uso masculino
+PRODLIST;1413.2050;outros;descrição sem fibra;Camisas, camisetas, blusas e semelhantes para uso profissional, de tecido inclusive de malha
+PRODLIST;1413.2060;outros;descrição sem fibra;"Conjuntos (inclusive ""tailleurs"") para uso profissional, de tecido inclusive de malha, de uso feminino"
+PRODLIST;1413.2070;outros;descrição sem fibra;Conjuntos para uso profissional, de tecido inclusive de malha, de uso masculino
+PRODLIST;1413.2080;outros;descrição sem fibra;Macacões, jalecos, batinas, togas, fardas e semelhantes para uso profissional, inclusive uniformes escolares
+PRODLIST;1413.2090;outros;descrição sem fibra;Vestuário para uso profissional, de feltros, falsos tecidos ou tecidos impregnados
+PRODLIST;1413.2100;outros;descrição sem fibra;Vestuário para uso profissional, de plástico
+PRODLIST;1414.2020;outros;descrição sem fibra;Acessórios do vestuário confeccionados com plástico, exceto para segurança e proteção
+PRODLIST;1414.2030;outros;descrição sem fibra;Acessórios do vestuário confeccionados com couro natural ou reconstituído, n.e., exceto para segurança e proteção
+PRODLIST;1414.2042;outros;descrição sem fibra;Acessórios do vestuário e suas partes, confeccionados com tecido de malha (cintos, xales, echarpes, gravatas, lenços e semelhantes)
+PRODLIST;1414.2045;outros;descrição sem fibra;Acessórios do vestuário e suas partes, confeccionados com tecido de malha (cintos, xales, echarpes, gravatas, lenços, luvas e semelhantes)
+PRODLIST;1414.2050;outros;descrição sem fibra;Chapéus, bonés, boinas e outros artefatos de uso semelhante (inclusive esboços), exceto de borracha ou plástico
+PRODLIST;1414.2055;outros;descrição sem fibra;Cintos, cinturões e semelhantes de couro natural ou reconstituído, exceto para segurança e proteção
+PRODLIST;1414.2065;outros;descrição sem fibra;Gravatas, cintos, xales, echarpes, lenços e outros acessórios do vestuário e suas partes, confeccionados com tecidos planos
+PRODLIST;1414.2090;outros;descrição sem fibra;Luvas e semelhantes de qualquer material, exceto para esporte, segurança e proteção
+PRODLIST;1414.2130;outros;ajuste manual;Peles com pelos artificiais e seus artefatos
+PRODLIST;1414.2140;outros;descrição sem fibra;Peles com pelos (peleteria), inteiras, curtidas ou acabadas, não montadas
+PRODLIST;1414.2150;outros;descrição sem fibra;Vestuário, acessórios e artigos diversos de peles com pelos
+PRODLIST;1421.2010;algodao;descrição do Prodlist;Meias de algodão ou outras fibras têxteis naturais
+PRODLIST;1421.2020;sinteticas;descrição do Prodlist;Meias de fibra sintética ou artificial
+PRODLIST;1421.2030;outros;descrição sem fibra;Meias de malha, n.e.
+PRODLIST;1421.2040;algodao;descrição do Prodlist;Meias-calças de algodão ou outras fibras têxteis naturais
+PRODLIST;1421.2050;sinteticas;descrição do Prodlist;Meias-calças de fibra sintética ou artificial
+PRODLIST;1422.2010;naturais;descrição do Prodlist;Suéteres, pulôveres, cardigãs, coletes e artigos semelhantes de malha de lã ou de pelos finos
+PRODLIST;1422.2020;outros;ajuste manual;Suéteres, pulôveres, cardigãs, coletes e artigos semelhantes de malha de matérias têxteis, exceto lã ou pelos finos
+PRODLIST;2040.2045;sinteticas;descrição do Prodlist;Desperdícios de fibras sintéticas ou artificiais
+PRODLIST;2219.2205;outros;descrição sem fibra;Tecidos com borracha
+PRODLIST;3292.2020;outros;descrição sem fibra;Acessórios de plástico para segurança e proteção, exceto capacetes
+PRODLIST;3292.2030;outros;descrição sem fibra;Acessórios e equipamentos, n.e., para segurança e proteção (p. ex. Colete à prova de bala)
+PRODLIST;3292.2040;outros;descrição sem fibra;Artefatos de tecido não tecido (falsos tecidos) para segurança e proteção (gorros, máscaras protetoras, etc.) inclusive máscaras cirúrgicas descartáveis
+PRODLIST;3292.2110;outros;descrição sem fibra;Luvas de couro para segurança e proteção
+PRODLIST;3292.2115;outros;descrição sem fibra;Luvas de malha, inclusive impregnadas, revestidas ou recobertas de plástico ou borracha, para segurança e proteção
+PRODLIST;3292.2125;outros;descrição sem fibra;Luvas de tecidos planos, inclusive impregnadas, revestidas ou recobertas de plástico ou borracha, para segurança e proteção
+PRODLIST;3299.2340;outros;descrição sem fibra;Telas preparadas para pintura

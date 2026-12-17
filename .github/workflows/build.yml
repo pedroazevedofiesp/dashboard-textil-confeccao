@@ -1,0 +1,81 @@
+name: Build data and deploy Pages
+
+on:
+  push:
+    branches: [master, main]
+    paths:
+      - '3_Dados_Tratados_CSV/**'
+      - 'build_data.py'
+      - 'build_downloads.py'
+      - 'config_painel.json'
+      - 'cadeia_config.json'
+      - 'cesta_componentes.csv'
+      - 'cesta_material.csv'
+      - 'requirements.txt'
+      - 'index.html'
+      - 'css/**'
+      - 'js/**'
+      - 'assets/**'
+      - '.github/workflows/build.yml'
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    # Prévia: RAIS/CAGED ainda em coleta, o painel sai sem emprego. Apague esta
+    # linha quando os CSVs de emprego estiverem em 3_Dados_Tratados_CSV.
+    env:
+      PAINEL_PREVIA: '1'
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - run: pytest
+
+      - run: python build_data.py
+
+      - run: python build_downloads.py
+
+      - name: Stage static site (sem CSVs brutos nem código do pipeline)
+        run: |
+          mkdir _site
+          cp -r index.html css js assets data _site/
+
+      # O Pages manda o navegador guardar CSS/JS/JSON por ~10 min: sem isso,
+      # quem já tinha aberto o painel recebe o index.html novo com o main.js
+      # velho (aba nova em branco). Troca o ?v=dev pelo commit.
+      - name: Carimbar versão nos arquivos (cache)
+        run: sed -i "s/?v=dev/?v=${GITHUB_SHA::7}/g" _site/index.html _site/js/main.js
+
+      - uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

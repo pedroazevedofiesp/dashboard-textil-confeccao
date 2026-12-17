@@ -1,0 +1,516 @@
+"Ano";"UF";"Porte";"Instrumento";"tipo_operacao";"cnae_subclasse";"Valor_Contratado";"Valor_Desembolsado"
+2026;" CE";"MÉDIA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";500000;0
+2026;" CE";"MÉDIA";"MATERIAIS INDUSTRIALIZADOS";"Automáticas (Indiretas)";"1411";35200000;26999783
+2026;" GO";"PEQUENA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";664000;515000
+2026;" MG";"MÉDIA";"MATERIAIS INDUSTRIALIZADOS";"Automáticas (Indiretas)";"1411";4557000;2452178
+2026;" MG";"PEQUENA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";99200;0
+2026;" MG";"PEQUENA";"LINHA EMERGENCIAL";"Automáticas (Indiretas)";"1411";596000;596000
+2026;" MG";"PEQUENA";"MATERIAIS INDUSTRIALIZADOS";"Automáticas (Indiretas)";"1411";500000;0
+2026;" PE";"MICRO";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";350000;350000
+2026;" PE";"MICRO";"MATERIAIS INDUSTRIALIZADOS";"Automáticas (Indiretas)";"1411";150000;150000
+2026;" PE";"MÉDIA";"MATERIAIS INDUSTRIALIZADOS";"Automáticas (Indiretas)";"1411";600000;600000
+2026;" PI";"PEQUENA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";43500;43500
+2026;" RJ";"MICRO";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";35000;35000
+2026;" RJ";"MÉDIA";"MATERIAIS INDUSTRIALIZADOS";"Automáticas (Indiretas)";"1411";500000;0
+2026;" RJ";"PEQUENA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";325000;325000
+2026;" SC";"MÉDIA";"BK AQUISIÇÃO E COMERCIALIZAÇÃO  ÔNIBUS E CAMINHÃO";"Automáticas (Indiretas)";"1411";106057;106057
+2026;" SC";"MÉDIA";"MATERIAIS INDUSTRIALIZADOS";"Automáticas (Indiretas)";"1411";3832857;3753166
+2026;" SC";"PEQUENA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";450000;150000
+2026;" SP";"MICRO";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";107000;107000
+2026;" SP";"MÉDIA";"MATERIAIS INDUSTRIALIZADOS";"Automáticas (Indiretas)";"1411";3200000;2600000
+2025;" CE";"MÉDIA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";250000;250000
+2025;" CE";"MÉDIA";"MATERIAIS INDUSTRIALIZADOS";"Automáticas (Indiretas)";"1411";4100000;3987792
+2025;" CE";"PEQUENA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";250000;250000
+2025;" CE";"PEQUENA";"MATERIAIS INDUSTRIALIZADOS";"Automáticas (Indiretas)";"1411";920000;918120
+2025;" GO";"MICRO";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";50000;50000
+2025;" GO";"PEQUENA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";52000;52000
+2025;" MG";"MICRO";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";50000;50000
+2025;" MG";"PEQUENA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";450000;450000
+2025;" MG";"PEQUENA";"MATERIAIS INDUSTRIALIZADOS";"Automáticas (Indiretas)";"1411";2627000;1385944
+2025;" PE";"PEQUENA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";300000;300000
+2025;" PE";"PEQUENA";"MATERIAIS INDUSTRIALIZADOS";"Automáticas (Indiretas)";"1411";350000;350000
+2025;" PI";"MICRO";"MATERIAIS INDUSTRIALIZADOS";"Automáticas (Indiretas)";"1411";50000;50000
+2025;" PI";"PEQUENA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";63000;63000
+2025;" PR";"MÉDIA";"MATERIAIS INDUSTRIALIZADOS";"Automáticas (Indiretas)";"1411";143000;141144
+2025;" PR";"PEQUENA";"MATERIAIS INDUSTRIALIZADOS";"Automáticas (Indiretas)";"1411";158000;158000
+2025;" RJ";"MÉDIA";"MATERIAIS INDUSTRIALIZADOS";"Automáticas (Indiretas)";"1411";400000;392017
+2025;" RJ";"PEQUENA";"BNDES PER BR";"Automáticas (Indiretas)";"1411";610000;610000
+2025;" RJ";"PEQUENA";"MATERIAIS INDUSTRIALIZADOS";"Automáticas (Indiretas)";"1411";2193000;2151038
+2025;" RN";"PEQUENA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";510000;510000
+2025;" RS";"MICRO";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";60000;60000
+2025;" RS";"MÉDIA";"MATERIAIS INDUSTRIALIZADOS";"Automáticas (Indiretas)";"1411";1300000;1300000
+2025;" SC";"MICRO";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";315000;315000
+2025;" SC";"MÉDIA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";200000;200000
+2025;" SC";"MÉDIA";"MATERIAIS INDUSTRIALIZADOS";"Automáticas (Indiretas)";"1411";9436000;9436000
+2025;" SC";"PEQUENA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";765000;765000
+2025;" SC";"PEQUENA";"MATERIAIS INDUSTRIALIZADOS";"Automáticas (Indiretas)";"1411";1013000;1013000
+2025;" SP";"MÉDIA";"MATERIAIS INDUSTRIALIZADOS";"Automáticas (Indiretas)";"1411";2000000;2000000
+2025;" SP";"PEQUENA";"MATERIAIS INDUSTRIALIZADOS";"Automáticas (Indiretas)";"1411";400000;386593
+2024;" BA";"PEQUENA";"MATERIAIS INDUSTRIALIZADOS";"Automáticas (Indiretas)";"1411";1649000;1510067
+2024;" CE";"MÉDIA";"MATERIAIS INDUSTRIALIZADOS";"Automáticas (Indiretas)";"1411";8700000;8700000
+2024;" CE";"PEQUENA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";100000;100000
+2024;" CE";"PEQUENA";"MATERIAIS INDUSTRIALIZADOS";"Automáticas (Indiretas)";"1411";500000;500000
+2024;" GO";"MICRO";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";77000;77000
+2024;" GO";"PEQUENA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";743837;743837
+2024;" MG";"MICRO";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";340000;340000
+2024;" MG";"MICRO";"MATERIAIS INDUSTRIALIZADOS";"Automáticas (Indiretas)";"1411";120000;120000
+2024;" MG";"MÉDIA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";520000;520000
+2024;" MG";"PEQUENA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";690000;690000
+2024;" MG";"PEQUENA";"MATERIAIS INDUSTRIALIZADOS";"Automáticas (Indiretas)";"1411";2437000;2150061
+2024;" MT";"PEQUENA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";220000;220000
+2024;" PE";"MICRO";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";500000;500000
+2024;" PR";"MICRO";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";62594;62448
+2024;" PR";"MÉDIA";"MATERIAIS INDUSTRIALIZADOS";"Automáticas (Indiretas)";"1411";5000000;4915233
+2024;" PR";"PEQUENA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";40410;40403
+2024;" RJ";"MÉDIA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";2450000;2450000
+2024;" RJ";"PEQUENA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";1105000;1105000
+2024;" RJ";"PEQUENA";"MATERIAIS INDUSTRIALIZADOS";"Automáticas (Indiretas)";"1411";507000;343532
+2024;" RS";"GRANDE";"BNDES EMERGENCIAL  RIO GRANDE DO SUL";"Automáticas (Indiretas)";"1411";8000000;8000000
+2024;" RS";"MÉDIA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";180000;180000
+2024;" RS";"PEQUENA";"BNDES EMERGENCIAL  RIO GRANDE DO SUL";"Automáticas (Indiretas)";"1411";1000000;1000000
+2024;" SC";"MICRO";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";193168;193168
+2024;" SC";"MÉDIA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";1400000;1400000
+2024;" SC";"MÉDIA";"MATERIAIS INDUSTRIALIZADOS";"Automáticas (Indiretas)";"1411";700000;700000
+2024;" SC";"PEQUENA";"BNDES PER BR";"Automáticas (Indiretas)";"1411";200000;200000
+2024;" SC";"PEQUENA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";2197000;2197000
+2024;" SP";"MICRO";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";28150;28150
+2024;" SP";"MÉDIA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";2000000;2000000
+2024;" SP";"PEQUENA";"MATERIAIS INDUSTRIALIZADOS";"Automáticas (Indiretas)";"1411";480000;467786
+2023;" GO";"MICRO";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";40000;40000
+2023;" GO";"MÉDIA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";180000;180000
+2023;" GO";"PEQUENA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";136000;136000
+2023;" MG";"MÉDIA";"BK AQUISIÇÃO E COMERCIALIZAÇÃO - DEMAIS";"Automáticas (Indiretas)";"1411";770220;770220
+2023;" MG";"MÉDIA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";400000;400000
+2023;" MG";"PEQUENA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";90000;90000
+2023;" MG";"PEQUENA";"MATERIAIS INDUSTRIALIZADOS";"Automáticas (Indiretas)";"1411";1595000;1497125
+2023;" PE";"MÉDIA";"MATERIAIS INDUSTRIALIZADOS";"Automáticas (Indiretas)";"1411";400000;400000
+2023;" PE";"PEQUENA";"MATERIAIS INDUSTRIALIZADOS";"Automáticas (Indiretas)";"1411";500000;500000
+2023;" PR";"PEQUENA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";356840;356700
+2023;" RS";"GRANDE";"MATERIAIS INDUSTRIALIZADOS";"Automáticas (Indiretas)";"1411";9838917;9838666
+2023;" RS";"PEQUENA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";400000;400000
+2023;" SC";"MICRO";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";200000;200000
+2023;" SC";"MÉDIA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";300000;300000
+2023;" SC";"PEQUENA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";1150000;1150000
+2023;" SC";"PEQUENA";"MATERIAIS INDUSTRIALIZADOS";"Automáticas (Indiretas)";"1411";425000;425000
+2023;" SP";"MÉDIA";"BK AQUISIÇÃO E COMERCIALIZAÇÃO - DEMAIS";"Automáticas (Indiretas)";"1411";713400;713400
+2023;" SP";"MÉDIA";"MATERIAIS INDUSTRIALIZADOS";"Automáticas (Indiretas)";"1411";8000000;7999764
+2022;" BA";"PEQUENA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";200000;200000
+2022;" CE";"PEQUENA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";300000;300000
+2022;" GO";"MICRO";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";40000;40000
+2022;" GO";"PEQUENA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";884000;884000
+2022;" MG";"PEQUENA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";330000;330000
+2022;" PE";"MÉDIA";"MATERIAIS INDUSTRIALIZADOS";"Automáticas (Indiretas)";"1411";300000;300000
+2022;" PE";"PEQUENA";"MATERIAIS INDUSTRIALIZADOS";"Automáticas (Indiretas)";"1411";1322000;1322000
+2022;" PR";"PEQUENA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";330000;330000
+2022;" RS";"MICRO";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";220000;220000
+2022;" RS";"PEQUENA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";970000;970000
+2022;" SC";"MÉDIA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";1000000;1000000
+2022;" SC";"MÉDIA";"MATERIAIS INDUSTRIALIZADOS";"Automáticas (Indiretas)";"1411";6500000;6500000
+2022;" SC";"PEQUENA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";206850;206850
+2022;" SP";"MICRO";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";55000;55000
+2022;" SP";"MÉDIA";"MATERIAIS INDUSTRIALIZADOS";"Automáticas (Indiretas)";"1411";5000000;5000000
+2021;" CE";"PEQUENA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";600000;600000
+2021;" MG";"MÉDIA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";195000;195000
+2021;" MG";"PEQUENA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";935000;935000
+2021;" MT";"MICRO";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";50000;50000
+2021;" RJ";"MICRO";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";59000;59000
+2021;" RJ";"PEQUENA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";924000;924000
+2021;" RS";"MICRO";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";30000;30000
+2021;" SC";"MICRO";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";252468;252415
+2021;" SC";"PEQUENA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";541000;541000
+2021;" SP";"MICRO";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";40000;40000
+2020;" BA";"MÉDIA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";200000;200000
+2020;" CE";"MICRO";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";200000;200000
+2020;" CE";"PEQUENA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";200000;200000
+2020;" ES";"MICRO";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";55000;55000
+2020;" GO";"MICRO";"BK AQUISIÇÃO E COMERCIALIZAÇÃO - DEMAIS";"Automáticas (Indiretas)";"1411";165600;165600
+2020;" GO";"MICRO";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";75000;75000
+2020;" GO";"MÉDIA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";1330000;1330000
+2020;" MG";"MICRO";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";100600;100600
+2020;" MG";"MÉDIA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";550000;550000
+2020;" MG";"PEQUENA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";2044000;2044000
+2020;" PR";"MICRO";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";75933;75868
+2020;" PR";"PEQUENA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";157696;157696
+2020;" RJ";"MICRO";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";372500;372500
+2020;" RJ";"MÉDIA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";130000;130000
+2020;" RJ";"PEQUENA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";730000;730000
+2020;" RO";"PEQUENA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";360000;360000
+2020;" RS";"PEQUENA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";260261;260084
+2020;" SC";"MICRO";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";232600;232600
+2020;" SC";"MÉDIA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";2000000;2000000
+2020;" SC";"PEQUENA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";90000;90000
+2020;" SP";"MICRO";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";55000;55000
+2020;" SP";"PEQUENA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";577501;577501
+2019;" GO";"MICRO";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";220000;220000
+2019;" GO";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";200000;200000
+2019;" GO";"PEQUENA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";146800;146800
+2019;" MG";"MICRO";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";55000;55000
+2019;" MG";"PEQUENA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";279900;279900
+2019;" PR";"MICRO";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";45000;45000
+2019;" PR";"PEQUENA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";541800;541800
+2019;" RJ";"MICRO";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";100000;100000
+2019;" RJ";"PEQUENA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";845000;845000
+2019;" SC";"MICRO";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";35000;35000
+2019;" SC";"PEQUENA";"LINHA CRÉDITO PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";80000;80000
+2019;" SP";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";100000;100000
+2018;" BA";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";100000;100000
+2018;" CE";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";50000;50000
+2018;" CE";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";350000;350000
+2018;" ES";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";41927;41927
+2018;" GO";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";180000;180000
+2018;" MG";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";570000;570000
+2018;" MS";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";100000;100000
+2018;" PR";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";125000;125000
+2018;" PR";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";225000;225000
+2018;" RJ";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";255000;255000
+2018;" RJ";"MÉDIA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";100000;100000
+2018;" RJ";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";493000;493000
+2018;" RS";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";180000;180000
+2018;" SC";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";100000;100000
+2018;" SC";"MÉDIA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";170000;170000
+2018;" SP";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";20000;20000
+2018;" SP";"MÉDIA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";4000000;4000000
+2018;" SP";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";666000;666000
+2017;" CE";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";210000;210000
+2017;" CE";"MÉDIA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";521007;521616
+2017;" CE";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";206000;206000
+2017;" ES";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";45000;45000
+2017;" GO";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";40000;40000
+2017;" GO";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";140000;140000
+2017;" MG";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";160000;160000
+2017;" MG";"MÉDIA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";3200000;3200000
+2017;" MG";"PEQUENA";"BK AQUISIÇÃO E COMERCIALIZAÇÃO  ÔNIBUS E CAMINHÃO";"Automáticas (Indiretas)";"1411";260000;260000
+2017;" MG";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";1279485;1279364
+2017;" MS";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";60000;60000
+2017;" MS";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";200000;200000
+2017;" PE";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";125000;125000
+2017;" PR";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";1055000;1055000
+2017;" PR";"MÉDIA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";500000;500000
+2017;" RJ";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";43000;43000
+2017;" RJ";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";111795;111795
+2017;" RS";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";1071000;1071000
+2017;" SC";"MÉDIA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";4000000;4000000
+2017;" SC";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";1392932;1392932
+2017;" SP";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";470000;470000
+2017;" SP";"MICRO";"OUTROS";"Automáticas (Indiretas)";"1411";81000;81000
+2017;" SP";"MÉDIA";"BK AQUISIÇÃO E COMERCIALIZAÇÃO - DEMAIS";"Automáticas (Indiretas)";"1411";232000;232000
+2017;" SP";"MÉDIA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";28000000;28000000
+2017;" SP";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";425074;425034
+2016;" MG";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";36500;36500
+2016;" MG";"PEQUENA";"BK AQUISIÇÃO E COMERCIALIZAÇÃO - DEMAIS";"Automáticas (Indiretas)";"1411";113600;113600
+2016;" PR";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";120000;120000
+2016;" PR";"MICRO";"OUTROS";"Automáticas (Indiretas)";"1411";10426;10426
+2016;" RJ";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";180000;180000
+2016;" RN";"MICRO";"BNDES PER BR";"Automáticas (Indiretas)";"1411";106000;106000
+2016;" RO";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";60000;60000
+2016;" RS";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";91542;91542
+2016;" SC";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";500000;500000
+2016;" SC";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";311669;311669
+2016;" SP";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";164000;164000
+2016;" SP";"MÉDIA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";2478000;2478000
+2015;" CE";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";500000;500000
+2015;" MG";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";85000;85000
+2015;" MG";"PEQUENA";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";270578;270578
+2015;" RJ";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";110000;110000
+2015;" RS";"MÉDIA";"PSI - BK - Ônibus e Caminhão";"Automáticas (Indiretas)";"1411";287000;287000
+2015;" SC";"MICRO";"BNDES PER BR";"Automáticas (Indiretas)";"1411";18000;18000
+2015;" SC";"MICRO";"PSI - BK - Ônibus e Caminhão";"Automáticas (Indiretas)";"1411";79800;79800
+2015;" SC";"MÉDIA";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";66899;66899
+2015;" SC";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";697000;697000
+2014;" CE";"MICRO";"PSI - BK - Ônibus e Caminhão";"Automáticas (Indiretas)";"1411";157500;157500
+2014;" CE";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";1418000;1418000
+2014;" ES";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";48000;48000
+2014;" MG";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";645685;645685
+2014;" MG";"MICRO";"PROCAPCRED";"Automáticas (Indiretas)";"1411";20000;20000
+2014;" MG";"MICRO";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";52000;52000
+2014;" MG";"MÉDIA";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";46980;46980
+2014;" MG";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";293000;293000
+2014;" MG";"PEQUENA";"PSI - BK - Ônibus e Caminhão";"Automáticas (Indiretas)";"1411";668830;668830
+2014;" MT";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";30000;30000
+2014;" PB";"PEQUENA";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";38990;38990
+2014;" PE";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";160000;160000
+2014;" PR";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";400000;400000
+2014;" PR";"MICRO";"PROCAPCRED";"Automáticas (Indiretas)";"1411";30000;30000
+2014;" RJ";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";412000;412000
+2014;" RJ";"MICRO";"BNDES PER BR";"Automáticas (Indiretas)";"1411";5294631;5294570
+2014;" RJ";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";200000;200000
+2014;" RJ";"PEQUENA";"BNDES PER BR";"Automáticas (Indiretas)";"1411";2048993;2048993
+2014;" RO";"MICRO";"BNDES PER BR";"Automáticas (Indiretas)";"1411";12000;12000
+2014;" RS";"MÉDIA";"PROCAPCRED";"Automáticas (Indiretas)";"1411";15000;15000
+2014;" RS";"MÉDIA";"PSI - BK - Ônibus e Caminhão";"Automáticas (Indiretas)";"1411";110000;110000
+2014;" RS";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";1350000;1350000
+2014;" RS";"PEQUENA";"MICRO, PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";1500000;1500000
+2014;" RS";"PEQUENA";"PSI - BK - Ônibus e Caminhão";"Automáticas (Indiretas)";"1411";421300;421300
+2014;" SC";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";63800;63800
+2014;" SC";"MICRO";"BNDES PER BR";"Automáticas (Indiretas)";"1411";189300;189300
+2014;" SC";"MICRO";"PSI - BK - Ônibus e Caminhão";"Automáticas (Indiretas)";"1411";419900;419900
+2014;" SC";"MÉDIA";"MICRO, PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";615000;615000
+2014;" SC";"MÉDIA";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";1215144;1215144
+2014;" SC";"MÉDIA";"PSI - BK - Ônibus e Caminhão";"Automáticas (Indiretas)";"1411";161200;161200
+2014;" SC";"PEQUENA";"PSI - BK - Ônibus e Caminhão";"Automáticas (Indiretas)";"1411";258100;258100
+2014;" SP";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";359000;359000
+2014;" SP";"MICRO";"PSI - BK - Ônibus e Caminhão";"Automáticas (Indiretas)";"1411";205200;205200
+2014;" SP";"MÉDIA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";4800000;4800000
+2014;" SP";"MÉDIA";"PROCAPCRED";"Automáticas (Indiretas)";"1411";10000;10000
+2014;" SP";"MÉDIA";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";413600;413600
+2014;" SP";"PEQUENA";"PSI - BK - Ônibus e Caminhão";"Automáticas (Indiretas)";"1411";190000;190000
+2014;" TO";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";28000;28000
+2014;"SP";"GRANDE";"BNDES PRODESIGN";"Não Automáticas";"1411";8982000;8986023,47
+2013;" BA";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";500000;500000
+2013;" CE";"GRANDE";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";222524;222524
+2013;" CE";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";349000;349000
+2013;" CE";"MICRO";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";25025;25025
+2013;" CE";"MÉDIA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";350000;350000
+2013;" CE";"PEQUENA";"PSI - BK - Ônibus e Caminhão";"Automáticas (Indiretas)";"1411";136000;136000
+2013;" ES";"MICRO";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";54450;54450
+2013;" ES";"MÉDIA";"PROCAPCRED";"Automáticas (Indiretas)";"1411";10000;10000
+2013;" ES";"PEQUENA";"PROCAPCRED";"Automáticas (Indiretas)";"1411";10000;10000
+2013;" ES";"PEQUENA";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";39119;39119
+2013;" GO";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";86982;86982
+2013;" GO";"MICRO";"PSI - BK - Ônibus e Caminhão";"Automáticas (Indiretas)";"1411";129100;129100
+2013;" MG";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";990371;990371
+2013;" MG";"MICRO";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";455700;455700
+2013;" MG";"MICRO";"PSI - BK - Ônibus e Caminhão";"Automáticas (Indiretas)";"1411";308000;308000
+2013;" MG";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";1000000;1000000
+2013;" MT";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";76000;76000
+2013;" PE";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";245000;245000
+2013;" PI";"PEQUENA";"PSI - BK - Ônibus e Caminhão";"Automáticas (Indiretas)";"1411";128000;128000
+2013;" PR";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";626917;626917
+2013;" RJ";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";220000;220000
+2013;" RJ";"MICRO";"BNDES PER BR - Equalizado";"Automáticas (Indiretas)";"1411";8006684;8006948
+2013;" RJ";"MICRO";"PSI - BK - Ônibus e Caminhão";"Automáticas (Indiretas)";"1411";109000;109000
+2013;" RJ";"PEQUENA";"BNDES PER BR - Equalizado";"Automáticas (Indiretas)";"1411";710000;710000
+2013;" RJ";"PEQUENA";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";28910;28910
+2013;" RJ";"PEQUENA";"PSI - BK - Ônibus e Caminhão";"Automáticas (Indiretas)";"1411";172000;172000
+2013;" RO";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";34000;34000
+2013;" RO";"MICRO";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";68000;68000
+2013;" RS";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";704800;704800
+2013;" RS";"MICRO";"MICRO, PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";230000;115000
+2013;" RS";"MICRO";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";29745;29745
+2013;" RS";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";1800000;1800000
+2013;" RS";"PEQUENA";"PSI - BK - Ônibus e Caminhão";"Automáticas (Indiretas)";"1411";248000;248000
+2013;" SC";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";700960;700960
+2013;" SC";"MICRO";"BNDES PER BR - Equalizado";"Automáticas (Indiretas)";"1411";1402434;1402434
+2013;" SC";"MICRO";"PSI - BK - Ônibus e Caminhão";"Automáticas (Indiretas)";"1411";324600;324600
+2013;" SC";"MÉDIA";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";76284;76284
+2013;" SC";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";951000;951000
+2013;" SC";"PEQUENA";"BNDES PER BR - Equalizado";"Automáticas (Indiretas)";"1411";620000;620000
+2013;" SC";"PEQUENA";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";635000;635000
+2013;" SC";"PEQUENA";"PSI - BK - Ônibus e Caminhão";"Automáticas (Indiretas)";"1411";115000;115000
+2013;" SE";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";2100000;2100000
+2013;" SP";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";1017000;1017000
+2013;" SP";"MICRO";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";621930;621930
+2013;" SP";"MÉDIA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";4600000;4600000
+2013;" SP";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";690000;690000
+2013;" SP";"PEQUENA";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";218500;218500
+2012;" AC";"MICRO";"BNDES PER BR - Equalizado";"Automáticas (Indiretas)";"1411";17000;17000
+2012;" BA";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";220000;220000
+2012;" CE";"GRANDE";"BNDES GIRO";"Automáticas (Indiretas)";"1411";6450000;6450000
+2012;" CE";"GRANDE";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";351000;351000
+2012;" CE";"GRANDE";"PSI - BK - Ônibus e Caminhão";"Automáticas (Indiretas)";"1411";124560;115650
+2012;" CE";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";245000;245000
+2012;" CE";"MÉDIA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";1500000;1500000
+2012;" CE";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";1536225;1536225
+2012;" ES";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";113700;113700
+2012;" GO";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";294315;294315
+2012;" GO";"MICRO";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";363114;363114
+2012;" MG";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";3468600;3468600
+2012;" MG";"MICRO";"PROCAPCRED";"Automáticas (Indiretas)";"1411";20000;20000
+2012;" MG";"MICRO";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";95340;95340
+2012;" MG";"MICRO";"PSI - BK - Ônibus e Caminhão";"Automáticas (Indiretas)";"1411";265050;265050
+2012;" MG";"MÉDIA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";4120000;4120000
+2012;" MG";"MÉDIA";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";315000;315000
+2012;" MG";"MÉDIA";"PSI - BK - Ônibus e Caminhão";"Automáticas (Indiretas)";"1411";130000;130000
+2012;" MG";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";1478000;1478000
+2012;" MG";"PEQUENA";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";145000;145000
+2012;" MS";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";565600;565600
+2012;" MS";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";2000000;2000000
+2012;" MT";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";50000;50000
+2012;" PB";"MICRO";"PSI - BK - Ônibus e Caminhão";"Automáticas (Indiretas)";"1411";110000;110000
+2012;" PE";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";215000;215000
+2012;" PI";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";74000;74000
+2012;" PI";"MICRO";"PSI - BK - Ônibus e Caminhão";"Automáticas (Indiretas)";"1411";141400;141400
+2012;" PR";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";953690;953690
+2012;" PR";"MICRO";"MICRO, PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";560800;560800
+2012;" PR";"MICRO";"PROCAPCRED";"Automáticas (Indiretas)";"1411";10000;10000
+2012;" PR";"MICRO";"PSI - BK - Ônibus e Caminhão";"Automáticas (Indiretas)";"1411";112000;112000
+2012;" PR";"MÉDIA";"PROCAPCRED";"Automáticas (Indiretas)";"1411";5000;5000
+2012;" PR";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";970000;970000
+2012;" PR";"PEQUENA";"PROCAPCRED";"Automáticas (Indiretas)";"1411";10000;10000
+2012;" RJ";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";1126600;1126600
+2012;" RJ";"MICRO";"BNDES PER BR - Equalizado";"Automáticas (Indiretas)";"1411";6102399;6104267
+2012;" RJ";"MICRO";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";23710;23710
+2012;" RJ";"MICRO";"PSI - BK - Ônibus e Caminhão";"Automáticas (Indiretas)";"1411";136440;136440
+2012;" RJ";"MÉDIA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";1000000;1000000
+2012;" RJ";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";321700;321700
+2012;" RJ";"PEQUENA";"BNDES PER BR - Equalizado";"Automáticas (Indiretas)";"1411";100000;100000
+2012;" RO";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";150000;150000
+2012;" RS";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";831400;831400
+2012;" RS";"MICRO";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";16900;16900
+2012;" RS";"MICRO";"PSI - BK - Ônibus e Caminhão";"Automáticas (Indiretas)";"1411";87000;87000
+2012;" RS";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";2025609;2027525
+2012;" SC";"MICRO";"BK AQUISIÇÃO E COMERCIALIZAÇÃO - DEMAIS";"Automáticas (Indiretas)";"1411";328200;328200
+2012;" SC";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";1558600;1558600
+2012;" SC";"MICRO";"BNDES PER BR - Equalizado";"Automáticas (Indiretas)";"1411";1837656;1835736
+2012;" SC";"MICRO";"PROCAPCRED";"Automáticas (Indiretas)";"1411";5000;5000
+2012;" SC";"MICRO";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";20990;20885
+2012;" SC";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";1750000;1750000
+2012;" SC";"PEQUENA";"BNDES PER BR - Equalizado";"Automáticas (Indiretas)";"1411";675000;675000
+2012;" SC";"PEQUENA";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";123000;123000
+2012;" SP";"GRANDE";"BNDES GIRO";"Automáticas (Indiretas)";"1411";20000000;20000000
+2012;" SP";"MICRO";"BK AQUISIÇÃO E COMERCIALIZAÇÃO - DEMAIS";"Automáticas (Indiretas)";"1411";148500;148500
+2012;" SP";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";1520000;1520000
+2012;" SP";"MICRO";"PROCAPCRED";"Automáticas (Indiretas)";"1411";10000;10000
+2012;" SP";"MICRO";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";130500;130500
+2012;" SP";"MÉDIA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";15500000;15500000
+2012;" SP";"MÉDIA";"MICRO, PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";5000000;5000000
+2012;" SP";"MÉDIA";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";442166;442166
+2012;" SP";"PEQUENA";"BK AQUISIÇÃO E COMERCIALIZAÇÃO - DEMAIS";"Automáticas (Indiretas)";"1411";208800;208800
+2012;" SP";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";1020000;1020000
+2012;" SP";"PEQUENA";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";297000;297000
+2012;" SP";"PEQUENA";"PSI - BK - Ônibus e Caminhão";"Automáticas (Indiretas)";"1411";185500;185500
+2012;" TO";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";41700;41700
+2011;" BA";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";150000;150000
+2011;" CE";"GRANDE";"BK AQUISIÇÃO E COMERCIALIZAÇÃO - DEMAIS";"Automáticas (Indiretas)";"1411";150052;150052
+2011;" CE";"GRANDE";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";524948;524948
+2011;" CE";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";100000;100000
+2011;" CE";"MÉDIA";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";876011;876011
+2011;" CE";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";100000;100000
+2011;" CE";"PEQUENA";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";698257;698257
+2011;" ES";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";202800;202800
+2011;" GO";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";30500;30500
+2011;" GO";"PEQUENA";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";450000;450000
+2011;" MG";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";3134527;3134527
+2011;" MG";"MICRO";"MICRO, PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";200000;200000
+2011;" MG";"MICRO";"PROCAPCRED";"Automáticas (Indiretas)";"1411";20000;20000
+2011;" MG";"MICRO";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";38556;38556
+2011;" MG";"MÉDIA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";6585000;6585000
+2011;" MG";"MÉDIA";"PROCAPCRED";"Automáticas (Indiretas)";"1411";10000;10000
+2011;" MG";"PEQUENA";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";127600;127600
+2011;" PB";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";100000;100000
+2011;" PE";"MICRO";"BNDES PER BR - Equalizado";"Automáticas (Indiretas)";"1411";222500;222500
+2011;" PR";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";444500;444500
+2011;" PR";"MICRO";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";107458;107458
+2011;" PR";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";495000;495000
+2011;" RJ";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";508580;508580
+2011;" RJ";"MICRO";"BNDES PER BR - Equalizado";"Automáticas (Indiretas)";"1411";15847382;15848574
+2011;" RJ";"MICRO";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";14220;14220
+2011;" RJ";"MÉDIA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";2000000;2000000
+2011;" RJ";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";99700;99700
+2011;" RJ";"PEQUENA";"BNDES PER BR - Equalizado";"Automáticas (Indiretas)";"1411";4689346;4689346
+2011;" RO";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";150000;150000
+2011;" RS";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";208728;208728
+2011;" RS";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";1700000;1700000
+2011;" SC";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";1746480;1746480
+2011;" SC";"MICRO";"BNDES PER BR - Equalizado";"Automáticas (Indiretas)";"1411";390000;390000
+2011;" SC";"MICRO";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";173820;173820
+2011;" SC";"MÉDIA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";1000000;1000000
+2011;" SC";"MÉDIA";"PSI - BK - Ônibus e Caminhão";"Automáticas (Indiretas)";"1411";140000;140000
+2011;" SC";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";600000;600000
+2011;" SC";"PEQUENA";"BNDES PER BR - Equalizado";"Automáticas (Indiretas)";"1411";570000;570000
+2011;" SC";"PEQUENA";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";396000;396000
+2011;" SC";"PEQUENA";"PSI - BK - Ônibus e Caminhão";"Automáticas (Indiretas)";"1411";193000;193000
+2011;" SP";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";671800;671800
+2011;" SP";"MICRO";"PROCAPCRED";"Automáticas (Indiretas)";"1411";10000;10000
+2011;" SP";"MÉDIA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";13200000;13200000
+2011;" SP";"MÉDIA";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";504000;504000
+2011;" SP";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";1390000;1390000
+2011;" SP";"PEQUENA";"PROCAPCRED";"Automáticas (Indiretas)";"1411";5000;5000
+2011;" SP";"PEQUENA";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";397800;397800
+2011;" TO";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";45000;45000
+2010;" CE";"MÉDIA";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";2425000;2425000
+2010;" MG";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";185000;185000
+2010;" MG";"MICRO";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";31401;31401
+2010;" MG";"MÉDIA";"PROCAPCRED";"Automáticas (Indiretas)";"1411";15000;15000
+2010;" MG";"MÉDIA";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";364000;364000
+2010;" MG";"MÉDIA";"PSI - BK - Ônibus e Caminhão";"Automáticas (Indiretas)";"1411";113000;113000
+2010;" MG";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";400000;400000
+2010;" MG";"PEQUENA";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";244400;244400
+2010;" MG";"PEQUENA";"PSI - BK - Ônibus e Caminhão";"Automáticas (Indiretas)";"1411";177000;177000
+2010;" PE";"MICRO";"BNDES PER BR - Equalizado";"Automáticas (Indiretas)";"1411";100000;100000
+2010;" PR";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";118000;118000
+2010;" PR";"MICRO";"MICRO, PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";190000;190000
+2010;" PR";"MICRO";"PROCAPCRED";"Automáticas (Indiretas)";"1411";20000;20000
+2010;" PR";"MICRO";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";62250;62250
+2010;" PR";"MICRO";"PSI - BK - Ônibus e Caminhão";"Automáticas (Indiretas)";"1411";185000;185000
+2010;" PR";"PEQUENA";"MICRO, PEQUENAS E MÉDIAS EMPRESAS";"Automáticas (Indiretas)";"1411";420000;420000
+2010;" RJ";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";179000;179000
+2010;" RJ";"MICRO";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";133257;133256
+2010;" RJ";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";175800;175800
+2010;" RN";"MICRO";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";25900;25900
+2010;" RS";"MICRO";"PROCAPCRED";"Automáticas (Indiretas)";"1411";12000;12000
+2010;" RS";"MICRO";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";146460;146460
+2010;" RS";"PEQUENA";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";44700;44700
+2010;" SC";"MICRO";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";41840;41840
+2010;" SP";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";86000;86000
+2010;" SP";"MÉDIA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";2000000;2000000
+2010;" SP";"MÉDIA";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";541280;541280
+2010;" SP";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";600000;600000
+2010;" SP";"PEQUENA";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";512000;512000
+2009;" CE";"MICRO";"PEC BNDES";"Automáticas (Indiretas)";"1411";80000;80000
+2009;" CE";"MÉDIA";"PEC BNDES";"Automáticas (Indiretas)";"1411";500000;500000
+2009;" CE";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";124500;124500
+2009;" CE";"PEQUENA";"PEC BNDES";"Automáticas (Indiretas)";"1411";100000;100000
+2009;" ES";"PEQUENA";"PROCAPCRED";"Automáticas (Indiretas)";"1411";7500;7500
+2009;" GO";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";153662;153662
+2009;" MG";"MICRO";"PEC BNDES";"Automáticas (Indiretas)";"1411";331431;331431
+2009;" MG";"MÉDIA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";500000;500000
+2009;" MG";"MÉDIA";"PEC BNDES";"Automáticas (Indiretas)";"1411";350000;350000
+2009;" MG";"MÉDIA";"PROCAPCRED";"Automáticas (Indiretas)";"1411";10000;10000
+2009;" MG";"MÉDIA";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";488540;488540
+2009;" MG";"PEQUENA";"BK AQUISIÇÃO E COMERCIALIZAÇÃO - DEMAIS";"Automáticas (Indiretas)";"1411";53995;53995
+2009;" MG";"PEQUENA";"PEC BNDES";"Automáticas (Indiretas)";"1411";100000;100000
+2009;" MG";"PEQUENA";"PROCAPCRED";"Automáticas (Indiretas)";"1411";10000;10000
+2009;" PR";"MICRO";"PEC BNDES";"Automáticas (Indiretas)";"1411";25000;25000
+2009;" PR";"MICRO";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";55800;55800
+2009;" PR";"MICRO";"PSI - BK - Ônibus e Caminhão";"Automáticas (Indiretas)";"1411";178000;178000
+2009;" PR";"MÉDIA";"PROCAPCRED";"Automáticas (Indiretas)";"1411";10000;10000
+2009;" RJ";"MICRO";"PEC BNDES";"Automáticas (Indiretas)";"1411";62000;62000
+2009;" RJ";"PEQUENA";"PEC BNDES";"Automáticas (Indiretas)";"1411";80000;80000
+2009;" RS";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";42272;42272
+2009;" RS";"MICRO";"PROCAPCRED";"Automáticas (Indiretas)";"1411";22000;22000
+2009;" RS";"PEQUENA";"PEC BNDES";"Automáticas (Indiretas)";"1411";158200;158200
+2009;" RS";"PEQUENA";"PROCAPCRED";"Automáticas (Indiretas)";"1411";10000;10000
+2009;" SC";"MICRO";"BNDES REVITALIZA";"Automáticas (Indiretas)";"1411";464384;464384
+2009;" SC";"MICRO";"PEC BNDES";"Automáticas (Indiretas)";"1411";112952;112952
+2009;" SC";"MÉDIA";"BK AQUISIÇÃO E COMERCIALIZAÇÃO - DEMAIS";"Automáticas (Indiretas)";"1411";72500;72500
+2009;" SC";"MÉDIA";"PSI - BK - Ônibus e Caminhão";"Automáticas (Indiretas)";"1411";108000;108000
+2009;" SP";"GRANDE";"BK AQUISIÇÃO E COMERCIALIZAÇÃO  ÔNIBUS E CAMINHÃO";"Automáticas (Indiretas)";"1411";21000;21000
+2009;" SP";"GRANDE";"PSI - BK - Ônibus e Caminhão";"Automáticas (Indiretas)";"1411";84000;84000
+2009;" SP";"MICRO";"PEC BNDES";"Automáticas (Indiretas)";"1411";214193;214193
+2009;" SP";"MICRO";"PSI - BK - Demais Itens";"Automáticas (Indiretas)";"1411";45140;45140
+2009;" SP";"MÉDIA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";1000000;1000000
+2009;" SP";"MÉDIA";"PEC BNDES";"Automáticas (Indiretas)";"1411";8500000;8500000
+2008;" CE";"MICRO";"BNDES REVITALIZA";"Automáticas (Indiretas)";"1411";9000;9000
+2008;" ES";"MICRO";"BNDES REVITALIZA";"Automáticas (Indiretas)";"1411";79500;79500
+2008;" GO";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";50000;50000
+2008;" GO";"MICRO";"BNDES REVITALIZA";"Automáticas (Indiretas)";"1411";35000;35000
+2008;" GO";"PEQUENA";"BNDES REVITALIZA";"Automáticas (Indiretas)";"1411";90000;90000
+2008;" MG";"MICRO";"BNDES REVITALIZA";"Automáticas (Indiretas)";"1411";125937;125937
+2008;" MG";"MÉDIA";"BNDES REVITALIZA";"Automáticas (Indiretas)";"1411";1150000;1150000
+2008;" MG";"PEQUENA";"BK AQUISIÇÃO E COMERCIALIZAÇÃO - DEMAIS";"Automáticas (Indiretas)";"1411";35700;35700
+2008;" MG";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";129757;129757
+2008;" PB";"MICRO";"BNDES REVITALIZA";"Automáticas (Indiretas)";"1411";100000;100000
+2008;" PE";"MICRO";"BNDES REVITALIZA";"Automáticas (Indiretas)";"1411";110700;110700
+2008;" PR";"MICRO";"BNDES REVITALIZA";"Automáticas (Indiretas)";"1411";42000;42000
+2008;" RJ";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";100000;100000
+2008;" RJ";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";212400;212400
+2008;" RJ";"PEQUENA";"BNDES REVITALIZA";"Automáticas (Indiretas)";"1411";60000;60000
+2008;" RS";"MÉDIA";"BK AQUISIÇÃO E COMERCIALIZAÇÃO - DEMAIS";"Automáticas (Indiretas)";"1411";64200;64200
+2008;" RS";"MÉDIA";"BNDES REVITALIZA";"Automáticas (Indiretas)";"1411";430000;430000
+2008;" RS";"PEQUENA";"CAPACIDADE PRODUTIVA NA INDÚSTRIA,AGRICULTURA,COMÉRCIO E SERVIÇOS";"Automáticas (Indiretas)";"1411";2230328;2229268
+2008;" SC";"MICRO";"BK AQUISIÇÃO E COMERCIALIZAÇÃO - DEMAIS";"Automáticas (Indiretas)";"1411";329054;329054
+2008;" SC";"MICRO";"BNDES GIRO";"Automáticas (Indiretas)";"1411";140000;140000
+2008;" SC";"MICRO";"BNDES REVITALIZA";"Automáticas (Indiretas)";"1411";80000;80000
+2008;" SC";"MICRO";"MODERMAQ";"Automáticas (Indiretas)";"1411";137592;137592
+2008;" SC";"PEQUENA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";99000;99000
+2008;" SE";"PEQUENA";"BK AQUISIÇÃO E COMERCIALIZAÇÃO - DEMAIS";"Automáticas (Indiretas)";"1411";86000;86000
+2008;" SP";"GRANDE";"BNDES REVITALIZA";"Automáticas (Indiretas)";"1411";2000000;2000000
+2008;" SP";"MICRO";"BNDES REVITALIZA";"Automáticas (Indiretas)";"1411";150000;150000
+2008;" SP";"MÉDIA";"BK AQUISIÇÃO E COMERCIALIZAÇÃO - DEMAIS";"Automáticas (Indiretas)";"1411";146880;146880
+2008;" SP";"MÉDIA";"BNDES GIRO";"Automáticas (Indiretas)";"1411";350000;350000
+2008;" SP";"MÉDIA";"BNDES REVITALIZA";"Automáticas (Indiretas)";"1411";2300000;2300000
+2008;" SP";"PEQUENA";"BNDES REVITALIZA";"Automáticas (Indiretas)";"1411";249000;249000
+2007;" GO";"MÉDIA";"PROCAPCRED";"Automáticas (Indiretas)";"1411";5000;5000
+2007;" RS";"MICRO";"PROCAPCRED";"Automáticas (Indiretas)";"1411";3000;3000
+2007;" SC";"MICRO";"PROCAPCRED";"Automáticas (Indiretas)";"1411";15000;15000

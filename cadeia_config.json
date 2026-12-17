@@ -1,0 +1,118 @@
+{
+  "_leia_me": "Tudo que é específico do setor na aba Cadeia Produtiva. Para replicar para outro CNAE, troque os valores abaixo seguindo COMO_REPLICAR_CADEIA.md, rode extrair_cadeia.py e build_data.py. Códigos de 5 dígitos são produtos da TRU do IBGE; de 4 dígitos, atividades.",
+  "produto": "13002",
+  "atividade": "1300",
+  "nome": "Tecidos",
+  "nome_produto": "tecidos",
+  "descricao_produto": "Tecidos (planos, de malha e especiais)",
+  "titulo": "Para onde vão os tecidos",
+  "nota_insumos": "O IBGE não separa os insumos por produto, então o lado esquerdo usa a estrutura de custos da atividade 1300 (fabricação de produtos têxteis), proporcional à produção de tecidos.",
+  "nota_escopo": "Nas Contas Nacionais, o IBGE divide o setor em quatro produtos: fios e fibras beneficiadas (13001), tecidos (13002), artigos têxteis de uso doméstico e outros (13003) e artigos do vestuário e acessórios (14001). Esta aba parte dos tecidos, que ligam a fiação (fornecedora) à confecção e aos demais compradores. O vestuário vai quase todo (90%) direto para o consumo das famílias.",
+  "_principais_clientes": "Usados na frase do topo: '<pct>% foram para <rotulo>'. Escolha pelos dados (python extrair_cadeia.py --sugerir).",
+  "principais_clientes": {
+    "cods": [
+      "1400",
+      "1500",
+      "2992"
+    ],
+    "rotulo": "a confecção, os calçados e as autopeças"
+  },
+  "_empregos_rais": "Opcional. Setores do painel (chaves de sectors no data.json) cuja RAIS entra no link 'Empregos formais'. Fica vazio: a atividade 1700 do IBGE também produz celulose (outro produto), e o número misturaria escopos diferentes.",
+  "empregos_rais": [],
+  "_cenario_demanda": "Simulador de cenários, aba de demanda: o grupo de clientes cuja demanda o usuário ajusta (cods = atividades compradoras da TRU) e as perguntas mostradas.",
+  "cenario_demanda": {
+    "clientes": {
+      "cods": [
+        "1400",
+        "1500",
+        "2992",
+        "3180"
+      ],
+      "rotulo": "a confecção, os calçados, as autopeças e os móveis",
+      "pergunta": "Como fica a demanda da confecção, dos calçados, das autopeças e dos móveis (grandes compradores de tecidos) até 2030?"
+    },
+    "familias": {
+      "pergunta": "E o consumo das famílias (cama, mesa, banho e tecidos vendidos no varejo)?"
+    },
+    "nota_pesos": "para todos os tecidos (produto 13002 das Contas Nacionais, inclusive os tecidos consumidos dentro da própria indústria têxtil); servem como aproximação para o segmento"
+  },
+  "_elos": "Botões acima do diagrama, em ordem da cadeia. centro = código da atividade que o botão abre; \"produto\" abre o produto acima. rotulo é opcional.",
+  "elos": [
+    {
+      "itens": [
+        {
+          "label": "Algodão",
+          "centro": "0191"
+        }
+      ]
+    },
+    {
+      "itens": [
+        {
+          "label": "Fiação e tecelagem",
+          "centro": "1300"
+        },
+        {
+          "label": "Fibras sintéticas e químicos",
+          "centro": "2091"
+        }
+      ]
+    },
+    {
+      "itens": [
+        {
+          "label": "Tecidos",
+          "centro": "produto"
+        }
+      ]
+    },
+    {
+      "rotulo": "clientes diretos",
+      "itens": [
+        {
+          "label": "Confecção",
+          "centro": "1400"
+        },
+        {
+          "label": "Calçados e couro",
+          "centro": "1500"
+        },
+        {
+          "label": "Autopeças",
+          "centro": "2992"
+        },
+        {
+          "label": "Móveis",
+          "centro": "3180"
+        }
+      ]
+    }
+  ],
+  "_grupos_cor": "Compradores com cor própria no diagrama (os demais ficam cinza). cor = um dos tokens --series-1 a --series-8 de css/style.css.",
+  "grupos_cor": [
+    {
+      "cods": [
+        "1400"
+      ],
+      "cor": "series-1"
+    },
+    {
+      "cods": [
+        "1500"
+      ],
+      "cor": "series-3"
+    },
+    {
+      "cods": [
+        "2992"
+      ],
+      "cor": "series-7"
+    },
+    {
+      "cods": [
+        "3180"
+      ],
+      "cor": "series-8"
+    }
+  ]
+}

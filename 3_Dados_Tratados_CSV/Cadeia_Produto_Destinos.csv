@@ -1,0 +1,289 @@
+﻿Ano;Tipo;Codigo;Nome;Valor;Pct_Importado_2015
+2010;atividade;0191;Agricultura;200,0;0,21224489795918366
+2010;atividade;0580;Carvão e minerais não metálicos;101,0;0,22340425531914893
+2010;atividade;0792;Minerais metálicos não ferrosos;1,0;0,0
+2010;atividade;1092;Açúcar;41,0;0,21212121212121213
+2010;atividade;1093;Outros alimentos;61,0;0,22
+2010;atividade;1300;Têxteis;2036,0;0,2177094767654592
+2010;atividade;1400;Vestuário;11603,0;0,21861976996166027
+2010;atividade;1500;Calçados e couro;1934,0;0,21908127208480566
+2010;atividade;2092;Tintas e químicos diversos;9,0;0,18181818181818182
+2010;atividade;2100;Farmacêuticos;14,0;0,2222222222222222
+2010;atividade;2200;Borracha e plástico;12,0;0,26666666666666666
+2010;atividade;2300;Minerais não metálicos;4,0;0,2
+2010;atividade;2500;Produtos de metal;26,0;0,20588235294117646
+2010;atividade;2700;Máquinas e equipamentos elétricos;2,0;0,3333333333333333
+2010;atividade;2992;Peças para veículos;1711,0;0,2201210287443268
+2010;atividade;3000;Outros equipamentos de transporte;45,0;0,18518518518518517
+2010;atividade;3180;Móveis e indústrias diversas;973,0;0,22012578616352202
+2010;atividade;4680;Comércio atacadista e varejista;4,0;0,25
+2010;atividade;5980;TV, rádio e cinema;4,0;0,16666666666666666
+2010;atividade;8400;Administração pública;5,0;0,3333333333333333
+2010;atividade;9480;Associações e serviços pessoais;28,0;0,23529411764705882
+2010;demanda_final;exportacao;Exportação;512,0;0,0
+2010;demanda_final;familias;Consumo das famílias;1320,0;0,009365244536940686
+2010;demanda_final;estoque;Variação de estoque;708,0;
+2011;atividade;0191;Agricultura;239,0;0,21224489795918366
+2011;atividade;0580;Carvão e minerais não metálicos;142,0;0,22340425531914893
+2011;atividade;0792;Minerais metálicos não ferrosos;1,0;0,0
+2011;atividade;1092;Açúcar;49,0;0,21212121212121213
+2011;atividade;1093;Outros alimentos;84,0;0,22
+2011;atividade;1300;Têxteis;3515,0;0,2177094767654592
+2011;atividade;1400;Vestuário;13605,0;0,21861976996166027
+2011;atividade;1500;Calçados e couro;2946,0;0,21908127208480566
+2011;atividade;2092;Tintas e químicos diversos;11,0;0,18181818181818182
+2011;atividade;2100;Farmacêuticos;17,0;0,2222222222222222
+2011;atividade;2200;Borracha e plástico;15,0;0,26666666666666666
+2011;atividade;2300;Minerais não metálicos;5,0;0,2
+2011;atividade;2500;Produtos de metal;36,0;0,20588235294117646
+2011;atividade;2700;Máquinas e equipamentos elétricos;3,0;0,3333333333333333
+2011;atividade;2992;Peças para veículos;2136,0;0,2201210287443268
+2011;atividade;3000;Outros equipamentos de transporte;57,0;0,18518518518518517
+2011;atividade;3180;Móveis e indústrias diversas;1215,0;0,22012578616352202
+2011;atividade;4680;Comércio atacadista e varejista;5,0;0,25
+2011;atividade;5980;TV, rádio e cinema;5,0;0,16666666666666666
+2011;atividade;8400;Administração pública;6,0;0,3333333333333333
+2011;atividade;9480;Associações e serviços pessoais;38,0;0,23529411764705882
+2011;demanda_final;exportacao;Exportação;557,0;0,0
+2011;demanda_final;familias;Consumo das famílias;1482,0;0,009365244536940686
+2011;demanda_final;estoque;Variação de estoque;-139,0;
+2012;atividade;0191;Agricultura;246,0;0,21224489795918366
+2012;atividade;0580;Carvão e minerais não metálicos;129,0;0,22340425531914893
+2012;atividade;0792;Minerais metálicos não ferrosos;1,0;0,0
+2012;atividade;1092;Açúcar;50,0;0,21212121212121213
+2012;atividade;1093;Outros alimentos;100,0;0,22
+2012;atividade;1300;Têxteis;3314,0;0,2177094767654592
+2012;atividade;1400;Vestuário;15434,0;0,21861976996166027
+2012;atividade;1500;Calçados e couro;2999,0;0,21908127208480566
+2012;atividade;2092;Tintas e químicos diversos;10,0;0,18181818181818182
+2012;atividade;2100;Farmacêuticos;16,0;0,2222222222222222
+2012;atividade;2200;Borracha e plástico;16,0;0,26666666666666666
+2012;atividade;2300;Minerais não metálicos;5,0;0,2
+2012;atividade;2500;Produtos de metal;40,0;0,20588235294117646
+2012;atividade;2700;Máquinas e equipamentos elétricos;3,0;0,3333333333333333
+2012;atividade;2992;Peças para veículos;1985,0;0,2201210287443268
+2012;atividade;3000;Outros equipamentos de transporte;56,0;0,18518518518518517
+2012;atividade;3180;Móveis e indústrias diversas;1343,0;0,22012578616352202
+2012;atividade;4680;Comércio atacadista e varejista;5,0;0,25
+2012;atividade;5980;TV, rádio e cinema;5,0;0,16666666666666666
+2012;atividade;8400;Administração pública;18,0;0,3333333333333333
+2012;atividade;9480;Associações e serviços pessoais;44,0;0,23529411764705882
+2012;demanda_final;exportacao;Exportação;586,0;0,0
+2012;demanda_final;familias;Consumo das famílias;1636,0;0,009365244536940686
+2012;demanda_final;estoque;Variação de estoque;-320,0;
+2013;atividade;0191;Agricultura;274,0;0,21224489795918366
+2013;atividade;0580;Carvão e minerais não metálicos;128,0;0,22340425531914893
+2013;atividade;0792;Minerais metálicos não ferrosos;1,0;0,0
+2013;atividade;1092;Açúcar;49,0;0,21212121212121213
+2013;atividade;1093;Outros alimentos;99,0;0,22
+2013;atividade;1300;Têxteis;3522,0;0,2177094767654592
+2013;atividade;1400;Vestuário;15933,0;0,21861976996166027
+2013;atividade;1500;Calçados e couro;3171,0;0,21908127208480566
+2013;atividade;2092;Tintas e químicos diversos;11,0;0,18181818181818182
+2013;atividade;2100;Farmacêuticos;17,0;0,2222222222222222
+2013;atividade;2200;Borracha e plástico;18,0;0,26666666666666666
+2013;atividade;2300;Minerais não metálicos;5,0;0,2
+2013;atividade;2500;Produtos de metal;41,0;0,20588235294117646
+2013;atividade;2700;Máquinas e equipamentos elétricos;3,0;0,3333333333333333
+2013;atividade;2992;Peças para veículos;2108,0;0,2201210287443268
+2013;atividade;3000;Outros equipamentos de transporte;52,0;0,18518518518518517
+2013;atividade;3180;Móveis e indústrias diversas;1383,0;0,22012578616352202
+2013;atividade;4680;Comércio atacadista e varejista;5,0;0,25
+2013;atividade;5980;TV, rádio e cinema;5,0;0,16666666666666666
+2013;atividade;8400;Administração pública;4,0;0,3333333333333333
+2013;atividade;9480;Associações e serviços pessoais;43,0;0,23529411764705882
+2013;demanda_final;exportacao;Exportação;607,0;0,0
+2013;demanda_final;familias;Consumo das famílias;1628,0;0,009365244536940686
+2013;demanda_final;estoque;Variação de estoque;-360,0;
+2014;atividade;0191;Agricultura;289,0;0,21224489795918366
+2014;atividade;0580;Carvão e minerais não metálicos;126,0;0,22340425531914893
+2014;atividade;0792;Minerais metálicos não ferrosos;1,0;0,0
+2014;atividade;1092;Açúcar;48,0;0,21212121212121213
+2014;atividade;1093;Outros alimentos;110,0;0,22
+2014;atividade;1300;Têxteis;3858,0;0,2177094767654592
+2014;atividade;1400;Vestuário;16973,0;0,21861976996166027
+2014;atividade;1500;Calçados e couro;3498,0;0,21908127208480566
+2014;atividade;2092;Tintas e químicos diversos;11,0;0,18181818181818182
+2014;atividade;2100;Farmacêuticos;20,0;0,2222222222222222
+2014;atividade;2200;Borracha e plástico;19,0;0,26666666666666666
+2014;atividade;2300;Minerais não metálicos;6,0;0,2
+2014;atividade;2500;Produtos de metal;44,0;0,20588235294117646
+2014;atividade;2700;Máquinas e equipamentos elétricos;3,0;0,3333333333333333
+2014;atividade;2992;Peças para veículos;1924,0;0,2201210287443268
+2014;atividade;3000;Outros equipamentos de transporte;60,0;0,18518518518518517
+2014;atividade;3180;Móveis e indústrias diversas;1490,0;0,22012578616352202
+2014;atividade;4680;Comércio atacadista e varejista;5,0;0,25
+2014;atividade;5980;TV, rádio e cinema;6,0;0,16666666666666666
+2014;atividade;8400;Administração pública;1,0;0,3333333333333333
+2014;atividade;9480;Associações e serviços pessoais;52,0;0,23529411764705882
+2014;demanda_final;exportacao;Exportação;643,0;0,0
+2014;demanda_final;familias;Consumo das famílias;1866,0;0,009365244536940686
+2014;demanda_final;estoque;Variação de estoque;153,0;
+2015;atividade;0191;Agricultura;331,0;0,21224489795918366
+2015;atividade;0580;Carvão e minerais não metálicos;126,0;0,22340425531914893
+2015;atividade;0792;Minerais metálicos não ferrosos;1,0;0,0
+2015;atividade;1092;Açúcar;42,0;0,21212121212121213
+2015;atividade;1093;Outros alimentos;134,0;0,22
+2015;atividade;1300;Têxteis;3715,0;0,2177094767654592
+2015;atividade;1400;Vestuário;16864,0;0,21861976996166027
+2015;atividade;1500;Calçados e couro;3425,0;0,21908127208480566
+2015;atividade;2092;Tintas e químicos diversos;12,0;0,18181818181818182
+2015;atividade;2100;Farmacêuticos;22,0;0,2222222222222222
+2015;atividade;2200;Borracha e plástico;19,0;0,26666666666666666
+2015;atividade;2300;Minerais não metálicos;6,0;0,2
+2015;atividade;2500;Produtos de metal;45,0;0,20588235294117646
+2015;atividade;2700;Máquinas e equipamentos elétricos;3,0;0,3333333333333333
+2015;atividade;2992;Peças para veículos;1770,0;0,2201210287443268
+2015;atividade;3000;Outros equipamentos de transporte;69,0;0,18518518518518517
+2015;atividade;3180;Móveis e indústrias diversas;1501,0;0,22012578616352202
+2015;atividade;4680;Comércio atacadista e varejista;5,0;0,25
+2015;atividade;5980;TV, rádio e cinema;7,0;0,16666666666666666
+2015;atividade;8400;Administração pública;3,0;0,3333333333333333
+2015;atividade;9480;Associações e serviços pessoais;52,0;0,23529411764705882
+2015;demanda_final;exportacao;Exportação;968,0;0,0
+2015;demanda_final;familias;Consumo das famílias;1373,0;0,009365244536940686
+2015;demanda_final;estoque;Variação de estoque;-1380,0;
+2016;atividade;0191;Agricultura;379,0;0,21224489795918366
+2016;atividade;0580;Carvão e minerais não metálicos;113,0;0,22340425531914893
+2016;atividade;0792;Minerais metálicos não ferrosos;1,0;0,0
+2016;atividade;1092;Açúcar;51,0;0,21212121212121213
+2016;atividade;1093;Outros alimentos;127,0;0,22
+2016;atividade;1300;Têxteis;3468,0;0,2177094767654592
+2016;atividade;1400;Vestuário;16348,0;0,21861976996166027
+2016;atividade;1500;Calçados e couro;3235,0;0,21908127208480566
+2016;atividade;2092;Tintas e químicos diversos;13,0;0,18181818181818182
+2016;atividade;2100;Farmacêuticos;22,0;0,2222222222222222
+2016;atividade;2200;Borracha e plástico;17,0;0,26666666666666666
+2016;atividade;2300;Minerais não metálicos;6,0;0,2
+2016;atividade;2500;Produtos de metal;43,0;0,20588235294117646
+2016;atividade;2700;Máquinas e equipamentos elétricos;3,0;0,3333333333333333
+2016;atividade;2992;Peças para veículos;1811,0;0,2201210287443268
+2016;atividade;3000;Outros equipamentos de transporte;68,0;0,18518518518518517
+2016;atividade;3180;Móveis e indústrias diversas;1393,0;0,22012578616352202
+2016;atividade;4680;Comércio atacadista e varejista;5,0;0,25
+2016;atividade;5980;TV, rádio e cinema;7,0;0,16666666666666666
+2016;atividade;8400;Administração pública;2,0;0,3333333333333333
+2016;atividade;9480;Associações e serviços pessoais;50,0;0,23529411764705882
+2016;demanda_final;exportacao;Exportação;945,0;0,0
+2016;demanda_final;familias;Consumo das famílias;1380,0;0,009365244536940686
+2016;demanda_final;estoque;Variação de estoque;-1404,0;
+2017;atividade;0191;Agricultura;412,0;0,21224489795918366
+2017;atividade;0580;Carvão e minerais não metálicos;118,0;0,22340425531914893
+2017;atividade;0792;Minerais metálicos não ferrosos;1,0;0,0
+2017;atividade;1092;Açúcar;54,0;0,21212121212121213
+2017;atividade;1093;Outros alimentos;140,0;0,22
+2017;atividade;1300;Têxteis;3577,0;0,2177094767654592
+2017;atividade;1400;Vestuário;16718,0;0,21861976996166027
+2017;atividade;1500;Calçados e couro;3467,0;0,21908127208480566
+2017;atividade;2092;Tintas e químicos diversos;12,0;0,18181818181818182
+2017;atividade;2100;Farmacêuticos;21,0;0,2222222222222222
+2017;atividade;2200;Borracha e plástico;19,0;0,26666666666666666
+2017;atividade;2300;Minerais não metálicos;6,0;0,2
+2017;atividade;2500;Produtos de metal;47,0;0,20588235294117646
+2017;atividade;2700;Máquinas e equipamentos elétricos;3,0;0,3333333333333333
+2017;atividade;2992;Peças para veículos;2200,0;0,2201210287443268
+2017;atividade;3000;Outros equipamentos de transporte;63,0;0,18518518518518517
+2017;atividade;3180;Móveis e indústrias diversas;1550,0;0,22012578616352202
+2017;atividade;4680;Comércio atacadista e varejista;5,0;0,25
+2017;atividade;5980;TV, rádio e cinema;7,0;0,16666666666666666
+2017;atividade;8400;Administração pública;5,0;0,3333333333333333
+2017;atividade;9480;Associações e serviços pessoais;56,0;0,23529411764705882
+2017;demanda_final;exportacao;Exportação;793,0;0,0
+2017;demanda_final;familias;Consumo das famílias;1481,0;0,009365244536940686
+2017;demanda_final;estoque;Variação de estoque;149,0;
+2018;atividade;0191;Agricultura;478,0;0,21224489795918366
+2018;atividade;0580;Carvão e minerais não metálicos;132,0;0,22340425531914893
+2018;atividade;0792;Minerais metálicos não ferrosos;1,0;0,0
+2018;atividade;1092;Açúcar;43,0;0,21212121212121213
+2018;atividade;1093;Outros alimentos;157,0;0,22
+2018;atividade;1300;Têxteis;3871,0;0,2177094767654592
+2018;atividade;1400;Vestuário;17408,0;0,21861976996166027
+2018;atividade;1500;Calçados e couro;3473,0;0,21908127208480566
+2018;atividade;2092;Tintas e químicos diversos;14,0;0,18181818181818182
+2018;atividade;2100;Farmacêuticos;26,0;0,2222222222222222
+2018;atividade;2200;Borracha e plástico;22,0;0,26666666666666666
+2018;atividade;2300;Minerais não metálicos;6,0;0,2
+2018;atividade;2500;Produtos de metal;51,0;0,20588235294117646
+2018;atividade;2700;Máquinas e equipamentos elétricos;3,0;0,3333333333333333
+2018;atividade;2992;Peças para veículos;2449,0;0,2201210287443268
+2018;atividade;3000;Outros equipamentos de transporte;68,0;0,18518518518518517
+2018;atividade;3180;Móveis e indústrias diversas;1557,0;0,22012578616352202
+2018;atividade;4680;Comércio atacadista e varejista;5,0;0,25
+2018;atividade;5980;TV, rádio e cinema;7,0;0,16666666666666666
+2018;atividade;8400;Administração pública;5,0;0,3333333333333333
+2018;atividade;9480;Associações e serviços pessoais;65,0;0,23529411764705882
+2018;demanda_final;exportacao;Exportação;867,0;0,0
+2018;demanda_final;familias;Consumo das famílias;1600,0;0,009365244536940686
+2018;demanda_final;estoque;Variação de estoque;398,0;
+2019;atividade;0191;Agricultura;479,0;0,21224489795918366
+2019;atividade;0580;Carvão e minerais não metálicos;133,0;0,22340425531914893
+2019;atividade;0792;Minerais metálicos não ferrosos;1,0;0,0
+2019;atividade;1092;Açúcar;51,0;0,21212121212121213
+2019;atividade;1093;Outros alimentos;158,0;0,22
+2019;atividade;1300;Têxteis;4014,0;0,2177094767654592
+2019;atividade;1400;Vestuário;18891,0;0,21861976996166027
+2019;atividade;1500;Calçados e couro;3126,0;0,21908127208480566
+2019;atividade;2092;Tintas e químicos diversos;14,0;0,18181818181818182
+2019;atividade;2100;Farmacêuticos;25,0;0,2222222222222222
+2019;atividade;2200;Borracha e plástico;20,0;0,26666666666666666
+2019;atividade;2300;Minerais não metálicos;7,0;0,2
+2019;atividade;2500;Produtos de metal;53,0;0,20588235294117646
+2019;atividade;2700;Máquinas e equipamentos elétricos;3,0;0,3333333333333333
+2019;atividade;2992;Peças para veículos;2485,0;0,2201210287443268
+2019;atividade;3000;Outros equipamentos de transporte;48,0;0,18518518518518517
+2019;atividade;3180;Móveis e indústrias diversas;1606,0;0,22012578616352202
+2019;atividade;4680;Comércio atacadista e varejista;5,0;0,25
+2019;atividade;5980;TV, rádio e cinema;7,0;0,16666666666666666
+2019;atividade;8400;Administração pública;2,0;0,3333333333333333
+2019;atividade;9480;Associações e serviços pessoais;65,0;0,23529411764705882
+2019;demanda_final;exportacao;Exportação;908,0;0,0
+2019;demanda_final;familias;Consumo das famílias;1620,0;0,009365244536940686
+2019;demanda_final;estoque;Variação de estoque;77,0;
+2020;atividade;0191;Agricultura;598,0;0,21224489795918366
+2020;atividade;0580;Carvão e minerais não metálicos;146,0;0,22340425531914893
+2020;atividade;0792;Minerais metálicos não ferrosos;1,0;0,0
+2020;atividade;1092;Açúcar;71,0;0,21212121212121213
+2020;atividade;1093;Outros alimentos;181,0;0,22
+2020;atividade;1300;Têxteis;3726,0;0,2177094767654592
+2020;atividade;1400;Vestuário;17951,0;0,21861976996166027
+2020;atividade;1500;Calçados e couro;2682,0;0,21908127208480566
+2020;atividade;2092;Tintas e químicos diversos;15,0;0,18181818181818182
+2020;atividade;2100;Farmacêuticos;29,0;0,2222222222222222
+2020;atividade;2200;Borracha e plástico;22,0;0,26666666666666666
+2020;atividade;2300;Minerais não metálicos;7,0;0,2
+2020;atividade;2500;Produtos de metal;58,0;0,20588235294117646
+2020;atividade;2700;Máquinas e equipamentos elétricos;4,0;0,3333333333333333
+2020;atividade;2992;Peças para veículos;2232,0;0,2201210287443268
+2020;atividade;3000;Outros equipamentos de transporte;56,0;0,18518518518518517
+2020;atividade;3180;Móveis e indústrias diversas;1721,0;0,22012578616352202
+2020;atividade;4680;Comércio atacadista e varejista;6,0;0,25
+2020;atividade;5980;TV, rádio e cinema;6,0;0,16666666666666666
+2020;atividade;8400;Administração pública;4,0;0,3333333333333333
+2020;atividade;9480;Associações e serviços pessoais;65,0;0,23529411764705882
+2020;demanda_final;exportacao;Exportação;877,0;0,0
+2020;demanda_final;familias;Consumo das famílias;1630,0;0,009365244536940686
+2020;demanda_final;estoque;Variação de estoque;316,0;
+2021;atividade;0191;Agricultura;689,0;0,21224489795918366
+2021;atividade;0580;Carvão e minerais não metálicos;223,0;0,22340425531914893
+2021;atividade;0792;Minerais metálicos não ferrosos;1,0;0,0
+2021;atividade;1092;Açúcar;125,0;0,21212121212121213
+2021;atividade;1093;Outros alimentos;218,0;0,22
+2021;atividade;1300;Têxteis;5316,0;0,2177094767654592
+2021;atividade;1400;Vestuário;24274,0;0,21861976996166027
+2021;atividade;1500;Calçados e couro;4300,0;0,21908127208480566
+2021;atividade;2092;Tintas e químicos diversos;19,0;0,18181818181818182
+2021;atividade;2100;Farmacêuticos;35,0;0,2222222222222222
+2021;atividade;2200;Borracha e plástico;34,0;0,26666666666666666
+2021;atividade;2300;Minerais não metálicos;10,0;0,2
+2021;atividade;2500;Produtos de metal;74,0;0,20588235294117646
+2021;atividade;2700;Máquinas e equipamentos elétricos;5,0;0,3333333333333333
+2021;atividade;2992;Peças para veículos;3108,0;0,2201210287443268
+2021;atividade;3000;Outros equipamentos de transporte;71,0;0,18518518518518517
+2021;atividade;3180;Móveis e indústrias diversas;2398,0;0,22012578616352202
+2021;atividade;4680;Comércio atacadista e varejista;7,0;0,25
+2021;atividade;5980;TV, rádio e cinema;9,0;0,16666666666666666
+2021;atividade;8400;Administração pública;4,0;0,3333333333333333
+2021;atividade;9480;Associações e serviços pessoais;80,0;0,23529411764705882
+2021;demanda_final;exportacao;Exportação;1638,0;0,0
+2021;demanda_final;familias;Consumo das famílias;2240,0;0,009365244536940686
+2021;demanda_final;estoque;Variação de estoque;4536,0;
