@@ -5,11 +5,6 @@ têxtil e de confecção no Brasil. Feito a partir do painel de celulose, papel 
 gráfico (`pedroazevedofiesp/dashboard-copagrem`), com os recursos do painel de
 borracha (`pedroazevedofiesp/dashboard-borracha`).
 
-> **Versão preliminar.** Os dados de emprego (RAIS e CAGED) ainda estão em coleta:
-> o CI gera o painel com `PAINEL_PREVIA=1` e as seções de emprego aparecem como
-> "em coleta". Quando os CSVs de emprego estiverem em `3_Dados_Tratados_CSV/`,
-> apague a variável `PAINEL_PREVIA` de `.github/workflows/build.yml`.
-
 O seletor de segmento tem 23 recortes:
 
 | Recorte | Código no painel | O que soma |

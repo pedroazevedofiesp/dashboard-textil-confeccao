@@ -1,0 +1,516 @@
+"Ano";"UF";"Estabelecimentos";"Vinculos"
+2006;"11 - Rondônia";5;32
+2006;"12 - Acre";1;3
+2006;"15 - Pará";4;9
+2006;"17 - Tocantins";3;23
+2006;"21 - Maranhão";1;4
+2006;"22 - Piauí";2;16
+2006;"23 - Ceará";7;48
+2006;"24 - Rio Grande do Norte";1;6
+2006;"25 - Paraíba";5;14
+2006;"26 - Pernambuco";13;148
+2006;"27 - Alagoas";1;2
+2006;"28 - Sergipe";2;7
+2006;"29 - Bahia";5;35
+2006;"31 - Minas Gerais";49;574
+2006;"32 - Espírito Santo";5;53
+2006;"33 - Rio de Janeiro";11;355
+2006;"35 - São Paulo";123;3814
+2006;"41 - Paraná";38;249
+2006;"42 - Santa Catarina";40;261
+2006;"43 - Rio Grande do Sul";15;46
+2006;"50 - Mato Grosso do Sul";7;175
+2006;"51 - Mato Grosso";9;24
+2006;"52 - Goiás";9;24
+2006;"53 - Distrito Federal";3;4
+2006;"Total";359;5926
+2007;"11 - Rondônia";6;32
+2007;"12 - Acre";1;3
+2007;"15 - Pará";3;10
+2007;"17 - Tocantins";2;17
+2007;"21 - Maranhão";2;6
+2007;"22 - Piauí";2;13
+2007;"23 - Ceará";6;33
+2007;"24 - Rio Grande do Norte";1;1
+2007;"25 - Paraíba";3;3
+2007;"26 - Pernambuco";6;59
+2007;"27 - Alagoas";2;5
+2007;"28 - Sergipe";2;8
+2007;"29 - Bahia";13;433
+2007;"31 - Minas Gerais";53;588
+2007;"32 - Espírito Santo";6;63
+2007;"33 - Rio de Janeiro";11;364
+2007;"35 - São Paulo";126;3161
+2007;"41 - Paraná";38;277
+2007;"42 - Santa Catarina";42;294
+2007;"43 - Rio Grande do Sul";16;46
+2007;"50 - Mato Grosso do Sul";6;231
+2007;"51 - Mato Grosso";12;43
+2007;"52 - Goiás";11;71
+2007;"53 - Distrito Federal";3;5
+2007;"Total";373;5766
+2008;"11 - Rondônia";5;30
+2008;"12 - Acre";1;3
+2008;"15 - Pará";4;12
+2008;"17 - Tocantins";3;23
+2008;"21 - Maranhão";2;5
+2008;"22 - Piauí";3;24
+2008;"23 - Ceará";9;57
+2008;"24 - Rio Grande do Norte";1;1
+2008;"25 - Paraíba";1;1
+2008;"26 - Pernambuco";7;66
+2008;"27 - Alagoas";2;2
+2008;"28 - Sergipe";3;8
+2008;"29 - Bahia";14;417
+2008;"31 - Minas Gerais";52;695
+2008;"32 - Espírito Santo";4;26
+2008;"33 - Rio de Janeiro";13;403
+2008;"35 - São Paulo";120;4532
+2008;"41 - Paraná";47;364
+2008;"42 - Santa Catarina";46;357
+2008;"43 - Rio Grande do Sul";23;81
+2008;"50 - Mato Grosso do Sul";5;219
+2008;"51 - Mato Grosso";17;61
+2008;"52 - Goiás";8;52
+2008;"53 - Distrito Federal";1;4
+2008;"Total";391;7443
+2009;"11 - Rondônia";6;44
+2009;"15 - Pará";4;11
+2009;"17 - Tocantins";3;27
+2009;"21 - Maranhão";2;3
+2009;"22 - Piauí";1;13
+2009;"23 - Ceará";8;62
+2009;"24 - Rio Grande do Norte";1;1
+2009;"25 - Paraíba";2;1
+2009;"26 - Pernambuco";7;40
+2009;"27 - Alagoas";1;1
+2009;"28 - Sergipe";5;21
+2009;"29 - Bahia";10;321
+2009;"31 - Minas Gerais";58;705
+2009;"32 - Espírito Santo";4;27
+2009;"33 - Rio de Janeiro";16;374
+2009;"35 - São Paulo";125;3543
+2009;"41 - Paraná";49;461
+2009;"42 - Santa Catarina";50;389
+2009;"43 - Rio Grande do Sul";19;98
+2009;"50 - Mato Grosso do Sul";6;234
+2009;"51 - Mato Grosso";21;92
+2009;"52 - Goiás";12;66
+2009;"53 - Distrito Federal";2;5
+2009;"Total";412;6539
+2010;"11 - Rondônia";8;33
+2010;"15 - Pará";4;9
+2010;"17 - Tocantins";3;29
+2010;"21 - Maranhão";2;13
+2010;"22 - Piauí";1;11
+2010;"23 - Ceará";9;44
+2010;"24 - Rio Grande do Norte";1;1
+2010;"25 - Paraíba";1;1
+2010;"26 - Pernambuco";9;46
+2010;"27 - Alagoas";2;15
+2010;"28 - Sergipe";3;23
+2010;"29 - Bahia";14;301
+2010;"31 - Minas Gerais";62;272
+2010;"32 - Espírito Santo";4;26
+2010;"33 - Rio de Janeiro";12;346
+2010;"35 - São Paulo";134;3571
+2010;"41 - Paraná";52;436
+2010;"42 - Santa Catarina";49;375
+2010;"43 - Rio Grande do Sul";24;117
+2010;"50 - Mato Grosso do Sul";6;336
+2010;"51 - Mato Grosso";19;101
+2010;"52 - Goiás";17;53
+2010;"53 - Distrito Federal";5;10
+2010;"Total";441;6169
+2011;"11 - Rondônia";6;35
+2011;"15 - Pará";4;2
+2011;"16 - Amapá";2;3
+2011;"17 - Tocantins";3;26
+2011;"21 - Maranhão";3;10
+2011;"22 - Piauí";1;8
+2011;"23 - Ceará";8;34
+2011;"24 - Rio Grande do Norte";1;1
+2011;"25 - Paraíba";5;82
+2011;"26 - Pernambuco";7;32
+2011;"27 - Alagoas";5;23
+2011;"28 - Sergipe";3;19
+2011;"29 - Bahia";13;279
+2011;"31 - Minas Gerais";75;460
+2011;"32 - Espírito Santo";5;37
+2011;"33 - Rio de Janeiro";14;338
+2011;"35 - São Paulo";160;3541
+2011;"41 - Paraná";69;681
+2011;"42 - Santa Catarina";56;353
+2011;"43 - Rio Grande do Sul";26;142
+2011;"50 - Mato Grosso do Sul";10;342
+2011;"51 - Mato Grosso";23;106
+2011;"52 - Goiás";22;89
+2011;"53 - Distrito Federal";4;8
+2011;"Total";525;6651
+2012;"11 - Rondônia";9;30
+2012;"14 - Roraima";3;3
+2012;"15 - Pará";3;6
+2012;"16 - Amapá";2;2
+2012;"17 - Tocantins";3;24
+2012;"21 - Maranhão";2;15
+2012;"22 - Piauí";1;10
+2012;"23 - Ceará";11;65
+2012;"24 - Rio Grande do Norte";1;1
+2012;"25 - Paraíba";5;76
+2012;"26 - Pernambuco";9;27
+2012;"27 - Alagoas";6;31
+2012;"28 - Sergipe";4;10
+2012;"29 - Bahia";17;280
+2012;"31 - Minas Gerais";83;416
+2012;"32 - Espírito Santo";5;32
+2012;"33 - Rio de Janeiro";13;283
+2012;"35 - São Paulo";187;3996
+2012;"41 - Paraná";69;658
+2012;"42 - Santa Catarina";65;497
+2012;"43 - Rio Grande do Sul";28;166
+2012;"50 - Mato Grosso do Sul";18;361
+2012;"51 - Mato Grosso";26;127
+2012;"52 - Goiás";30;119
+2012;"53 - Distrito Federal";8;15
+2012;"Total";608;7250
+2013;"11 - Rondônia";8;29
+2013;"14 - Roraima";1;1
+2013;"15 - Pará";5;10
+2013;"16 - Amapá";1;1
+2013;"17 - Tocantins";4;22
+2013;"21 - Maranhão";5;19
+2013;"22 - Piauí";1;11
+2013;"23 - Ceará";11;40
+2013;"24 - Rio Grande do Norte";1;1
+2013;"25 - Paraíba";4;64
+2013;"26 - Pernambuco";12;36
+2013;"27 - Alagoas";7;27
+2013;"28 - Sergipe";5;23
+2013;"29 - Bahia";15;270
+2013;"31 - Minas Gerais";92;396
+2013;"32 - Espírito Santo";6;36
+2013;"33 - Rio de Janeiro";13;264
+2013;"35 - São Paulo";195;4019
+2013;"41 - Paraná";78;392
+2013;"42 - Santa Catarina";61;479
+2013;"43 - Rio Grande do Sul";30;163
+2013;"50 - Mato Grosso do Sul";15;359
+2013;"51 - Mato Grosso";23;144
+2013;"52 - Goiás";37;293
+2013;"53 - Distrito Federal";12;28
+2013;"Total";642;7127
+2014;"11 - Rondônia";11;29
+2014;"14 - Roraima";2;0
+2014;"15 - Pará";7;9
+2014;"16 - Amapá";2;2
+2014;"17 - Tocantins";2;15
+2014;"21 - Maranhão";6;24
+2014;"22 - Piauí";1;11
+2014;"23 - Ceará";11;52
+2014;"24 - Rio Grande do Norte";4;7
+2014;"25 - Paraíba";4;65
+2014;"26 - Pernambuco";10;39
+2014;"27 - Alagoas";5;25
+2014;"28 - Sergipe";4;8
+2014;"29 - Bahia";18;291
+2014;"31 - Minas Gerais";89;442
+2014;"32 - Espírito Santo";6;44
+2014;"33 - Rio de Janeiro";12;232
+2014;"35 - São Paulo";212;4017
+2014;"41 - Paraná";83;342
+2014;"42 - Santa Catarina";57;409
+2014;"43 - Rio Grande do Sul";29;154
+2014;"50 - Mato Grosso do Sul";22;321
+2014;"51 - Mato Grosso";31;131
+2014;"52 - Goiás";46;293
+2014;"53 - Distrito Federal";11;25
+2014;"Total";685;6987
+2015;"11 - Rondônia";7;10
+2015;"12 - Acre";1;1
+2015;"15 - Pará";6;16
+2015;"16 - Amapá";1;0
+2015;"17 - Tocantins";2;17
+2015;"21 - Maranhão";6;45
+2015;"22 - Piauí";1;13
+2015;"23 - Ceará";9;52
+2015;"24 - Rio Grande do Norte";2;1
+2015;"25 - Paraíba";4;29
+2015;"26 - Pernambuco";12;255
+2015;"27 - Alagoas";5;22
+2015;"28 - Sergipe";4;8
+2015;"29 - Bahia";14;51
+2015;"31 - Minas Gerais";83;544
+2015;"32 - Espírito Santo";7;33
+2015;"33 - Rio de Janeiro";10;197
+2015;"35 - São Paulo";195;3363
+2015;"41 - Paraná";75;289
+2015;"42 - Santa Catarina";53;351
+2015;"43 - Rio Grande do Sul";24;120
+2015;"50 - Mato Grosso do Sul";17;21
+2015;"51 - Mato Grosso";27;116
+2015;"52 - Goiás";49;287
+2015;"53 - Distrito Federal";9;21
+2015;"Total";623;5862
+2016;"11 - Rondônia";7;9
+2016;"14 - Roraima";1;1
+2016;"15 - Pará";6;14
+2016;"16 - Amapá";1;1
+2016;"17 - Tocantins";4;21
+2016;"21 - Maranhão";5;58
+2016;"22 - Piauí";1;8
+2016;"23 - Ceará";7;29
+2016;"24 - Rio Grande do Norte";2;3
+2016;"25 - Paraíba";4;9
+2016;"26 - Pernambuco";10;326
+2016;"27 - Alagoas";4;18
+2016;"28 - Sergipe";1;0
+2016;"29 - Bahia";19;283
+2016;"31 - Minas Gerais";81;525
+2016;"32 - Espírito Santo";6;29
+2016;"33 - Rio de Janeiro";9;157
+2016;"35 - São Paulo";184;3284
+2016;"41 - Paraná";76;287
+2016;"42 - Santa Catarina";49;338
+2016;"43 - Rio Grande do Sul";21;112
+2016;"50 - Mato Grosso do Sul";17;22
+2016;"51 - Mato Grosso";26;108
+2016;"52 - Goiás";43;267
+2016;"53 - Distrito Federal";7;26
+2016;"Total";591;5935
+2017;"11 - Rondônia";7;8
+2017;"13 - Amazonas";1;11
+2017;"14 - Roraima";3;5
+2017;"15 - Pará";5;12
+2017;"17 - Tocantins";3;18
+2017;"21 - Maranhão";4;71
+2017;"22 - Piauí";2;17
+2017;"23 - Ceará";7;18
+2017;"24 - Rio Grande do Norte";1;3
+2017;"25 - Paraíba";2;2
+2017;"26 - Pernambuco";13;362
+2017;"27 - Alagoas";4;16
+2017;"28 - Sergipe";1;2
+2017;"29 - Bahia";19;305
+2017;"31 - Minas Gerais";84;747
+2017;"32 - Espírito Santo";7;34
+2017;"33 - Rio de Janeiro";9;131
+2017;"35 - São Paulo";187;3401
+2017;"41 - Paraná";74;270
+2017;"42 - Santa Catarina";47;324
+2017;"43 - Rio Grande do Sul";22;115
+2017;"50 - Mato Grosso do Sul";20;28
+2017;"51 - Mato Grosso";28;122
+2017;"52 - Goiás";40;243
+2017;"53 - Distrito Federal";10;30
+2017;"Total";600;6295
+2018;"11 - Rondônia";9;22
+2018;"13 - Amazonas";1;49
+2018;"14 - Roraima";3;7
+2018;"15 - Pará";5;10
+2018;"17 - Tocantins";1;0
+2018;"21 - Maranhão";3;63
+2018;"22 - Piauí";2;10
+2018;"23 - Ceará";7;21
+2018;"24 - Rio Grande do Norte";3;15
+2018;"25 - Paraíba";1;1
+2018;"26 - Pernambuco";9;391
+2018;"27 - Alagoas";4;15
+2018;"28 - Sergipe";1;2
+2018;"29 - Bahia";15;265
+2018;"31 - Minas Gerais";76;728
+2018;"32 - Espírito Santo";7;28
+2018;"33 - Rio de Janeiro";8;125
+2018;"35 - São Paulo";187;3382
+2018;"41 - Paraná";74;299
+2018;"42 - Santa Catarina";47;306
+2018;"43 - Rio Grande do Sul";22;111
+2018;"50 - Mato Grosso do Sul";21;36
+2018;"51 - Mato Grosso";29;132
+2018;"52 - Goiás";38;248
+2018;"53 - Distrito Federal";11;41
+2018;"Total";584;6307
+2019;"11 - Rondônia";7;12
+2019;"13 - Amazonas";1;56
+2019;"14 - Roraima";4;9
+2019;"15 - Pará";6;11
+2019;"21 - Maranhão";3;77
+2019;"22 - Piauí";1;10
+2019;"23 - Ceará";5;19
+2019;"24 - Rio Grande do Norte";5;26
+2019;"25 - Paraíba";1;1
+2019;"26 - Pernambuco";7;392
+2019;"27 - Alagoas";3;12
+2019;"28 - Sergipe";1;3
+2019;"29 - Bahia";14;310
+2019;"31 - Minas Gerais";78;862
+2019;"32 - Espírito Santo";6;29
+2019;"33 - Rio de Janeiro";6;108
+2019;"35 - São Paulo";191;3698
+2019;"41 - Paraná";73;285
+2019;"42 - Santa Catarina";41;294
+2019;"43 - Rio Grande do Sul";21;129
+2019;"50 - Mato Grosso do Sul";23;39
+2019;"51 - Mato Grosso";29;134
+2019;"52 - Goiás";42;226
+2019;"53 - Distrito Federal";13;33
+2019;"Total";581;6775
+2020;"11 - Rondônia";7;15
+2020;"12 - Acre";1;1
+2020;"13 - Amazonas";2;64
+2020;"14 - Roraima";4;6
+2020;"15 - Pará";5;9
+2020;"16 - Amapá";1;2
+2020;"17 - Tocantins";1;1
+2020;"21 - Maranhão";5;108
+2020;"22 - Piauí";3;12
+2020;"23 - Ceará";5;23
+2020;"24 - Rio Grande do Norte";4;26
+2020;"25 - Paraíba";1;0
+2020;"26 - Pernambuco";10;435
+2020;"27 - Alagoas";3;9
+2020;"28 - Sergipe";1;3
+2020;"29 - Bahia";13;361
+2020;"31 - Minas Gerais";78;799
+2020;"32 - Espírito Santo";5;29
+2020;"33 - Rio de Janeiro";7;149
+2020;"35 - São Paulo";200;3739
+2020;"41 - Paraná";66;279
+2020;"42 - Santa Catarina";46;324
+2020;"43 - Rio Grande do Sul";20;114
+2020;"50 - Mato Grosso do Sul";19;31
+2020;"51 - Mato Grosso";28;113
+2020;"52 - Goiás";36;228
+2020;"53 - Distrito Federal";9;27
+2020;"Total";580;6907
+2021;"11 - Rondônia";9;17
+2021;"12 - Acre";2;4
+2021;"14 - Roraima";3;11
+2021;"15 - Pará";3;2
+2021;"16 - Amapá";1;4
+2021;"17 - Tocantins";2;3
+2021;"21 - Maranhão";8;103
+2021;"22 - Piauí";3;14
+2021;"23 - Ceará";9;28
+2021;"24 - Rio Grande do Norte";5;24
+2021;"25 - Paraíba";2;2
+2021;"26 - Pernambuco";8;407
+2021;"27 - Alagoas";3;12
+2021;"28 - Sergipe";1;3
+2021;"29 - Bahia";12;424
+2021;"31 - Minas Gerais";87;923
+2021;"32 - Espírito Santo";6;36
+2021;"33 - Rio de Janeiro";10;163
+2021;"35 - São Paulo";195;3738
+2021;"41 - Paraná";62;290
+2021;"42 - Santa Catarina";48;313
+2021;"43 - Rio Grande do Sul";25;134
+2021;"50 - Mato Grosso do Sul";20;34
+2021;"51 - Mato Grosso";24;92
+2021;"52 - Goiás";41;231
+2021;"53 - Distrito Federal";9;26
+2021;"Total";598;7038
+2022;"11 - Rondônia";11;17
+2022;"14 - Roraima";4;46
+2022;"15 - Pará";7;10
+2022;"16 - Amapá";2;2
+2022;"17 - Tocantins";4;2
+2022;"21 - Maranhão";11;130
+2022;"22 - Piauí";3;15
+2022;"23 - Ceará";8;27
+2022;"24 - Rio Grande do Norte";1;1
+2022;"25 - Paraíba";4;2
+2022;"26 - Pernambuco";8;437
+2022;"27 - Alagoas";2;11
+2022;"28 - Sergipe";1;3
+2022;"29 - Bahia";11;51
+2022;"31 - Minas Gerais";89;911
+2022;"32 - Espírito Santo";6;34
+2022;"33 - Rio de Janeiro";7;144
+2022;"35 - São Paulo";234;3843
+2022;"41 - Paraná";63;317
+2022;"42 - Santa Catarina";50;341
+2022;"43 - Rio Grande do Sul";22;118
+2022;"50 - Mato Grosso do Sul";20;35
+2022;"51 - Mato Grosso";34;103
+2022;"52 - Goiás";47;298
+2022;"53 - Distrito Federal";9;36
+2022;"Total";658;6934
+2023;"11 - Rondônia";11;21
+2023;"14 - Roraima";4;34
+2023;"15 - Pará";8;9
+2023;"16 - Amapá";2;1
+2023;"17 - Tocantins";3;4
+2023;"21 - Maranhão";12;142
+2023;"22 - Piauí";3;16
+2023;"23 - Ceará";9;35
+2023;"24 - Rio Grande do Norte";1;0
+2023;"25 - Paraíba";4;5
+2023;"26 - Pernambuco";9;496
+2023;"27 - Alagoas";4;18
+2023;"28 - Sergipe";1;2
+2023;"29 - Bahia";11;83
+2023;"31 - Minas Gerais";96;1141
+2023;"32 - Espírito Santo";6;21
+2023;"33 - Rio de Janeiro";8;155
+2023;"35 - São Paulo";235;3781
+2023;"41 - Paraná";59;279
+2023;"42 - Santa Catarina";51;325
+2023;"43 - Rio Grande do Sul";25;102
+2023;"50 - Mato Grosso do Sul";21;35
+2023;"51 - Mato Grosso";36;79
+2023;"52 - Goiás";46;339
+2023;"53 - Distrito Federal";9;33
+2023;"Total";674;7156
+2024;"11 - Rondônia";13;23
+2024;"12 - Acre";1;1
+2024;"14 - Roraima";4;21
+2024;"15 - Pará";7;4
+2024;"16 - Amapá";1;1
+2024;"17 - Tocantins";4;7
+2024;"21 - Maranhão";13;136
+2024;"22 - Piauí";3;16
+2024;"23 - Ceará";10;33
+2024;"25 - Paraíba";5;15
+2024;"26 - Pernambuco";9;541
+2024;"27 - Alagoas";4;26
+2024;"28 - Sergipe";1;1
+2024;"29 - Bahia";13;78
+2024;"31 - Minas Gerais";102;1252
+2024;"32 - Espírito Santo";4;23
+2024;"33 - Rio de Janeiro";9;162
+2024;"35 - São Paulo";242;3803
+2024;"41 - Paraná";66;291
+2024;"42 - Santa Catarina";53;350
+2024;"43 - Rio Grande do Sul";25;98
+2024;"50 - Mato Grosso do Sul";25;39
+2024;"51 - Mato Grosso";38;85
+2024;"52 - Goiás";45;333
+2024;"53 - Distrito Federal";10;30
+2024;"Total";707;7369
+2025;"11 - Rondônia";14;23
+2025;"12 - Acre";1;1
+2025;"14 - Roraima";5;22
+2025;"15 - Pará";3;3
+2025;"16 - Amapá";1;1
+2025;"17 - Tocantins";5;10
+2025;"21 - Maranhão";13;120
+2025;"22 - Piauí";4;20
+2025;"23 - Ceará";10;30
+2025;"24 - Rio Grande do Norte";1;1
+2025;"25 - Paraíba";5;14
+2025;"26 - Pernambuco";10;546
+2025;"27 - Alagoas";4;24
+2025;"28 - Sergipe";1;1
+2025;"29 - Bahia";15;93
+2025;"31 - Minas Gerais";103;1232
+2025;"32 - Espírito Santo";5;29
+2025;"33 - Rio de Janeiro";9;162
+2025;"35 - São Paulo";252;3895
+2025;"41 - Paraná";61;318
+2025;"42 - Santa Catarina";46;319
+2025;"43 - Rio Grande do Sul";27;116
+2025;"50 - Mato Grosso do Sul";24;40
+2025;"51 - Mato Grosso";40;86
+2025;"52 - Goiás";43;306
+2025;"53 - Distrito Federal";13;30
+2025;"Total";715;7442

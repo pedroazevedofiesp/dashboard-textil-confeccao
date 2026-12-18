@@ -31,10 +31,6 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    # Prévia: RAIS/CAGED ainda em coleta, o painel sai sem emprego. Apague esta
-    # linha quando os CSVs de emprego estiverem em 3_Dados_Tratados_CSV.
-    env:
-      PAINEL_PREVIA: '1'
     steps:
       - uses: actions/checkout@v4
 
