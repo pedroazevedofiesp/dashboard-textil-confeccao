@@ -517,6 +517,7 @@ table.data-table tbody tr:hover { background: var(--surface-2); }
 .diag-acoes .section-download { margin-left: 0; }
 .diag-abrir { font-size: 0.82rem; font-weight: 600; color: var(--accent-dark); text-decoration: none; }
 .diag-abrir:hover { color: var(--accent); text-decoration: underline; }
+.diag-docs { margin-top: 20px; }
 .diag-viewer { margin-top: 18px; border: 1px solid var(--border); background: var(--surface-2); }
 .diag-viewer iframe { display: block; width: 100%; height: 82vh; min-height: 520px; border: 0; }
 
@@ -930,7 +931,7 @@ table.pdi-table td.mono { font-variant-numeric: tabular-nums; white-space: nowra
 .cen-taxa { color: var(--text-muted); font-weight: 600; white-space: nowrap; }
 .sidebar-nav button[hidden] { display: none; }
 /* Elementos com hidden (seção de inovação, aba de diagnóstico sem PDF, logo). */
-#ee-inovacao-wrap[hidden], .diag-acoes[hidden], .diag-viewer[hidden], .exhibit[hidden], #logo-setor[hidden] { display: none !important; }
+#ee-inovacao-wrap[hidden], .diag-acoes[hidden], .diag-docs[hidden], .diag-viewer[hidden], .exhibit[hidden], #logo-setor[hidden] { display: none !important; }
 
 /* Mercado por material: respiro entre as duas linhas de gráficos */
 #mercado-material .exhibit-grid + .exhibit-grid { margin-top: 28px; }

@@ -13,7 +13,7 @@ Duas fontes, cada uma usada no que tem de melhor:
   IBGE monta a MIP a cada 5 anos). Usada só no que a TRU não tem: a parcela
   importada de cada compra e o multiplicador de produção (Leontief).
 
-Entradas (Setor Celulose Papel/1_Dados_Manuais_XLS/, ao lado desta pasta e fora do git;
+Entradas (Setor Textil Confeccao/1_Dados_Manuais_XLS/, ao lado desta pasta e fora do git;
 ou na pasta indicada pela variável de ambiente CADEIA_DADOS_DIR):
   TRU_Nivel_68_2010_2021/68_tab1_AAAA.xls, 68_tab2_AAAA.xls
     ftp.ibge.gov.br/Contas_Nacionais/Sistema_de_Contas_Nacionais/2021/tabelas_xls/tabelas_de_recursos_e_usos/nivel_68_2010_2021_xls.zip
@@ -50,7 +50,7 @@ import xlrd
 ROOT = Path(__file__).resolve().parent
 # Copiado do painel de fundição; aqui as tabelas do IBGE ficam na pasta de
 # coleta do setor, ao lado do repositório (C:/Dashboards/Setor Borracha/Setor Borracha/).
-MANUAIS = Path(os.environ['CADEIA_DADOS_DIR']) if os.environ.get('CADEIA_DADOS_DIR')     else ROOT.parent / 'Setor Celulose Papel' / '1_Dados_Manuais_XLS'
+MANUAIS = Path(os.environ['CADEIA_DADOS_DIR']) if os.environ.get('CADEIA_DADOS_DIR')     else ROOT.parent / 'Setor Textil Confeccao' / '1_Dados_Manuais_XLS'
 TRU_DIR = MANUAIS / 'TRU_Nivel_68_2010_2021'
 MIP_XLS = MANUAIS / 'MIP_2015_Nivel_67.xls'
 OUT_DIR = ROOT / '3_Dados_Tratados_CSV'

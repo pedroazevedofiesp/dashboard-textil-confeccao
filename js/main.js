@@ -3696,21 +3696,47 @@
       logo.hidden = false;
     }
     const dg = cfg().diagnostico;
-    if (dg) {
-      if (dg.chapeu) $('#diag-chapeu').textContent = dg.chapeu;
-      if (dg.titulo) $('#diag-titulo').textContent = dg.titulo;
-      $('#diag-linha-fina').textContent = dg.linha_fina || '';
-      if (dg.nota) { $('#diag-nota').textContent = dg.nota; $('#diag-nota').hidden = false; }
-      if (dg.pdf) {
-        $('#diag-baixar').href = dg.pdf;
-        $('#diag-baixar').textContent = `⬇ Baixar PDF${dg.pdf_info ? ` (${dg.pdf_info})` : ''}`;
-        $('#diag-abrir').href = dg.pdf;
-        $('#diag-acoes').hidden = false;
-        $('#diag-viewer').hidden = false;
-        $('#diagnostico-pdf').dataset.src = dg.pdf + '#view=FitH';
-        if (dg.titulo) $('#diagnostico-pdf').title = `${dg.titulo} (PDF)`;
-      }
+    if (!dg) return;
+    const docs = Array.isArray(dg.documentos) && dg.documentos.length ? dg.documentos : [dg];
+    const mostrar = (doc) => {
+      const v = (k) => doc[k] !== undefined ? doc[k] : dg[k];
+      if (v('chapeu')) $('#diag-chapeu').textContent = v('chapeu');
+      if (v('titulo')) $('#diag-titulo').textContent = v('titulo');
+      $('#diag-linha-fina').textContent = v('linha_fina') || '';
+      const nota = v('nota');
+      $('#diag-nota').textContent = nota || '';
+      $('#diag-nota').hidden = !nota;
+      if (!doc.pdf) return;
+      $('#diag-baixar').href = doc.pdf;
+      $('#diag-baixar').textContent = `⬇ Baixar PDF${doc.pdf_info ? ` (${doc.pdf_info})` : ''}`;
+      $('#diag-abrir').href = doc.pdf;
+      $('#diag-acoes').hidden = false;
+      $('#diag-viewer').hidden = false;
+      const frame = $('#diagnostico-pdf');
+      frame.dataset.src = doc.pdf + '#view=FitH';
+      if (v('titulo')) frame.title = `${v('titulo')} (PDF)`;
+      // Já aberto: troca o PDF na hora; senão, carrega ao abrir a aba.
+      if (frame.getAttribute('src')) frame.setAttribute('src', frame.dataset.src);
+    };
+    const barra = $('#diag-docs');
+    if (docs.length > 1) {
+      barra.innerHTML = '';
+      docs.forEach((doc, i) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'seg-btn' + (i === 0 ? ' active' : '');
+        b.setAttribute('role', 'tab');
+        b.setAttribute('aria-selected', i === 0 ? 'true' : 'false');
+        b.textContent = doc.rotulo || `Documento ${i + 1}`;
+        b.addEventListener('click', () => {
+          barra.querySelectorAll('.seg-btn').forEach(x => { x.classList.toggle('active', x === b); x.setAttribute('aria-selected', x === b ? 'true' : 'false'); });
+          mostrar(doc);
+        });
+        barra.appendChild(b);
+      });
+      barra.hidden = false;
     }
+    mostrar(docs[0]);
   }
 
   // Textos do HTML que citam a divisão/grupo da PIA ("{grupo}" vira "divisão 17",

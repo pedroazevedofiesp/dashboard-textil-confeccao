@@ -378,5 +378,27 @@
   "cestas_externas": {
     "algodao": "Algodão em pluma",
     "maquinas": "Máquinas têxteis e de costura"
+  },
+  "diagnostico": {
+    "_comentario": "Aba Diagnóstico Setorial: um botão por documento (lista documentos). Campos de fora da lista valem para todos.",
+    "chapeu": "Diagnóstico setorial · FIESP · 2026",
+    "documentos": [
+      {
+        "rotulo": "Têxtil (CNAE 13)",
+        "titulo": "Cenários para o setor têxtil",
+        "linha_fina": "Avaliação da competitividade da indústria têxtil paulista (fios e tecidos) feita pela FIESP, com governança do Comitê Estratégico (FIESP) e do Comitê Técnico (SENAI-SP), como base para um plano de ações de quatro anos. Abril de 2026.",
+        "pdf": "assets/docs/diagnostico-setorial-textil.pdf",
+        "pdf_info": "224 páginas, 7,9 MB",
+        "nota": "O diagnóstico tira da produção têxtil as etapas anteriores ao fio (algodão em pluma, cardado ou penteado) e os desperdícios e resíduos de fibras. A seção Mercado doméstico deste painel mantém esses produtos da PIA-Produto na divisão 13, então a produção e o consumo aparente ficam um pouco maiores que os do diagnóstico. O comércio exterior do painel distribui as NCMs pelas classes CNAE e inclui as NCMs criadas no SH 2022; valores em reais constantes variam um pouco com o deflator e o câmbio usados."
+      },
+      {
+        "rotulo": "Confecções (CNAE 14)",
+        "titulo": "Planejamento estratégico setorial de confecções",
+        "linha_fina": "Avaliação da competitividade do setor de confecções feita pela FIESP (COMTÊXTIL), com governança do Comitê Estratégico (FIESP) e do Comitê Técnico (SENAI-SP), como base para um plano de quatro anos. Começa com uma recapitulação do diagnóstico têxtil.",
+        "pdf": "assets/docs/diagnostico-setorial-confeccoes.pdf",
+        "pdf_info": "108 páginas, 5,9 MB",
+        "nota": "O comércio exterior do painel distribui as NCMs dos capítulos 61 a 63 pelas classes CNAE e inclui as NCMs criadas no SH 2022, então os valores por produto podem diferir dos do diagnóstico. Na confecção, a PIA-Produto não separa a produção por fibra: por isso o mercado por material deste painel mostra só importação e exportação."
+      }
+    ]
   }
 }

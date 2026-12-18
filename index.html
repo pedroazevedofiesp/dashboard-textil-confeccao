@@ -951,12 +951,15 @@
 <!-- ============ DIAGNÓSTICO SETORIAL (PDF) ============ -->
 <div id="diagnostico-view" hidden>
   <!-- Textos e PDF: config_painel.json, bloco "diagnostico" (chapeu, titulo,
-       linha_fina, pdf, pdf_info, nota); sem ele, a aba mostra só um aviso. -->
+       linha_fina, pdf, pdf_info, nota); sem ele, a aba mostra só um aviso.
+       Com "documentos" (lista com rotulo + os mesmos campos), aparecem botões
+       para escolher o documento. -->
   <header class="cad-cabeca">
     <div class="cad-chapeu" id="diag-chapeu">Diagnóstico setorial · FIESP</div>
     <h2 class="cad-titulo" id="diag-titulo">Diagnóstico setorial</h2>
     <p class="cad-linha-fina" id="diag-linha-fina">O diagnóstico setorial deste painel ainda não está disponível.</p>
   </header>
+  <div class="seg-botoes diag-docs" id="diag-docs" role="tablist" aria-label="Documento" hidden></div>
   <div class="diag-acoes" id="diag-acoes" hidden>
     <a class="section-download" id="diag-baixar" href="#" download>⬇ Baixar PDF</a>
     <a class="diag-abrir" id="diag-abrir" href="#" target="_blank" rel="noopener">Abrir em tela cheia ↗</a>

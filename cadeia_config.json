@@ -17,7 +17,7 @@
     ],
     "rotulo": "a confecção, os calçados e as autopeças"
   },
-  "_empregos_rais": "Opcional. Setores do painel (chaves de sectors no data.json) cuja RAIS entra no link 'Empregos formais'. Fica vazio: a atividade 1700 do IBGE também produz celulose (outro produto), e o número misturaria escopos diferentes.",
+  "_empregos_rais": "Opcional. Setores do painel (chaves de sectors no data.json) cuja RAIS entra no link 'Empregos formais'. Fica vazio: a atividade 1300 do IBGE também produz fios e artigos têxteis de uso doméstico (outros produtos), e o número misturaria escopos diferentes.",
   "empregos_rais": [],
   "_cenario_demanda": "Simulador de cenários, aba de demanda: o grupo de clientes cuja demanda o usuário ajusta (cods = atividades compradoras da TRU) e as perguntas mostradas.",
   "cenario_demanda": {

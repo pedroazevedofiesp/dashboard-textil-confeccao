@@ -95,23 +95,32 @@ mercado doméstico, simulador, CEMPRE, municípios e energia industrial.
 ## Cesta de produtos (comércio exterior)
 
 Não existe correspondência oficial entre atividade (CNAE) e produto (NCM). A
-cesta segue o algoritmo por produto do diagnóstico setorial da FIESP (COPAGREM):
-componentes 862 a 916 e 1014 (celulose e papel) e 905, 908, 910, 917 a 925, 1577
-e 1799 a 1805 (impressão e gravação). Cada NCM vai para a classe do seu PRODLIST
-(4 primeiros dígitos); quando a mesma NCM serve a duas classes (papel 17.21 e
-papel-cartão 17.22; embalagens 17.31 e 17.32), fica na classe principal. Por
-isso 17.32 não tem cesta própria e 18.22 (acabamento gráfico, um serviço) não
-tem NCM: nesses recortes o painel mostra uma nota no lugar dos gráficos de
-comércio exterior. A lista completa está em `cesta_componentes.csv`.
+cesta segue o algoritmo por produto da FIESP, setor "Têxtil e Vestuário" do
+tradutor componente x NCM x Prodlist (148 componentes). Cada NCM vai para a
+classe CNAE do Prodlist do seu componente. Ajustes, descritos em
+`config_setor.R`:
+
+- fibras, fios e tecidos (capítulos 50 a 55), tapetes (57) e malhas (60) vão
+  para a classe pela posição SH (fio de algodão em 13.11, tecido de algodão em
+  13.21, linhas de costura em 13.14 etc.);
+- algodão em pluma (5201) fica fora do setor, como produto relacionado;
+- luvas e vestuário de proteção ficam em 14.14; tecidos com borracha (5906)
+  em 13.54;
+- as 36 NCMs criadas no SH 2022 para substituir códigos extintos da cesta
+  (aprovadas em 16/12/2026).
+
+13.40 (acabamentos têxteis, um serviço) não tem NCM: nesse recorte o painel
+mostra uma nota no lugar dos gráficos de comércio exterior. A lista completa,
+com o componente de cada código, está em `cesta_componentes.csv`.
 
 ## Aba Cadeia Produtiva
 
-Diagrama de onde vêm os insumos e para quem vai o papel, com as Contas
+Diagrama de onde vêm os insumos e para quem vão os tecidos, com as Contas
 Nacionais do IBGE (TRU nível 68, 2010–2021, e MIP 2015). Configurada em
-`cadeia_config.json`: produto 17002 (papel, papelão, embalagens e artefatos de
-papel) e atividade 1700. Os CSVs `Cadeia_*` saem de `extrair_cadeia.py`, que lê
-as tabelas do IBGE em `../Setor Celulose Papel/1_Dados_Manuais_XLS/` (fora do
-git). Ver `COMO_REPLICAR_CADEIA.md`.
+`cadeia_config.json`: produto 13002 (tecidos) e atividade 1300 (produtos
+têxteis). Os CSVs `Cadeia_*` saem de `extrair_cadeia.py`, que lê as tabelas do
+IBGE em `../Setor Textil Confeccao/1_Dados_Manuais_XLS/` (fora do git). Ver
+`COMO_REPLICAR_CADEIA.md`.
 
 ## Funções vindas do painel de borracha (e campos de configuração)
 
